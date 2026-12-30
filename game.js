@@ -1,4 +1,4 @@
-/* eng3000 ver116Meta — game.js : گیمیفیکیشن (زنجیره، سپر، XP، هدف روزانه)، خانه نئونی، مرور، پیشرفت، بیشتر، SRS، مکالمه سریع */
+/* eng3000 ver118Meta — game.js : گیمیفیکیشن (زنجیره، سپر، XP، هدف روزانه)، خانه نئونی، مرور، پیشرفت، بیشتر، SRS، مکالمه سریع */
 var KG={xp:'eng3000_xp',streak:'eng3000_streak',daily:'eng3000_daily',goal:'eng3000_goal',srs:'eng3000_srs',rate:'eng3000_rate'};
 var TSHORT=['سفر','خرید','کار','سلامت','اجتماعی'];
 TITLES.review='مرور';TITLES.progress='پیشرفت';TITLES.more='بیشتر';TITLES.srs='مرور لغات';TITLES.roleplay='مکالمه سریع';
@@ -42,7 +42,7 @@ Pages.home=function(el){
   var CHK=ic22('<path d="M6 12l4 4 8-8"/>'),LCK=ic22('<rect x="6" y="11" width="12" height="9" rx="2"/><path d="M9 11V8a3 3 0 016 0v3"/>');
   var rows=ls.map(function(l,i){
     var s2=S.indexOf(l.name)>-1?'d':l===cur?'c':l.n>0?'o':'l',
-    meta=s2==='d'?fa(l.n)+' جمله'+(l.w?' · '+fa(l.w)+' واژه':''):s2==='c'?fa(DATA.filter(function(x){return x.lesson===l.code&&L.indexOf(x.id)>-1;}).length)+' از '+fa(l.n)+' جمله · ۴ مرحله':s2==='o'?fa(l.n)+' جمله':'به‌زودی';
+    meta=s2==='d'?fa(l.n)+' جمله'+(l.w?' · '+fa(l.w)+' واژه':''):s2==='c'?fa(DATA.filter(function(x){return x.lesson===l.code&&L.indexOf(x.id)>-1;}).length)+' از '+fa(l.n)+' جمله'+(l.w?' · '+fa(l.w)+' واژه':'')+' · ۴ مرحله':s2==='o'?fa(l.n)+' جمله'+(l.w?' · '+fa(l.w)+' واژه':''):'به‌زودی';
     return '<button class="lr '+s2+'" data-code="'+l.code+'" data-st="'+s2+'"><span class="ln">'+(s2==='d'?CHK:s2==='l'?LCK:fa(i+1))+'</span><span class="lt"><b>'+l.name+'</b><small>'+meta+'</small></span></button>';}).join('');
   el.innerHTML='<div class="hh"><div><h1>درس‌ها</h1><div class="mu">'+lv[1]+' ('+lv[0]+')</div></div><button class="pillb" id="gp">'+fa(mins)+' از '+fa(goal)+' دقیقه</button></div>'+
    '<div class="caps"><button class="cap" id="c1">زنجیره: '+fa(sk.n)+' روز</button><button class="cap" id="c2">سپر: '+fa(sk.shield)+'</button><button class="cap" id="c3">XP: '+fa(xp)+'</button><button class="cap" id="c4">صدا: '+fa(rate.toFixed(1))+'x</button></div>'+cont+
@@ -114,7 +114,7 @@ Pages.progress=function(el){
 
 /* ---- بیشتر (جایگزین منوی کناری) ---- */
 Pages.more=function(el){
-  var M=[['📚','درس فعلی','go','learn'],['🔍','فهرست و جستجو','go','learnlist'],['📥','افزودن محتوا','sec','import'],['🔒','قفل و رمز','sec','lock'],['♻️','ریست برنامه','sec','reset'],['🗒️','یادداشت و آلارم','go','notes'],['⭐','علاقمندی‌ها','go','favs'],['🔠','همه جمله‌ها','go','all'],['👤','پروفایل','sec','profile'],['🎨','تنظیمات (تم‌ها)','sec','settings'],['🔑','لایسنس','sec','license'],['🛡️','امنیت','sec','security'],['💾','پشتیبان','sec','backup'],['🔀','تجمیع','sec','merge'],['❓','راهنما','sec','help'],['📞','ارتباط','sec','contact'],['ℹ️','درباره','sec','about']];
+  var M=[['📚','درس فعلی','go','learn'],['🔍','فهرست و جستجو','go','learnlist'],['📥','افزودن محتوا','sec','import'],['🔒','قفل و رمز','sec','lock'],['♻️','ریست برنامه','sec','reset'],['🔄','وضعیت محتوا','sec','content'],['🗒️','یادداشت و آلارم','go','notes'],['⭐','علاقمندی‌ها','go','favs'],['🔠','همه جمله‌ها','go','all'],['👤','پروفایل','sec','profile'],['🎨','تنظیمات (تم‌ها)','sec','settings'],['🔑','لایسنس','sec','license'],['🛡️','امنیت','sec','security'],['💾','پشتیبان','sec','backup'],['🔀','تجمیع','sec','merge'],['❓','راهنما','sec','help'],['📞','ارتباط','sec','contact'],['ℹ️','درباره','sec','about']];
   el.innerHTML='<div class="mg">'+M.map(function(m,i){return '<button class="mt" data-i="'+i+'"><span>'+m[0]+'</span>'+m[1]+'</button>';}).join('')+'</div>';
   el.querySelectorAll('.mt').forEach(function(b){b.onclick=function(){var m=M[+b.dataset.i];m[2]==='go'?go(m[3]):openSection(m[3]);};});
 };

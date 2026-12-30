@@ -225,6 +225,11 @@ body.home main{padding:8px 16px 100px}
 .fnav{display:flex;gap:10px;margin-top:14px}.fnav .btn3d{min-height:50px}
 .btn3d.alt{background:var(--card);color:var(--cardText);border:1.5px solid var(--border);box-shadow:none}
 .big{font-size:19px;font-weight:800;margin-bottom:6px}
+/* ===== ver117: روان‌تر و سریع‌تر ===== */
+button,.lr,.mt,.hubc,.pkc,.opt,.nd{touch-action:manipulation}
+.fadein{animation:fi .16s ease-out}@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fadein{animation:none}}
+.lr:active,.mt:active,.hubc:active,.pkc:active,.htabs button:active{transform:scale(.97);transition:transform .06s}
 </style>
 </head>
 <body>
@@ -243,7 +248,7 @@ body.home main{padding:8px 16px 100px}
 
 <script>
 /* ===== هسته مشترک (در گام‌های بعد صفحه‌ها و بخش‌ها به Pages و Sections اضافه می‌شوند) ===== */
-var VER='ver116Meta';
+var VER='ver118Meta';
 var K={terms:'eng3000_terms',theme:'eng3000_theme',learned:'eng3000_learned',favs:'eng3000_favs',notes:'eng3000_notes',profile:'eng3000_profile',license:'eng3000_license'};
 var Store={
   get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}},
@@ -256,34 +261,49 @@ var Pages={}, Sections={};
 var TITLES={home:'خانه',learn:'آموزش',quiz:'آزمون',notes:'یادداشت',favs:'علاقمندی‌ها',all:'همه جمله‌ها'};
 
 var CUR={topics:[],lessons:[]};
-var WORDS={};
-function loadData(cb){ /* شمارش خودکار: تعداد جمله و واژه هر درس از خود فایل‌ها خوانده می‌شود، نه از عدد curriculum.json */
-  fetch('data/curriculum.json').then(function(r){return r.json();}).then(function(c){
-    CUR=c;window.CUR=c;
-    return Promise.all(c.lessons.map(function(l){return fetch('data/s/'+l.code+'.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return{items:[]};});})).then(function(arr){
-      DATA=[].concat.apply([],arr.map(function(j){return j.items||[];})).sort(function(a,b){return a.id-b.id;});
-      c.lessons.forEach(function(l,i){l.n=(arr[i].items||[]).length;});
-      return Promise.all(c.lessons.map(function(l){if(!l.n&&!l.w)return[];return fetch('data/w/'+l.code+'.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){return j.items||[];}).catch(function(){return[];});}));
-    }).then(function(ws){c.lessons.forEach(function(l,i){WORDS[l.code]=ws[i];l.w=ws[i].length;});if(window.applyUser)applyUser();cb();});
-  }).catch(function(){cb();});
-}
 function speak(t){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=Store.get('eng3000_rate',1);speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
 
 /* ===== ناوبری ===== */
-var current='home',hist=[];
-function go(name,back){
-  if(!back&&current&&current!==name)hist.push(current);
-  current=name;
-  $('#title').textContent=TITLES[name]||'';
+var current='',depth=0,exitArmed=false,skipPop=false,modalPushed=false;
+var NM={home:'home',learn:'home',learnlist:'more',review:'review',quiz:'review',srs:'review',roleplay:'review',progress:'progress',more:'more',notes:'more',favs:'more',all:'more'};
+function toast(t){var d=document.createElement('div');d.className='toast';d.style.cssText+=';padding:10px;font-size:13px';d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.remove();},1800);}
+function render(name){
+  if(!Pages[name])name='home';
+  current=name;$('#title').textContent=TITLES[name]||'';
   document.body.classList.toggle('home',name==='home');
-  var NM={home:'home',learn:'home',learnlist:'more',review:'review',quiz:'review',srs:'review',roleplay:'review',progress:'progress',more:'more',notes:'more',favs:'more',all:'more'};
   document.querySelectorAll('.nav button').forEach(function(b){b.classList.toggle('on',b.dataset.go===NM[name]);});
-  var v=$('#view');v.innerHTML='';scrollTo(0,0);
-  (Pages[name]||function(el){el.innerHTML='<div class="card muted">این صفحه در دسترس نیست.</div>';})(v);
+  var v=$('#view');v.innerHTML='';v.classList.remove('fadein');void v.offsetWidth;v.classList.add('fadein');window.scrollTo(0,0);
+  try{Pages[name](v);}catch(e){
+    console.error(e);v.innerHTML='<div class="card" style="text-align:center"><b>مشکلی در نمایش این صفحه پیش آمد</b><p class="muted" style="font-size:12px;direction:ltr">'+String(e&&e.message||e).replace(/</g,'&lt;')+'</p><button class="btn3d" id="rt">تلاش دوباره</button></div>';
+    var r=$('#rt');if(r)r.onclick=function(){render(name);};
+  }
   if(window.refreshQuick)refreshQuick();
 }
-function goBack(){var p=hist.pop();go(p||'home',true);}
-function goHome(){hist=[];go('home',true);}
+function go(name){
+  if(!Pages[name])name='home';
+  if(name===current){history.replaceState({p:name,d:depth},'','#/'+name);render(name);return;}
+  depth++;history.pushState({p:name,d:depth},'','#/'+name);render(name);
+}
+function goBack(){if(depth>0)history.back();else{history.replaceState({p:'home',d:0},'','#/home');render('home');}}
+function goHome(){go('home');}
+window.addEventListener('popstate',function(e){
+  if(skipPop){skipPop=false;return;}
+  var m=$('#modal');if(m&&m.classList.contains('show')){modalPushed=false;m.classList.remove('show');document.body.classList.remove('lock');return;}
+  var st=e.state;
+  if(st&&st.guard){
+    if(exitArmed){history.back();return;}
+    exitArmed=true;setTimeout(function(){exitArmed=false;},2000);toast('برای خروج، دوباره «بازگشت» را بزنید');
+    depth=0;history.pushState({p:'home',d:0},'','#/home');render('home');return;
+  }
+  if(st&&st.p){depth=st.d||0;render(st.p);}else render('home');
+});
+function startApp(){
+  var hs=history.state;
+  if(hs&&hs.p){depth=hs.d||0;render(hs.p);return;} /* رفرش داخل برنامه: همان صفحه می‌ماند */
+  var r=(location.hash||'').replace(/^#\/?/,'');if(!Pages[r])r='home';
+  history.replaceState({guard:1},'',location.pathname+location.search);
+  history.pushState({p:r,d:0},'','#/'+r);depth=0;render(r);
+}
 document.querySelectorAll('.nav button').forEach(function(b){b.onclick=function(){go(b.dataset.go);};});
 $('#backBtn').onclick=goBack;$('#homeBtn').onclick=goHome;
 
@@ -296,8 +316,9 @@ function openSection(n){
   var b=$('#mBody');b.innerHTML='';
   (Sections[n]||function(el){el.innerHTML='<p class="muted">این بخش در گام‌های بعد تکمیل می‌شود.</p>';})(b);
   $('#modal').classList.add('show');document.body.classList.add('lock');
+  history.pushState({p:current,d:depth,modal:1},'','#/'+current);modalPushed=true;
 }
-function closeModal(){$('#modal').classList.remove('show');document.body.classList.remove('lock');}
+function closeModal(){$('#modal').classList.remove('show');document.body.classList.remove('lock');if(modalPushed){modalPushed=false;skipPop=true;history.back();}}
 $('#closeModal').onclick=closeModal;
 $('#modal').onclick=function(e){if(e.target===this)closeModal();};
 
@@ -323,6 +344,7 @@ Sections.security=function(el){
 <script src="game.js"></script>
 <script src="import.js"></script>
 <script src="lesson.js"></script>
+<script src="content.js"></script>
 <script src="exam.js"></script>
 </body>
 </html>

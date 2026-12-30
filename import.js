@@ -1,4 +1,4 @@
-/* eng3000 ver116Meta — import.js : افزودن محتوا (جمله/واژه) از متن یا فایل، بدون دست‌زدن به کد */
+/* eng3000 ver118Meta — import.js : افزودن محتوا (جمله/واژه) از متن یا فایل، بدون دست‌زدن به کد */
 SEC_TITLES['import']='افزودن محتوا';
 var KU='eng3000_user',_uApplied=false;
 function userData(){var u=Store.get(KU,{s:{},w:{}});u.s=u.s||{};u.w=u.w||{};return u;}
@@ -10,10 +10,10 @@ function applyUser(){
     var a=U.s[l.code]||[],seen={},add=0;
     DATA.forEach(function(x){if(x.lesson===l.code)seen[x.en.toLowerCase()]=1;});
     a.forEach(function(x,i){if(seen[x.en.toLowerCase()])return;seen[x.en.toLowerCase()]=1;add++;DATA.push({id:100000+l.no*1000+i+1,en:x.en,fa:x.fa,emoji:l.emoji,topic:l.t,lesson:l.code,category:l.name,color:(C.topics[l.t]||{}).color||'#0b7285'});});
-    l.n+=add;l.w+=userWords(l.code).length;
   });
   DATA.sort(function(a,b){return a.id-b.id;});
 }
+function dedupeUser(){var seen={};DATA.forEach(function(x){if(x.id<100000)(seen[x.lesson]=seen[x.lesson]||{})[x.en.toLowerCase()]=1;});DATA=DATA.filter(function(x){return x.id<100000||!(seen[x.lesson]&&seen[x.lesson][x.en.toLowerCase()]);});}
 function parseLines(txt,kind){
   var ok=[],bad=[];
   txt.replace(/\r/g,'').split('\n').forEach(function(ln,i){
@@ -65,7 +65,7 @@ Sections['import']=function(el){
     $('#ir',el).innerHTML='<b>پرامپت کپی شد:</b><div class="muted" style="white-space:pre-wrap;margin-top:4px">'+esc(tx)+'</div>';
   };
   $('#ie1',el).onclick=function(){var l=L();dl(l.code+'.json',JSON.stringify({lesson:l.code,items:DATA.filter(function(x){return x.lesson===l.code;})},null,1));};
-  $('#ie2',el).onclick=function(){var l=L();fetch('data/w/'+l.code+'.json').then(function(r){return r.json();}).catch(function(){return{items:[]};}).then(function(j){dl(l.code+'.json',JSON.stringify({lesson:l.code,items:(j.items||[]).concat(userWords(l.code))},null,1));});};
+  $('#ie2',el).onclick=function(){var l=L();dl(l.code+'.json',JSON.stringify({lesson:l.code,items:(WORDS[l.code]||[]).concat(userWords(l.code,WORDS[l.code]))},null,1));};
   $('#ie3',el).onclick=function(){dl('curriculum.json',JSON.stringify(C,null,1));};
   function setLesson(no,keepInput){
     no=Math.max(1,Math.min(C.lessons.length,no||1));cur=C.lessons[no-1];
