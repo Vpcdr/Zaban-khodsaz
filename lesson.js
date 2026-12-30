@@ -2,7 +2,7 @@
 TITLES.learn='درس';TITLES.learnlist='فهرست جمله‌ها';
 (function(){
 var STEPS=['واژگان','جمله‌ها','تمرین','تأیید'],WC={};
-function getW(code,cb){if(WC[code])return cb(WC[code]);fetch('data/w/'+code+'.json').then(function(r){return r.json();}).then(function(j){WC[code]=(j.items||[]).concat(userWords(code));cb(WC[code]);}).catch(function(){WC[code]=userWords(code);cb(WC[code]);});}
+function getW(code,cb){if(WC[code])return cb(WC[code]);fetch('data/w/'+code+'.json').then(function(r){return r.json();}).then(function(j){WC[code]=(j.items||[]).concat(userWords(code,j.items));cb(WC[code]);}).catch(function(){WC[code]=userWords(code);cb(WC[code]);});}
 function ic(p){return '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';}
 var SPK=ic('<path d="M11 5L6 9H3v6h3l5 4zM15.5 8.5a5 5 0 010 7"/>'),STAR=ic('<path d="M12 4l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/>'),PREV=ic('<path d="M5 12h14M13 6l6 6-6 6"/>'),NEXT=ic('<path d="M19 12H5M11 6l-6 6 6 6"/>'),LST=ic('<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>');
 

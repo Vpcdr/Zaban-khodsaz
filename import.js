@@ -1,15 +1,16 @@
-/* eng3000 ver115Meta — import.js : افزودن محتوا (جمله/واژه) از متن یا فایل، بدون دست‌زدن به کد */
+/* eng3000 ver116Meta — import.js : افزودن محتوا (جمله/واژه) از متن یا فایل، بدون دست‌زدن به کد */
 SEC_TITLES['import']='افزودن محتوا';
 var KU='eng3000_user',_uApplied=false;
 function userData(){var u=Store.get(KU,{s:{},w:{}});u.s=u.s||{};u.w=u.w||{};return u;}
-function userWords(code){return (userData().w[code]||[]).map(function(w,i){return{id:1000+i+1,en:w.en,fa:w.fa,emoji:w.emoji||'🔤',pos:w.pos||'n'};});}
+function userWords(code,ex){var seen={};(ex||WORDS[code]||[]).forEach(function(w){seen[w.en.toLowerCase()]=1;});return (userData().w[code]||[]).map(function(w,i){return{id:1000+i+1,en:w.en,fa:w.fa,emoji:w.emoji||'🔤',pos:w.pos||'n'};}).filter(function(w){return !seen[w.en.toLowerCase()];});}
 function applyUser(){
   if(_uApplied||!window.CUR)return;_uApplied=true;
   var U=userData(),C=window.CUR;
   C.lessons.forEach(function(l){
-    var a=U.s[l.code]||[],w=(U.w[l.code]||[]).length;
-    a.forEach(function(x,i){DATA.push({id:100000+l.no*1000+i+1,en:x.en,fa:x.fa,emoji:l.emoji,topic:l.t,lesson:l.code,category:l.name,color:(C.topics[l.t]||{}).color||'#0b7285'});});
-    l.n+=a.length;l.w+=w;
+    var a=U.s[l.code]||[],seen={},add=0;
+    DATA.forEach(function(x){if(x.lesson===l.code)seen[x.en.toLowerCase()]=1;});
+    a.forEach(function(x,i){if(seen[x.en.toLowerCase()])return;seen[x.en.toLowerCase()]=1;add++;DATA.push({id:100000+l.no*1000+i+1,en:x.en,fa:x.fa,emoji:l.emoji,topic:l.t,lesson:l.code,category:l.name,color:(C.topics[l.t]||{}).color||'#0b7285'});});
+    l.n+=add;l.w+=userWords(l.code).length;
   });
   DATA.sort(function(a,b){return a.id-b.id;});
 }
@@ -36,7 +37,7 @@ Sections['import']=function(el){
   '<textarea id="it" rows="8" dir="ltr" placeholder="Where is the gate? | گیت کجاست؟" style="margin-top:8px"></textarea>'+
   '<div class="acts"><button class="btn3d alt" id="ic" style="flex:1">بررسی</button><button class="btn3d" id="ia" style="flex:1">افزودن به برنامه</button></div><div id="ir" style="margin-top:10px;font-size:13px"></div>'+
   '<hr style="border:0;border-top:1px solid var(--border);margin:14px 0"><div class="muted" style="font-size:13px;margin-bottom:6px">ابزارها</div><div class="acts"><button class="mini" id="it1">قالب نمونه</button><button class="mini" id="it2">پرامپت برای هوش مصنوعی</button></div>'+
-  '<div class="muted" style="font-size:13px;margin:12px 0 6px">انتشار دائمی برای همه (آپلود در گیت‌هاب)</div><div class="acts"><button class="mini" id="ie1">فایل جمله‌های درس</button><button class="mini" id="ie2">فایل واژه‌های درس</button><button class="mini" id="ie3">curriculum.json</button></div>'+
+  '<div class="muted" style="font-size:13px;margin:12px 0 6px">انتشار دائمی برای همه (آپلود در گیت‌هاب)</div><div class="acts"><button class="mini" id="ie1">فایل جمله‌های درس</button><button class="mini" id="ie2">فایل واژه‌های درس</button><button class="mini" id="ie3">curriculum.json (اختیاری)</button></div>'+
   '<div class="acts" style="margin-top:12px"><button class="mini" id="id" style="background:#b3261e;color:#fff">حذف افزوده‌های این درس</button></div>';
   var cur=C.lessons[0],L=function(){return cur;},K_=function(){return $('#ik',el).value;};
   var existing=function(l){return DATA.filter(function(x){return x.lesson===l.code;}).map(function(x){return x.en.toLowerCase();});};

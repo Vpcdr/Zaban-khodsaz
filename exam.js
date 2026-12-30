@@ -15,7 +15,7 @@ Pages.learnlist=function(el){
   el.innerHTML='<div class="pk" id="tp"></div><div class="pk" id="lp"></div><div class="pk" id="md"></div><div class="card tools"><input id="lq" type="search" placeholder="جستجو در انگلیسی و فارسی…"><div class="r2"><select id="ls"><option value="">همه</option><option value="l">یادگرفته‌ها</option><option value="n">جدیدها</option></select><button class="btn3d" id="lr" style="min-height:44px;padding:6px 14px" aria-label="تصادفی">🎲</button></div></div><div id="lh"></div><div id="ll"></div>';
   var cb=document.createElement('button');cb.className='btn3d';cb.style.cssText='width:100%;margin:4px 0 14px';el.appendChild(cb);
   var WC={};
-  function getWords(code,cb){if(WC[code])return cb(WC[code]);fetch('data/w/'+code+'.json').then(function(r){return r.json();}).then(function(j){WC[code]=(j.items||[]).concat(userWords(code));cb(WC[code]);}).catch(function(){WC[code]=userWords(code);cb(WC[code]);});}
+  function getWords(code,cb){if(WC[code])return cb(WC[code]);fetch('data/w/'+code+'.json').then(function(r){return r.json();}).then(function(j){WC[code]=(j.items||[]).concat(userWords(code,j.items));cb(WC[code]);}).catch(function(){WC[code]=userWords(code);cb(WC[code]);});}
   var cur=function(){return C.lessons.filter(function(l){return l.code===nav.l;})[0]||null;};
   function chips(){
     var S=Store.get(K.studied,[]);
@@ -25,7 +25,7 @@ Pages.learnlist=function(el){
     var sc=$('#lp .sel',el);if(sc)$('#lp',el).scrollLeft=sc.offsetLeft-$('#lp',el).clientWidth/2+sc.offsetWidth/2;
     $('#md',el).innerHTML=[['s','💬 جمله'],['w','🔤 واژه']].map(function(m){return '<button class="pkc'+((nav.m||'s')===m[0]?' sel':'')+'" data-m="'+m[0]+'" style="--c:var(--primary)">'+m[1]+'</button>';}).join('');
     var l=cur();
-    $('#lh',el).innerHTML=l?'<div class="card lh"><b>'+l.emoji+' '+l.name+'</b><span class="muted">'+fa(l.n)+' از '+fa(C.sentencesPerLesson||100)+' جمله · '+fa(l.w||0)+' از '+fa(C.wordsPerPack||50)+' واژه</span><div class="bar"><i style="width:'+Math.min(100,l.n)+'%"></i></div></div>':'';
+    $('#lh',el).innerHTML=l?'<div class="card lh"><b>'+l.emoji+' '+l.name+'</b><span class="muted">'+fa(DATA.filter(function(x){return x.lesson===l.code&&Store.get(K.learned,[]).indexOf(x.id)>-1;}).length)+' از '+fa(l.n)+' جمله یادگرفته · '+fa(l.w||0)+' واژه</span><div class="bar"><i style="width:'+(l.n?Math.round(DATA.filter(function(x){return x.lesson===l.code&&Store.get(K.learned,[]).indexOf(x.id)>-1;}).length*100/l.n):0)+'%"></i></div></div>':'';
     if(l&&l.n>0){cb.style.display='';cb.textContent=S.indexOf(l.name)>-1?'✅ مطالعه شد (لغو تأیید)':'✔ مطالعه کردم و آموختم';}else cb.style.display='none';
   }
   function drawW(){

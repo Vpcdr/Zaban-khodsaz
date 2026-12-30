@@ -243,7 +243,7 @@ body.home main{padding:8px 16px 100px}
 
 <script>
 /* ===== هسته مشترک (در گام‌های بعد صفحه‌ها و بخش‌ها به Pages و Sections اضافه می‌شوند) ===== */
-var VER='ver115Meta';
+var VER='ver116Meta';
 var K={terms:'eng3000_terms',theme:'eng3000_theme',learned:'eng3000_learned',favs:'eng3000_favs',notes:'eng3000_notes',profile:'eng3000_profile',license:'eng3000_license'};
 var Store={
   get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}},
@@ -256,11 +256,16 @@ var Pages={}, Sections={};
 var TITLES={home:'خانه',learn:'آموزش',quiz:'آزمون',notes:'یادداشت',favs:'علاقمندی‌ها',all:'همه جمله‌ها'};
 
 var CUR={topics:[],lessons:[]};
-function loadData(cb){ /* برنامه درسی ← فایل هر درس (data/s/lXXX.json)؛ فقط درس‌های دارای جمله بارگذاری می‌شوند */
+var WORDS={};
+function loadData(cb){ /* شمارش خودکار: تعداد جمله و واژه هر درس از خود فایل‌ها خوانده می‌شود، نه از عدد curriculum.json */
   fetch('data/curriculum.json').then(function(r){return r.json();}).then(function(c){
     CUR=c;window.CUR=c;
-    return Promise.all(c.lessons.filter(function(l){return l.n>0;}).map(function(l){return fetch('data/s/'+l.code+'.json').then(function(r){return r.json();}).catch(function(){return{items:[]};});}));
-  }).then(function(arr){DATA=[].concat.apply([],arr.map(function(j){return j.items||[];})).sort(function(a,b){return a.id-b.id;});if(window.applyUser)applyUser();cb();}).catch(function(){cb();});
+    return Promise.all(c.lessons.map(function(l){return fetch('data/s/'+l.code+'.json').then(function(r){if(!r.ok)throw 0;return r.json();}).catch(function(){return{items:[]};});})).then(function(arr){
+      DATA=[].concat.apply([],arr.map(function(j){return j.items||[];})).sort(function(a,b){return a.id-b.id;});
+      c.lessons.forEach(function(l,i){l.n=(arr[i].items||[]).length;});
+      return Promise.all(c.lessons.map(function(l){if(!l.n&&!l.w)return[];return fetch('data/w/'+l.code+'.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){return j.items||[];}).catch(function(){return[];});}));
+    }).then(function(ws){c.lessons.forEach(function(l,i){WORDS[l.code]=ws[i];l.w=ws[i].length;});if(window.applyUser)applyUser();cb();});
+  }).catch(function(){cb();});
 }
 function speak(t){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=Store.get('eng3000_rate',1);speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
 
@@ -313,6 +318,7 @@ Sections.security=function(el){
 
 </script>
 <script src="sections.js"></script>
+<script src="lock.js"></script>
 <script src="pages.js"></script>
 <script src="game.js"></script>
 <script src="import.js"></script>
