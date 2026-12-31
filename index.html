@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>1000 جمله کاربردی انگلیسی</title>
 <link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#007a4d">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="theme.css">
 <script>
@@ -230,9 +233,14 @@ button,.lr,.mt,.hubc,.pkc,.opt,.nd{touch-action:manipulation}
 .fadein{animation:fi .16s ease-out}@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.fadein{animation:none}}
 .lr:active,.mt:active,.hubc:active,.pkc:active,.htabs button:active{transform:scale(.97);transition:transform .06s}
+/* ===== ver120: لوگو و اسپلش ===== */
+#splash{position:fixed;inset:0;z-index:4000;background:#fff;color:#14181B;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;transition:opacity .35s}
+#splash img{width:min(56vw,240px);height:auto}#splash b{font-size:19px;margin-top:6px}#splash span{font-size:12px;color:#47515A}
+#splash.hide{opacity:0;pointer-events:none}
 </style>
 </head>
 <body>
+<div id="splash"><img src="assets/logo-abstract.png" alt=""><b>خودآموز زبان انگلیسی</b><span>VPCDR Soft</span></div>
 <header class="hdr"><h1 id="title">خانه</h1><button class="hbtn" id="backBtn" aria-label="بازگشت">→</button><button class="hbtn" id="homeBtn" aria-label="خانه">🏠</button></header>
 <main id="view"></main>
 
@@ -248,7 +256,7 @@ button,.lr,.mt,.hubc,.pkc,.opt,.nd{touch-action:manipulation}
 
 <script>
 /* ===== هسته مشترک (در گام‌های بعد صفحه‌ها و بخش‌ها به Pages و Sections اضافه می‌شوند) ===== */
-var VER='ver119Meta';
+var VER='ver120Meta';
 var K={terms:'eng3000_terms',theme:'eng3000_theme',learned:'eng3000_learned',favs:'eng3000_favs',notes:'eng3000_notes',profile:'eng3000_profile',license:'eng3000_license'};
 var Store={
   get:function(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}},
@@ -267,6 +275,8 @@ function speak(t){try{var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rat
 var current='',depth=0,exitArmed=false,skipPop=false,modalPushed=false;
 var NM={home:'home',learn:'home',learnlist:'more',review:'review',quiz:'review',srs:'review',roleplay:'review',progress:'progress',more:'more',notes:'more',favs:'more',all:'more'};
 function toast(t){var d=document.createElement('div');d.className='toast';d.style.cssText+=';padding:10px;font-size:13px';d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.remove();},1800);}
+function hideSplash(){var sp=document.getElementById('splash');if(sp){sp.classList.add('hide');setTimeout(function(){if(sp.parentNode)sp.remove();},400);}}
+setTimeout(hideSplash,9000);
 function render(name){
   if(!Pages[name])name='home';
   current=name;$('#title').textContent=TITLES[name]||'';
@@ -278,6 +288,7 @@ function render(name){
     var r=$('#rt');if(r)r.onclick=function(){render(name);};
   }
   if(window.refreshQuick)refreshQuick();
+  hideSplash();
 }
 function go(name){
   if(!Pages[name])name='home';

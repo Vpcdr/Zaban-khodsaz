@@ -72,5 +72,5 @@ Sections.contact=function(el){
   el.innerHTML='<p>سازنده: <b>VPCDR Soft — V GOLDYPOIR</b></p><p>📞 <a href="tel:09371226509">09371226509</a></p><p>✉️ <a href="mailto:v.goldypoor@gmail.com">v.goldypoor@gmail.com</a></p>';
 };
 Sections.about=function(el){
-  el.innerHTML='<p><b>1000 جمله کاربردی انگلیسی</b><br>نسخه: <b>'+VER+'</b></p><p>سازنده: VPCDR Soft — V GOLDYPOIR</p><p class="muted" style="font-size:13px">تمامی حقوق مادی و معنوی محفوظ است. کپی، بازنشر و بهره‌برداری تجاری بدون اجازه کتبی سازنده ممنوع است.</p>';
+  el.innerHTML='<div style="text-align:center"><img src="assets/logo-abstract.png" alt="" style="height:110px;width:auto"><br><img src="assets/logo-emblem.png" alt="" width="64" height="64" style="margin-top:6px"></div><p><b>1000 جمله کاربردی انگلیسی</b><br>نسخه: <b>'+VER+'</b></p><p>سازنده: VPCDR Soft — V GOLDYPOIR</p><p class="muted" style="font-size:13px">تمامی حقوق مادی و معنوی محفوظ است. کپی، بازنشر و بهره‌برداری تجاری بدون اجازه کتبی سازنده ممنوع است.</p>';
 };

@@ -1,4 +1,4 @@
-/* eng3000 ver119Meta — game.js : گیمیفیکیشن (زنجیره، سپر، XP، هدف روزانه)، خانه نئونی، مرور، پیشرفت، بیشتر، SRS، مکالمه سریع */
+/* eng3000 ver120Meta — game.js : گیمیفیکیشن (زنجیره، سپر، XP، هدف روزانه)، خانه نئونی، مرور، پیشرفت، بیشتر، SRS، مکالمه سریع */
 var KG={xp:'eng3000_xp',streak:'eng3000_streak',daily:'eng3000_daily',goal:'eng3000_goal',srs:'eng3000_srs',rate:'eng3000_rate'};
 var TSHORT=['سفر','خرید','کار','سلامت','اجتماعی'];
 TITLES.review='مرور';TITLES.progress='پیشرفت';TITLES.more='بیشتر';TITLES.srs='مرور لغات';TITLES.roleplay='مکالمه سریع';
@@ -44,7 +44,7 @@ Pages.home=function(el){
     var s2=S.indexOf(l.name)>-1?'d':l===cur?'c':l.n>0?'o':'l',
     meta=s2==='d'?fa(l.n)+' جمله'+(l.w?' · '+fa(l.w)+' واژه':''):s2==='c'?fa(DATA.filter(function(x){return x.lesson===l.code&&L.indexOf(x.id)>-1;}).length)+' از '+fa(l.n)+' جمله'+(l.w?' · '+fa(l.w)+' واژه':'')+' · ۴ مرحله':s2==='o'?fa(l.n)+' جمله'+(l.w?' · '+fa(l.w)+' واژه':''):'به‌زودی';
     return '<button class="lr '+s2+'" data-code="'+l.code+'" data-st="'+s2+'"><span class="ln">'+(s2==='d'?CHK:s2==='l'?LCK:fa(i+1))+'</span><span class="lt"><b>'+l.name+'</b><small>'+meta+'</small></span></button>';}).join('');
-  el.innerHTML='<div class="hh"><div><h1>درس‌ها</h1><div class="mu">'+lv[1]+' ('+lv[0]+')</div></div><button class="pillb" id="gp">'+fa(mins)+' از '+fa(goal)+' دقیقه</button></div>'+
+  el.innerHTML='<div class="hh"><div style="display:flex;gap:10px;align-items:center"><img src="assets/logo-emblem.png" alt="" width="44" height="44"><div><h1>درس‌ها</h1><div class="mu">'+lv[1]+' ('+lv[0]+')</div></div></div><button class="pillb" id="gp">'+fa(mins)+' از '+fa(goal)+' دقیقه</button></div>'+
    '<div class="caps"><button class="cap" id="c1">زنجیره: '+fa(sk.n)+' روز</button><button class="cap" id="c2">سپر: '+fa(sk.shield)+'</button><button class="cap" id="c3">XP: '+fa(xp)+'</button><button class="cap" id="c4">صدا: '+fa(rate.toFixed(1))+'x</button></div>'+cont+
    '<div class="htabs">'+C.topics.map(function(x,i){return '<button class="'+(i===t?'on':'')+'" data-t="'+i+'">'+TSHORT[i]+'</button>';}).join('')+'</div>'+
    '<div class="uh"><b>'+((C.topics[t]||{}).name||'')+'</b><span class="mu">'+fa(done)+' از '+fa(ls.length)+' درس</span></div>'+rows;
