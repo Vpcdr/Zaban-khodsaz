@@ -1,0 +1,995 @@
+{
+ "lesson": "l063",
+ "items": [
+  {
+   "id": 163001,
+   "en": "I don't feel well today.",
+   "fa": "امروز حالم خوب نیست.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163002,
+   "en": "I've been feeling sick since yesterday.",
+   "fa": "از دیروز احساس مریضی می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163003,
+   "en": "I think I'm getting sick.",
+   "fa": "فکر می‌کنم دارم مریض می‌شم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163004,
+   "en": "I feel very weak.",
+   "fa": "خیلی احساس ضعف می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163005,
+   "en": "I've been feeling tired lately.",
+   "fa": "این اواخر خیلی احساس خستگی می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163006,
+   "en": "I have no energy today.",
+   "fa": "امروز اصلاً انرژی ندارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163007,
+   "en": "I feel exhausted all the time.",
+   "fa": "همیشه احساس خستگی شدید می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163008,
+   "en": "I have a high fever.",
+   "fa": "تب بالایی دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163009,
+   "en": "My temperature is slightly high.",
+   "fa": "دمای بدنم یه مقدار بالاست.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163010,
+   "en": "I've had a fever since last night.",
+   "fa": "از دیشب تب دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163011,
+   "en": "I feel cold and shaky.",
+   "fa": "احساس سرما و لرز دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163012,
+   "en": "I've been sweating a lot.",
+   "fa": "خیلی عرق می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163013,
+   "en": "I have chills.",
+   "fa": "بدنم لرز داره.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163014,
+   "en": "My whole body aches.",
+   "fa": "تمام بدنم درد می‌کنه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163015,
+   "en": "I have muscle pain.",
+   "fa": "عضلاتم درد می‌کنن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163016,
+   "en": "My joints feel stiff.",
+   "fa": "مفصل‌هام خشک و سفت شدن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163017,
+   "en": "I have a terrible headache.",
+   "fa": "سردرد خیلی شدیدی دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163018,
+   "en": "My head feels heavy.",
+   "fa": "احساس سنگینی توی سرم دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163019,
+   "en": "I have pain behind my eyes.",
+   "fa": "پشت چشم‌هام درد می‌کنه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163020,
+   "en": "Bright lights make my headache worse.",
+   "fa": "نور شدید سردردم رو بدتر می‌کنه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163021,
+   "en": "I feel dizzy when I stand up.",
+   "fa": "وقتی بلند می‌شم سرم گیج می‌ره.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163022,
+   "en": "The room seems to be spinning.",
+   "fa": "احساس می‌کنم اتاق دور سرم می‌چرخه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163023,
+   "en": "I feel like I'm going to faint.",
+   "fa": "احساس می‌کنم الان غش می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163024,
+   "en": "I fainted this morning.",
+   "fa": "امروز صبح غش کردم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163025,
+   "en": "I have trouble keeping my balance.",
+   "fa": "حفظ تعادلم برام سخته.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163026,
+   "en": "My vision is blurry.",
+   "fa": "دیدم تار شده.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163027,
+   "en": "I see spots in front of my eyes.",
+   "fa": "جلوی چشم‌هام لکه می‌بینم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163028,
+   "en": "My eyes feel dry.",
+   "fa": "چشم‌هام خشک شدن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163029,
+   "en": "My eyes are red and itchy.",
+   "fa": "چشم‌هام قرمز شدن و خارش دارن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163030,
+   "en": "My eyes keep watering.",
+   "fa": "چشم‌هام مدام اشک می‌ریزن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163031,
+   "en": "I have a sore throat.",
+   "fa": "گلودرد دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163032,
+   "en": "It hurts when I swallow.",
+   "fa": "وقتی قورت می‌دم درد می‌گیره.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163033,
+   "en": "My throat feels dry.",
+   "fa": "گلوم خشک شده.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163034,
+   "en": "My voice sounds hoarse.",
+   "fa": "صدام گرفته.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163035,
+   "en": "I've completely lost my voice.",
+   "fa": "صدام کاملاً گرفته و درنمیاد.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163036,
+   "en": "I have a runny nose.",
+   "fa": "آبریزش بینی دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163037,
+   "en": "My nose is blocked.",
+   "fa": "بینیم گرفته.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163038,
+   "en": "I keep sneezing.",
+   "fa": "مدام عطسه می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163039,
+   "en": "I have pressure around my nose.",
+   "fa": "اطراف بینیم احساس فشار می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163040,
+   "en": "My sense of smell is weaker.",
+   "fa": "حس بویاییم ضعیف‌تر شده.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163041,
+   "en": "I can't taste my food properly.",
+   "fa": "مزه غذا رو درست حس نمی‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163042,
+   "en": "I have a dry cough.",
+   "fa": "سرفه خشک دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163043,
+   "en": "I've been coughing all night.",
+   "fa": "تمام شب سرفه می‌کردم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163044,
+   "en": "My cough is getting worse.",
+   "fa": "سرفه‌م داره بدتر می‌شه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163045,
+   "en": "I'm coughing up mucus.",
+   "fa": "موقع سرفه خلط میاد.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163046,
+   "en": "My chest hurts when I cough.",
+   "fa": "وقتی سرفه می‌کنم قفسه سینه‌م درد می‌گیره.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163047,
+   "en": "I feel short of breath.",
+   "fa": "احساس تنگی نفس می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163048,
+   "en": "I have trouble breathing deeply.",
+   "fa": "نمی‌تونم راحت نفس عمیق بکشم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163049,
+   "en": "My breathing sounds strange.",
+   "fa": "صدای نفس کشیدنم غیرعادیه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163050,
+   "en": "I hear a wheezing sound when breathing.",
+   "fa": "موقع نفس کشیدن صدای خس‌خس می‌شنوم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163051,
+   "en": "My chest feels tight.",
+   "fa": "احساس فشار توی قفسه سینه‌م دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163052,
+   "en": "My heart is beating very fast.",
+   "fa": "قلبم خیلی تند می‌زنه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163053,
+   "en": "I feel my heart racing.",
+   "fa": "احساس می‌کنم قلبم داره با سرعت می‌زنه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163054,
+   "en": "My heartbeat feels irregular.",
+   "fa": "ضربان قلبم نامنظم به نظر می‌رسه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163055,
+   "en": "I have pain in my upper back.",
+   "fa": "بالای کمرم درد می‌کنه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163056,
+   "en": "My lower back hurts.",
+   "fa": "پایین کمرم درد می‌کنه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163057,
+   "en": "My neck feels stiff.",
+   "fa": "گردنم خشک و سفت شده.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163058,
+   "en": "I can't turn my head easily.",
+   "fa": "نمی‌تونم سرم رو راحت بچرخونم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163059,
+   "en": "My shoulders feel tense.",
+   "fa": "شونه‌هام گرفته و سفت شدن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163060,
+   "en": "I have a sharp pain in my arm.",
+   "fa": "توی دستم درد تیزی دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163061,
+   "en": "My fingers feel numb.",
+   "fa": "انگشت‌هام بی‌حس شدن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163062,
+   "en": "I feel tingling in my hands.",
+   "fa": "توی دست‌هام احساس گزگز می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163063,
+   "en": "My legs feel heavy.",
+   "fa": "پاهام احساس سنگینی دارن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163064,
+   "en": "My knees hurt when I walk.",
+   "fa": "وقتی راه می‌رم زانوهام درد می‌گیرن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163065,
+   "en": "My ankle is swollen.",
+   "fa": "مچ پام ورم کرده.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163066,
+   "en": "My feet are swollen.",
+   "fa": "پاهام ورم کردن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163067,
+   "en": "I have pain in my stomach.",
+   "fa": "معده‌م درد می‌کنه.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163068,
+   "en": "My stomach feels bloated.",
+   "fa": "احساس نفخ می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163069,
+   "en": "I feel nauseous.",
+   "fa": "حالت تهوع دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163070,
+   "en": "I think I'm going to vomit.",
+   "fa": "فکر می‌کنم الان بالا میارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163071,
+   "en": "I've been vomiting since morning.",
+   "fa": "از صبح دارم استفراغ می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163072,
+   "en": "I have diarrhea.",
+   "fa": "اسهال دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163073,
+   "en": "I've been constipated for several days.",
+   "fa": "چند روزه یبوست دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163074,
+   "en": "I have stomach cramps.",
+   "fa": "دل‌پیچه دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163075,
+   "en": "I feel pain after eating.",
+   "fa": "بعد از غذا خوردن درد می‌گیرم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163076,
+   "en": "I've lost my appetite.",
+   "fa": "اشتها ندارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163077,
+   "en": "I feel full very quickly.",
+   "fa": "خیلی زود احساس سیری می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163078,
+   "en": "I have a burning feeling in my stomach.",
+   "fa": "توی معده‌م احساس سوزش دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163079,
+   "en": "I have frequent heartburn.",
+   "fa": "مرتب سوزش سر دل دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163080,
+   "en": "I have trouble sleeping.",
+   "fa": "برای خوابیدن مشکل دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163081,
+   "en": "I wake up several times at night.",
+   "fa": "شب‌ها چند بار از خواب بیدار می‌شم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163082,
+   "en": "I feel sleepy during the day.",
+   "fa": "در طول روز احساس خواب‌آلودگی می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163083,
+   "en": "I've been having unusual dreams.",
+   "fa": "این اواخر خواب‌های غیرعادی می‌بینم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163084,
+   "en": "I feel anxious for no clear reason.",
+   "fa": "بدون دلیل مشخصی احساس اضطراب می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163085,
+   "en": "I have difficulty concentrating.",
+   "fa": "تمرکز کردن برام سخته.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163086,
+   "en": "I forget things more often.",
+   "fa": "بیشتر از قبل چیزها رو فراموش می‌کنم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163087,
+   "en": "My skin feels itchy.",
+   "fa": "پوستم خارش داره.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163088,
+   "en": "I have a red rash.",
+   "fa": "روی پوستم دونه‌های قرمز زده.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163089,
+   "en": "My skin is very dry.",
+   "fa": "پوستم خیلی خشک شده.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163090,
+   "en": "I have small blisters on my hands.",
+   "fa": "روی دست‌هام تاول‌های کوچیک زده.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163091,
+   "en": "My face looks swollen.",
+   "fa": "صورتم ورم کرده.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163092,
+   "en": "I have a painful lump.",
+   "fa": "یه توده دردناک دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163093,
+   "en": "I've noticed unusual bruises.",
+   "fa": "متوجه کبودی‌های غیرعادی شدم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163094,
+   "en": "I have pain when urinating.",
+   "fa": "موقع ادرار کردن درد دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163095,
+   "en": "I need to urinate more often.",
+   "fa": "بیشتر از قبل نیاز به دستشویی دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163096,
+   "en": "My urine looks darker than usual.",
+   "fa": "رنگ ادرارم از معمول تیره‌تره.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163097,
+   "en": "My symptoms are getting worse.",
+   "fa": "علائمم دارن بدتر می‌شن.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163098,
+   "en": "The pain comes and goes.",
+   "fa": "درد میاد و می‌ره.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  },
+  {
+   "id": 163099,
+   "en": "I need medical attention.",
+   "fa": "به مراقبت پزشکی نیاز دارم.",
+   "emoji": "🤒",
+   "topic": 3,
+   "lesson": "l063",
+   "category": "علائم بیماری",
+   "color": "#b3261e"
+  }
+ ]
+}
