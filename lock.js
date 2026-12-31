@@ -1,4 +1,4 @@
-/* eng3000 ver118Meta — lock.js : قفل ورود، تنظیمات رمز، فراموشی رمز (رمز مادر) و ریست برنامه
+/* eng3000 ver119Meta — lock.js : قفل ورود، تنظیمات رمز، فراموشی رمز (رمز مادر) و ریست برنامه
    توجه: چون برنامه روی GitHub Pages و کاملاً سمت کاربر اجرا می‌شود، این قفل فقط مانع ورود معمولی به رابط برنامه است و امنیت واقعی (سروری) نیست. */
 SEC_TITLES.lock='قفل و رمز';SEC_TITLES.reset='ریست برنامه';
 var sha256=(function(){
@@ -80,7 +80,7 @@ function kdf(pw,salt){var h=sha256(salt+':'+pw);for(var i=0;i<5000;i++)h=sha256(
   };
 
   Sections.reset=function(el){
-    el.innerHTML='<div class="card" style="margin:0 0 10px"><b>ریست پیشرفت یادگیری</b><p class="muted" style="font-size:13px">یادگرفته‌ها، پکیج‌های مطالعه‌شده، نمره آزمون‌ها، مرور SRS، امتیاز و زنجیره پاک می‌شود و برنامه از درس اول شروع می‌کند. یادداشت‌ها، آلارم‌ها، علاقمندی‌ها، محتوای افزوده‌شده و پروفایل می‌ماند.</p><button class="btn3d" id="r1" style="width:100%">ریست پیشرفت</button></div><div class="card" style="margin:0"><b>بازنشانی کامل (حالت روز اول)</b><p class="muted" style="font-size:13px">همه داده‌های برنامه در این مرورگر پاک می‌شود، از جمله یادداشت‌ها، آلارم‌ها، محتوای افزوده‌شده، تم، پروفایل و پذیرش قوانین. فقط نام کاربری و رمز قفل می‌ماند. پیش از این کار از «پشتیبان» نسخه بگیرید.</p><button class="btn3d" id="r2" style="width:100%;background:#b3261e;color:#fff">بازنشانی کامل</button></div>';
+    el.innerHTML='<div class="card" style="margin:0 0 10px"><b>ریست پیشرفت یادگیری</b><p class="muted" style="font-size:13px">یادگرفته‌ها، پکیج‌های مطالعه‌شده، نمره آزمون‌ها، مرور SRS، امتیاز و زنجیره پاک می‌شود و برنامه از درس اول شروع می‌کند. یادداشت‌ها، آلارم‌ها، علاقمندی‌ها، محتوای افزوده‌شده و پروفایل می‌ماند.</p><button class="btn3d" id="r1" style="width:100%">ریست پیشرفت</button></div><div class="card" style="margin:0"><b>بازنشانی کامل (حالت روز اول)</b><p class="muted" style="font-size:13px">همه داده‌های برنامه در این مرورگر پاک می‌شود، از جمله یادداشت‌ها، آلارم‌ها، محتوای افزوده‌شده، تم، پروفایل و پذیرش قوانین. فقط نام کاربری و رمز قفل می‌ماند. پیش از پاک‌سازی، یک فایل پشتیبان خودکار دانلود می‌شود.</p><button class="btn3d" id="r2" style="width:100%;background:#b3261e;color:#fff">بازنشانی کامل</button></div>';
     function ask(){return (prompt('برای تأیید، کلمه «ریست» را بنویسید:')||'').trim()==='ریست';}
     el.querySelector('#r1').onclick=function(){
       if(!ask())return;
@@ -89,6 +89,7 @@ function kdf(pw,salt){var h=sha256(salt+':'+pw);for(var i=0;i<5000;i++)h=sha256(
     };
     el.querySelector('#r2').onclick=function(){
       if(!ask())return;
+      try{var a=document.createElement('a');a.href=URL.createObjectURL(backupBlob());a.download=backupName();document.body.appendChild(a);a.click();a.remove();}catch(e){}
       var keep={eng3000_cred:1,eng3000_auth_until:1,eng3000_fail:1},del=[];
       for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k.indexOf('eng3000_')===0&&!keep[k])del.push(k);}
       del.forEach(function(k){localStorage.removeItem(k);});

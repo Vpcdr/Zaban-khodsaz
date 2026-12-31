@@ -1,4 +1,4 @@
-/* eng3000 ver118Meta — import.js : افزودن محتوا (جمله/واژه) از متن یا فایل، بدون دست‌زدن به کد */
+/* eng3000 ver119Meta — import.js : افزودن محتوا (جمله/واژه) از متن یا فایل، بدون دست‌زدن به کد */
 SEC_TITLES['import']='افزودن محتوا';
 var KU='eng3000_user',_uApplied=false;
 function userData(){var u=Store.get(KU,{s:{},w:{}});u.s=u.s||{};u.w=u.w||{};return u;}
@@ -37,7 +37,7 @@ Sections['import']=function(el){
   '<textarea id="it" rows="8" dir="ltr" placeholder="Where is the gate? | گیت کجاست؟" style="margin-top:8px"></textarea>'+
   '<div class="acts"><button class="btn3d alt" id="ic" style="flex:1">بررسی</button><button class="btn3d" id="ia" style="flex:1">افزودن به برنامه</button></div><div id="ir" style="margin-top:10px;font-size:13px"></div>'+
   '<hr style="border:0;border-top:1px solid var(--border);margin:14px 0"><div class="muted" style="font-size:13px;margin-bottom:6px">ابزارها</div><div class="acts"><button class="mini" id="it1">قالب نمونه</button><button class="mini" id="it2">پرامپت برای هوش مصنوعی</button></div>'+
-  '<div class="muted" style="font-size:13px;margin:12px 0 6px">انتشار دائمی برای همه (آپلود در گیت‌هاب)</div><div class="acts"><button class="mini" id="ie1">فایل جمله‌های درس</button><button class="mini" id="ie2">فایل واژه‌های درس</button><button class="mini" id="ie3">curriculum.json (اختیاری)</button></div>'+
+  '<div class="muted" style="font-size:13px;margin:12px 0 6px">انتشار دائمی برای همه (آپلود در گیت‌هاب)</div><div class="acts"><button class="mini" id="ie1">فایل جمله‌های درس</button><button class="mini" id="ie2">فایل واژه‌های درس</button></div><div class="muted" style="font-size:12px;margin-top:8px">پس از دریافت، فایل را در گیت‌هاب آپلود کنید (نام فایل را تغییر ندهید؛ پوشه فرقی نمی‌کند ولی data/s بهتر است). تا آپلود، افزوده‌ها فقط در همین مرورگرند.</div>'+(ghInfo()?'<div class="acts" style="margin-top:8px"><a class="mini" target="_blank" rel="noopener" href="'+ghUploadUrl('data/s')+'" style="text-decoration:none">آپلود جمله‌ها در گیت‌هاب</a><a class="mini" target="_blank" rel="noopener" href="'+ghUploadUrl('data/w')+'" style="text-decoration:none">آپلود واژه‌ها</a></div>':'')+
   '<div class="acts" style="margin-top:12px"><button class="mini" id="id" style="background:#b3261e;color:#fff">حذف افزوده‌های این درس</button></div>';
   var cur=C.lessons[0],L=function(){return cur;},K_=function(){return $('#ik',el).value;};
   var existing=function(l){return DATA.filter(function(x){return x.lesson===l.code;}).map(function(x){return x.en.toLowerCase();});};
@@ -64,9 +64,8 @@ Sections['import']=function(el){
     if(navigator.clipboard)navigator.clipboard.writeText(tx).catch(function(){});
     $('#ir',el).innerHTML='<b>پرامپت کپی شد:</b><div class="muted" style="white-space:pre-wrap;margin-top:4px">'+esc(tx)+'</div>';
   };
-  $('#ie1',el).onclick=function(){var l=L();dl(l.code+'.json',JSON.stringify({lesson:l.code,items:DATA.filter(function(x){return x.lesson===l.code;})},null,1));};
-  $('#ie2',el).onclick=function(){var l=L();dl(l.code+'.json',JSON.stringify({lesson:l.code,items:(WORDS[l.code]||[]).concat(userWords(l.code,WORDS[l.code]))},null,1));};
-  $('#ie3',el).onclick=function(){dl('curriculum.json',JSON.stringify(C,null,1));};
+  $('#ie1',el).onclick=function(){var l=L();dl(l.code+'_s.json',JSON.stringify({lesson:l.code,items:DATA.filter(function(x){return x.lesson===l.code;})},null,1));};
+  $('#ie2',el).onclick=function(){var l=L();dl(l.code+'_w.json',JSON.stringify({lesson:l.code,items:(WORDS[l.code]||[]).concat(userWords(l.code,WORDS[l.code]))},null,1));};
   function setLesson(no,keepInput){
     no=Math.max(1,Math.min(C.lessons.length,no||1));cur=C.lessons[no-1];
     if(!keepInput)$('#in',el).value=no;
