@@ -1,0 +1,205 @@
+## 16
+Where can I buy a local SIM card? | کجا می‌توانم سیم‌کارت محلی بخرم؟
+Do you sell tourist SIM cards here? | اینجا سیم‌کارت توریستی می‌فروشید؟
+Does my phone support an eSIM? | آیا گوشی من از eSIM پشتیبانی می‌کند؟
+Can you activate the eSIM for me? | می‌توانید eSIM را برایم فعال کنید؟
+I need a plan with plenty of data. | یک بسته با حجم اینترنت بالا می‌خواهم.
+How much data is included in this? | چقدر حجم اینترنت در این بسته هست؟
+Does it include local calls and texts? | تماس و پیامک محلی هم شامل می‌شود؟
+Can I make international calls with it? | با آن می‌توانم تماس بین‌المللی بگیرم؟
+How long is this SIM card valid? | این سیم‌کارت تا کی اعتبار دارد؟
+Is there an unlimited data option? | گزینه اینترنت نامحدود هم دارید؟
+Do I need my passport to register? | برای ثبت‌نام باید پاسپورتم را نشان دهم؟
+Can you help me insert the card? | می‌توانید در جا زدن سیم‌کارت کمکم کنید؟
+Do you have a SIM ejector pin? | سوزن درآوردن سیم‌کارت دارید؟
+My phone needs to be unlocked first. | گوشی من اول باید آنلاک باشد.
+Is this phone locked to a carrier? | آیا این گوشی روی اپراتور قفل است؟
+Please check if it connects to 5G. | لطفاً چک کنید به 5G وصل می‌شود یا نه.
+The signal is very weak in here. | آنتن‌دهی اینجا خیلی ضعیف است.
+I have no service on my phone. | گوشی من اصلاً آنتن ندارد.
+Try turning airplane mode on and off. | حالت هواپیما را یک بار خاموش و روشن کن.
+Can you restart the device for me? | می‌توانید دستگاه را ریستارت کنید؟
+I need to top up my balance. | باید اعتبار سیم‌کارتم را شارژ کنم.
+Where can I buy a recharge voucher? | از کجا می‌توانم کارت شارژ بخرم؟
+Can I add more data later online? | بعداً می‌توانم آنلاین حجم اضافه کنم؟
+Is there an app to check usage? | اپلیکیشنی برای چک کردن مصرف هست؟
+How do I check my remaining data? | چطور باقی‌مانده حجمم را چک کنم؟
+What is my new local phone number? | شماره تلفن محلی جدیدم چیست؟
+Please write the number down for me. | لطفاً شماره را برایم یادداشت کنید.
+What is the customer service number? | شماره پشتیبانی مشتریان چیست؟
+Do you offer English customer support? | پشتیبانی انگلیسی هم دارید؟
+I accidentally enabled data roaming. | به‌طور اتفاقی رومینگ داده را روشن کردم.
+Turn off roaming to avoid extra fees. | رومینگ را خاموش کن تا هزینه اضافه نیفتد.
+My hotspot feature is not working. | قابلیت هات‌اسپات گوشی‌ام کار نمی‌کند.
+Does this plan allow tethering? | این بسته اجازه اشتراک‌گذاری اینترنت می‌دهد؟
+The internet speed feels very slow. | سرعت اینترنت خیلی کند به نظر می‌رسد.
+Are there any hidden activation fees? | هزینه فعال‌سازی پنهانی وجود دارد؟
+How much is the starter pack? | بسته شروع اولیه چقدر است؟
+Can I pay with a credit card? | می‌توانم با کارت اعتباری پرداخت کنم؟
+Is there free Wi-Fi in the airport? | در فرودگاه وای‌فای رایگان هست؟
+What is the Wi-Fi network name? | نام شبکه وای‌فای چیست؟
+Could you give me the Wi-Fi password? | می‌توانید رمز وای‌فای را به من بدهید؟
+Is the Wi-Fi password case-sensitive? | رمز وای‌فای به حروف بزرگ و کوچک حساس است؟
+I cannot connect to the hotel Wi-Fi. | نمی‌توانم به وای‌فای هتل وصل شوم.
+The connection keeps dropping every minute. | اتصال هر دقیقه قطع می‌شود.
+Where is the router located here? | مودم اینجا کجاست؟
+Can you reset the router, please? | لطفاً می‌توانید مودم را ریست کنید؟
+Do I need a VPN for this? | برای این کار به فیلترشکن نیاز دارم؟
+Public Wi-Fi is not very secure. | وای‌فای عمومی خیلی امن نیست.
+Avoid online banking on open networks. | روی شبکه‌های باز از بانکداری آنلاین پرهیز کنید.
+My phone battery is running very low. | شارژ باتری گوشی‌ام خیلی کم است.
+Where can I find a charging station? | کجا می‌توانم ایستگاه شارژ پیدا کنم؟
+Do you sell portable power banks? | پاوربانک قابل حمل می‌فروشید؟
+I need a USB-C charging cable. | یک کابل شارژ تایپ‌سی می‌خواهم.
+Do you have a travel plug adapter? | مبدل پریز مسافرتی دارید؟
+What type of outlets do you use? | اینجا از چه نوع پریزی استفاده می‌کنید؟
+Can I rent a pocket Wi-Fi device? | می‌توانم مودم جیبی اجاره کنم؟
+How much is the daily rental fee? | هزینه اجاره روزانه چقدر است؟
+Where do I return the pocket Wi-Fi? | مودم جیبی را کجا تحویل بدهم؟
+Is there a deposit for the device? | برای دستگاه ودیعه می‌گیرید؟
+My data finished faster than expected. | حجم اینترنتم زودتر از انتظار تمام شد.
+Can I upgrade to a bigger bundle? | می‌توانم به بسته بزرگ‌تری ارتقا دهم؟
+The QR code for eSIM won't scan. | کیوآرکد eSIM اسکن نمی‌شود.
+Let me enter the activation code manually. | بگذار کد فعال‌سازی را دستی وارد کنم.
+Are calls to emergency numbers free? | تماس با شماره‌های اضطراری رایگان است؟
+I lost my phone with the SIM. | گوشی‌ام با سیم‌کارت گم شده است.
+Please block my SIM card immediately. | لطفاً سیم‌کارتم را فوراً مسدود کنید.
+Can I get a replacement SIM card? | می‌توانم سیم‌کارت جایگزین بگیرم؟
+The screen says invalid SIM card. | روی صفحه نوشته سیم‌کارت نامعتبر است.
+Wipe the SIM chip and reinsert it. | تراشه سیم‌کارت را تمیز کن و دوباره جا بزن.
+Which mobile network has best coverage? | کدام اپراتور بهترین پوشش آنتن را دارد؟
+This carrier works great in mountains. | این اپراتور در کوهستان عالی کار می‌کند.
+Does the plan cover neighboring countries? | این بسته کشورهای همسایه را هم پوشش می‌دهد؟
+I am crossing the border tomorrow. | فردا از مرز رد می‌شوم.
+Will my data work in Europe? | اینترنتم در اروپا کار می‌کند؟
+Keep my home SIM for bank OTPs. | سیم‌کارت خودم را برای پیامک بانکی نگه می‌دارم.
+Use dual SIM settings on your phone. | از تنظیمات دو سیم‌کارت گوشی استفاده کن.
+Set the local SIM for mobile data. | سیم‌کارت محلی را برای اینترنت تنظیم کن.
+Keep voice calls on my main line. | تماس‌ها روی خط اصلی‌ام بماند.
+My WhatsApp still uses my old number. | واتس‌اپم هنوز از شماره قبلی‌ام استفاده می‌کند.
+You don't need to change messaging apps. | نیازی نیست شماره اپ‌های پیام‌رسان را عوض کنی.
+I can't send or receive text messages. | نمی‌توانم پیامک بفرستم یا دریافت کنم.
+Check the APN settings in your phone. | تنظیمات APN گوشی‌ات را چک کن.
+Can you text me the APN details? | می‌توانید اطلاعات APN را برایم پیامک کنید؟
+Video calls use a lot of data. | تماس تصویری حجم زیادی مصرف می‌کند.
+Switch to audio only to save data. | برای صرفه‌جویی روی تماس صوتی برو.
+Download offline maps before leaving hotel. | قبل از خروج از هتل نقشه آفلاین دانلود کن.
+Turn off automatic app updates on data. | آپدیت خودکار اپ‌ها روی اینترنت همراه را ببند.
+Thank you, the internet works now. | ممنون، الان اینترنت کار می‌کند.
+Let me run a quick speed test. | بگذار یک تست سرعت سریع بگیرم.
+Download speed is really fast here. | سرعت دانلود اینجا واقعاً بالاست.
+Upload speed is enough for photos. | سرعت آپلود برای عکس‌ها کافی است.
+Do I get a receipt for this? | برای این خرید رسید می‌گیرم؟
+Is taxes included in this price? | مالیات در این قیمت لحاظ شده است؟
+I will stick with the basic plan. | همان بسته پایه را برمی‌دارم.
+My phone is fully charged now. | گوشی‌ام الان کاملاً شارژ است.
+Remember to take your old SIM back. | یادت نرود سیم‌کارت قبلی‌ات را برداری.
+Put the old SIM in this pouch. | سیم‌کارت قبلی را توی این کیف کوچک بگذار.
+I'll top up again next week. | هفته آینده دوباره شارژ می‌کنم.
+Have a smooth and connected trip. | سفر راحت و همیشه آن‌لاین داشته باشید.
+Thanks for setting everything up fast. | ممنون که همه‌چیز را سریع راه انداختید.
+Goodbye and have a great day. | خداحافظ و روز خوبی داشته باشید.
+# تعداد: ۱۰۰
+
+## 17
+What is the weather like today? | هوا امروز چطور است؟
+Let's check the forecast for tomorrow. | پیش‌بینی هوا برای فردا را چک کنیم.
+Is it going to rain this afternoon? | آیا امروز عصر باران می‌بارد؟
+There is a chance of light showers. | احتمال رگبارهای خفیف وجود دارد.
+Do we need to carry an umbrella? | لازم است چتر با خودمان ببریم؟
+Better bring a light rain jacket. | بهتر است یک بارانی سبک بیاورید.
+It looks cloudy and overcast outside. | بیرون ابری و گرفته به نظر می‌رسد.
+The sun should come out by noon. | خورشید تا ظهر باید دربیاید.
+It is sunny and warm right now. | الان آفتابی و گرم است.
+Don't forget to put on sunscreen. | یادتان نرود ضدآفتاب بزنید.
+The UV index is very high today. | شاخص فرابنفش امروز خیلی بالاست.
+Wear sunglasses and a wide hat. | عینک آفتابی و کلاه لبه‌دار بزنید.
+How hot will it get this afternoon? | امروز عصر چقدر گرم می‌شود؟
+It will reach thirty-five degrees Celsius. | دما به سی‌وپنج درجه سانتی‌گراد می‌رسد.
+It feels much hotter with the humidity. | با این رطوبت هوا خیلی گرم‌تر حس می‌شود.
+The air is so dry and dusty. | هوا خیلی خشک و گردوخاکی است.
+Let's stay in the shade for now. | فعلاً در سایه بمانیم.
+Drink plenty of water in this heat. | در این گرما آب فراوان بنوشید.
+The heatwave is lasting all week. | موج گرما کل هفته ادامه دارد.
+I'm glad the hotel has air conditioning. | خوشحالم که هتل کولر دارد.
+It is breezy near the waterfront. | نزدیک ساحل نسیم خنکی می‌آید.
+The wind is picking up very fast. | باد دارد خیلی سریع شدید می‌شود.
+Hold onto your hat in this wind. | در این باد حواست به کلاهت باشد.
+It's getting chilly after sunset. | بعد از غروب آفتاب هوا خنک می‌شود.
+You'll need a sweater for dinner. | برای شام یک پلیور لازم دارید.
+What is the temperature right now? | دما الان چند درجه است؟
+It's around ten degrees outside. | بیرون حدود ده درجه است.
+It feels colder than the thermometer says. | هوا از چیزی که دماسنج می‌گوید سردتر حس می‌شود.
+Because of the strong wind chill. | به خاطر سوز و باد شدید است.
+Is it supposed to snow tonight? | قرار است امشب برف ببارد؟
+Yes, heavy snow is expected overnight. | بله، شب برف سنگینی پیش‌بینی می‌شود.
+The roads might be icy tomorrow morning. | جاده‌ها ممکن است فردا صبح یخبندان باشند.
+Wear boots with good grip outside. | برای بیرون چکمه با عاج خوب بپوشید.
+The fog is very thick this morning. | مه امروز صبح خیلی غلیظ است.
+Visibility on the highway is low. | دید در بزرگراه کم است.
+Our flight got delayed due to fog. | پروازمان به خاطر مه تأخیر خورد.
+A thunderstorm is heading our way. | یک طوفان همراه با رعدوبرق در راه است.
+Stay indoors until the storm passes. | تا رد شدن طوفان داخل بمانید.
+Did you see that lightning flash? | آن رعدوبرق را دیدی؟
+The thunder shook the whole window. | صدای رعد کل پنجره را لرزاند.
+The streets are flooding after rain. | خیابان‌ها بعد از باران دچار آب‌گرفتگی شده‌اند.
+Let's wait inside the cafe awhile. | کمی توی کافه منتظر بمانیم.
+It stopped raining, let's head out. | باران بند آمد، بیایید بزنیم بیرون.
+Look at that rainbow over the bay. | آن رنگین‌کمان بالای خلیج را ببین.
+The weather here changes every hour. | هوای اینجا هر ساعت عوض می‌شود.
+Always dress in layers when traveling. | در سفر همیشه چندلایه لباس بپوشید.
+What is the best season to visit? | بهترین فصل برای سفر به اینجا کی است؟
+Spring is mild with lovely blooms. | بهار ملایم و پر از شکوفه‌های زیباست.
+Autumn brings crisp air and colors. | پاییز هوای خنک و رنگ‌های قشنگ می‌آورد.
+Winters are harsh and freezing here. | زمستان‌های اینجا سخت و یخبندان است.
+Summers are hot and very crowded. | تابستان‌ها گرم و خیلی شلوغ است.
+Is it monsoon season right now? | الان فصل باران‌های موسمی است؟
+Typhoons sometimes hit in late August. | گاهی اواخر آگوست طوفان‌های بزرگ می‌آید.
+Check local weather alerts before hiking. | قبل از کوهنوردی هشدارهای هواشناسی محلی را چک کن.
+Is the sea calm for boating today? | دریا امروز برای قایق‌سواری آرام است؟
+The waves are too rough right now. | موج‌ها الان خیلی خشن و بلندند.
+The ferry might be canceled for wind. | ممکن است کشتی به خاطر باد لغو شود.
+I packed the wrong clothes for this. | برای این هوا لباس اشتباهی آورده‌ام.
+Where can I buy a cheap umbrella? | کجا می‌توانم یک چتر ارزان بخرم؟
+My shoes are completely soaked through. | کفش‌هایم کاملاً خیس آب شده است.
+Let's dry our jackets by the heater. | ژاکت‌هایمان را کنار بخاری خشک کنیم.
+The morning air feels so fresh. | هوای صبح خیلی تازه و دلپذیر است.
+There is not a single cloud today. | امروز حتی یک ابر هم در آسمان نیست.
+It's the perfect day for sightseeing. | روز فوق‌العاده‌ای برای گشت‌وگذار است.
+I love cool, crisp autumn mornings. | صبح‌های خنک و باطراوت پاییزی را دوست دارم.
+It's too hot to walk around midday. | ظهر هوا برای پیاده‌روی زیادی گرم است.
+Let's visit the museum during rain. | موقع باران به موزه برویم.
+The weather app says eighty percent rain. | اپ هواشناسی هشتاد درصد احتمال باران می‌گوید.
+Is that Fahrenheit or Celsius? | آن به فارنهایت است یا سانتی‌گراد؟
+We usually use Celsius degrees here. | ما اینجا معمولاً از درجه سانتی‌گراد استفاده می‌کنیم.
+Can you convert that to Fahrenheit? | می‌توانید آن را به فارنهایت تبدیل کنید؟
+My weather widget didn't update yet. | ویجت هواشناسی‌ام هنوز آپدیت نشده.
+The sky is clearing up rapidly. | آسمان دارد سریع صاف می‌شود.
+There's a gentle breeze through trees. | نسیم ملایمی بین درختان می‌وزد.
+It's freezing cold, wear your gloves. | هوا یخبندان است، دستکش‌هایت را بپوش.
+Don't forget a scarf for your neck. | شال‌گردن یادت نرود.
+My hands are completely numb from cold. | دست‌هایم از سرما کاملاً بی‌حس شده.
+Let's grab a hot chocolate inside. | برویم داخل یک شکلات داغ بخوریم.
+The sunrise looks crystal clear today. | طلوع آفتاب امروز خیلی شفاف است.
+The sunset will be around seven. | غروب آفتاب حوالی ساعت هفت است.
+It was pouring heavily ten minutes ago. | ده دقیقه پیش شدید می‌بارید.
+Now it's just a light drizzle. | الان فقط یک نم‌نم باران سبک است.
+The pavement is very slippery outside. | سنگفرش بیرون خیلی لیز است.
+Watch your step on wet stairs. | روی پله‌های خیس مراقب قدم‌هایت باش.
+Is hail expected with this storm? | آیا با این طوفان تگرگ هم پیش‌بینی می‌شود؟
+The temperature drops fast at night. | دما شب‌ها خیلی سریع پایین می‌آید.
+Does the mountain top have snow? | آیا بالای قله کوه برف دارد؟
+The weather forecast was totally wrong. | پیش‌بینی هواشناسی کاملاً اشتباه بود.
+That's typical unpredictable mountain weather. | این همان هوای غیرقابل‌پیش‌بینی کوهستان است.
+I'm sweating just walking five minutes. | فقط با پنج دقیقه پیاده‌روی خیس عرق شدم.
+At least there's no humidity here. | حداقل اینجا رطوبت ندارد.
+Wait until the heat cools down. | صبر کن تا شدت گرما کم شود.
+Let's do the tour early morning. | تور را صبح زود انجام دهیم.
+It feels like paradise right now. | الان هوا مثل بهشت است.
+I hope the weather holds tomorrow. | امیدوارم فردا هوا خوب بماند.
+We got really lucky with weather. | در مورد هوا واقعاً شانس آوردیم.
+Keep an eye on the dark clouds. | حواست به آن ابرهای تیره باشد.
+Let's head back before it pours. | قبل از اینکه شدید ببارد برگردیم.
+Stay warm and enjoy your evening. | گرم بمانید و از عصرتان لذت ببرید.
+Have a wonderful sunny day ahead. | روز آفتابی فوق‌العاده‌ای پیش رو داشته باشید.
+# تعداد: ۱۰۰
