@@ -1,0 +1,202 @@
+## 13
+Where is the nearest pharmacy? | نزدیک‌ترین داروخانه کجاست؟
+I need something for a headache. | چیزی برای سردرد می‌خواهم.
+Do you have anything for a fever? | برای تب چیزی دارید؟
+My throat really hurts today. | گلویم امروز خیلی درد می‌کند.
+Can I get this without a prescription? | می‌توانم این را بدون نسخه بگیرم؟
+The pharmacist gave me these drops. | داروساز این قطره‌ها را به من داد.
+How often should I take this pill? | هر چند وقت یک‌بار باید این قرص را بخورم؟
+Should I take it before or after meals? | قبل یا بعد از غذا بخورم؟
+Is there any side effect like drowsiness? | عارضه‌ای مثل خواب‌آلودگی دارد؟
+Can I take this with other medicine? | می‌توانم این را با داروی دیگری بخورم؟
+Do you have a generic version? | نسخه مشابه ارزان‌تر هم دارید؟
+This cough syrup tastes terrible. | این شربت سرفه طعم وحشتناکی دارد.
+I have a runny nose and sneezing. | آبریزش بینی و عطسه دارم.
+Do you sell adhesive bandages here? | اینجا چسب زخم می‌فروشید؟
+I need antiseptic cream for a cut. | برای بریدگی کرم ضدعفونی‌کننده می‌خواهم.
+Where are the painkillers located? | مسکن‌ها کجا هستند؟
+Can you check my blood pressure? | می‌توانید فشار خونم را چک کنید؟
+Do you have a digital thermometer? | دماسنج دیجیتال دارید؟
+I need allergy pills for spring. | برای آلرژی بهاری قرص می‌خواهم.
+Are these vitamins suitable for kids? | این ویتامین‌ها برای بچه‌ها مناسب است؟
+I need to see a doctor urgently. | باید فوراً یک دکتر ببینم.
+Can I book an appointment for today? | می‌توانم برای امروز وقت بگیرم؟
+Do you accept international travel insurance? | بیمه مسافرتی بین‌المللی قبول می‌کنید؟
+Please fill out this medical form. | لطفاً این فرم پزشکی را پر کنید.
+What are your main symptoms? | علائم اصلی شما چیست؟
+I have had stomach pain since morning. | از صبح دل‌درد دارم.
+I feel dizzy and a bit nauseous. | احساس سرگیجه و کمی حالت تهوع دارم.
+Do you have any drug allergies? | به دارویی حساسیت دارید؟
+I am allergic to penicillin. | به پنی‌سیلین حساسیت دارم.
+Are you pregnant or breastfeeding? | باردار هستید یا شیر می‌دهید؟
+Let me listen to your chest. | بگذارید به قفسه سینه‌تان گوش دهم.
+Take a deep breath and hold it. | یک نفس عمیق بکشید و نگه دارید.
+Open your mouth and say ah. | دهانتان را باز کنید و بگویید آه.
+Your temperature is a little high. | دمای بدنتان کمی بالاست.
+It looks like a mild infection. | به نظر می‌رسد یک عفونت خفیف باشد.
+You need plenty of rest and fluids. | به استراحت و مایعات فراوان نیاز دارید.
+I will write a prescription for you. | برایتان نسخه می‌نویسم.
+Take one tablet twice a day. | روزی دو بار یک قرص بخورید.
+Finish the whole antibiotic course. | کل دوره آنتی‌بیوتیک را تمام کنید.
+Come back if it gets worse. | اگر بدتر شد دوباره بیایید.
+Where is the nearest hospital? | نزدیک‌ترین بیمارستان کجاست؟
+Take me to the emergency room. | مرا به بخش اورژانس ببرید.
+There has been a minor accident. | یک تصادف جزئی اتفاق افتاده است.
+He twisted his ankle while running. | موقع دویدن مچ پایش پیچ خورد.
+She has a high fever and chills. | تب بالا و لرز دارد.
+Is the bone broken or sprained? | استخوان شکسته یا رگ‌به‌رگ شده است؟
+We need an X-ray right away. | همین الان به عکس‌برداری نیاز داریم.
+The nurse will clean the wound. | پرستار زخم را تمیز می‌کند.
+Does this need stitches? | این نیاز به بخیه دارد؟
+You should keep the bandage dry. | باید پانسمان را خشک نگه دارید.
+Can I get a pain shot? | می‌توانم مسکن تزریقی بگیرم؟
+How long will the recovery take? | بهبودی چقدر طول می‌کشد؟
+Should I apply ice or heat? | یخ بگذارم یا کمپرس گرم؟
+Avoid lifting heavy things this week. | این هفته از بلند کردن وسایل سنگین خودداری کنید.
+I have a migraine since yesterday. | از دیروز میگرن دارم.
+My back hurts when I sit. | وقتی می‌نشینم کمرم درد می‌کند.
+I think I have food poisoning. | فکر می‌کنم مسمومیت غذایی گرفته‌ام.
+Do you have rehydration salts? | پودر او‌آر‌اس یا سرم خوراکی دارید؟
+I feel a sharp pain in my side. | در پهلویم درد تیز حس می‌کنم.
+My ears feel blocked on the flight. | توی پرواز گوش‌هایم گرفته است.
+Do you have ear drops for pressure? | قطره گوش برای فشار دارید؟
+I got a sunburn at the beach. | در ساحل آفتاب‌سوخته شدم.
+Put this soothing gel on it. | این ژل تسکین‌دهنده را رویش بزنید.
+I have a toothache on the left. | سمت چپ دندان‌درد دارم.
+Can a dentist see me today? | دندان‌پزشک می‌تواند امروز مرا ببیند؟
+The filling fell out this morning. | پرکردگی دندانم امروز صبح افتاد.
+My gums are bleeding a little. | لثه‌هایم کمی خونریزی دارد.
+Is it safe to drink cold water? | نوشیدن آب سرد ضرری ندارد؟
+I need a medical note for work. | برای محل کار گواهی پزشکی می‌خواهم.
+How much is the consultation fee? | هزینه ویزیت چقدر است؟
+Can I pay by credit card? | می‌توانم با کارت اعتباری پرداخت کنم؟
+Please wait in the reception area. | لطفاً در بخش پذیرش منتظر بمانید.
+Your turn is next, please. | نوبت بعدی شماست، بفرمایید.
+The doctor is running late today. | دکتر امروز کمی تأخیر دارد.
+Do you have an English-speaking doctor? | پزشک انگلیسی‌زبان دارید؟
+I need a translator for this visit. | برای این ویزیت مترجم می‌خواهم.
+Can you explain that more slowly? | می‌توانید آن را آرام‌تر توضیح دهید؟
+Where can I get a blood test? | کجا می‌توانم آزمایش خون بدهم؟
+Do I need to fast beforehand? | باید از قبل ناشتا باشم؟
+The results will be ready tomorrow. | جواب‌ها فردا آماده می‌شود.
+I have a rash on my arms. | روی دست‌هایم کهیر زده است.
+Does it itch or burn? | خارش دارد یا سوزش؟
+Try not to scratch the area. | سعی کنید آن قسمت را نخارانید.
+I feel short of breath. | تنگی نفس دارم.
+Please sit down and relax. | لطفاً بنشینید و آرام باشید.
+Are you having chest pain? | درد قفسه سینه دارید؟
+I have asthma and forgot my inhaler. | آسم دارم و اسپری‌ام را جا گذاشتم.
+Do you have a spare inhaler here? | اینجا اسپری اضافه دارید؟
+My vision is a bit blurry. | دیدم کمی تار است.
+I should get my eyes checked. | باید چشم‌هایم را معاینه کنم.
+I lost my contact lens earlier. | کمی قبل لنزم افتاد.
+Do you sell saline solution? | محلول شست‌وشوی لنز می‌فروشید؟
+I am feeling much better now. | الان خیلی بهترم.
+Thank you for taking good care. | ممنون که خوب رسیدگی کردید.
+Can I get a copy of the report? | می‌توانم یک کپی از گزارش بگیرم؟
+Where is the exit from this ward? | خروجی این بخش کجاست؟
+Don't forget to take your receipt. | یادتان نرود رسیدتان را بگیرید.
+Have a safe trip home. | سفر برگشت بی‌خطری داشته باشید.
+Wish you a speedy recovery. | آرزوی بهبودی سریع دارم.
+# تعداد: ۱۰۰
+
+## 14
+Where can I exchange money here? | اینجا کجا می‌توانم پول تبدیل کنم؟
+What is the exchange rate today? | نرخ تبدیل ارز امروز چقدر است؟
+Do you charge any commission fee? | کارمزد هم می‌گیرید؟
+I want to change euros to dollars. | می‌خواهم یورو را به دلار تبدیل کنم.
+Can I see the rate board please? | می‌توانم تابلوی نرخ‌ها را ببینم؟
+The bills should be clean and undamaged. | اسکناس‌ها باید تمیز و سالم باشند.
+Do you accept torn or old notes? | اسکناس پاره یا قدیمی قبول می‌کنید؟
+Please count the cash in front of me. | لطفاً پول نقد را جلوی من بشمارید.
+Can I have smaller bills instead? | می‌توانم در عوض اسکناس خرد بگیرم؟
+Give me some coins for the bus. | برای اتوبوس کمی سکه بدهید.
+Where is the nearest ATM machine? | نزدیک‌ترین خودپرداز کجاست؟
+Does this ATM support foreign cards? | این خودپرداز کارت خارجی قبول می‌کند؟
+I forgot my PIN number. | رمز کارت خود را فراموش کرده‌ام.
+The machine swallowed my bank card. | دستگاه کارت بانکی من را بلعید.
+My card was declined at checkout. | کارتم پای صندوق رد شد.
+I need to call my bank immediately. | باید فوراً به بانکم زنگ بزنم.
+Can I use contactless payment here? | اینجا می‌توانم بدون تماس پرداخت کنم؟
+Do you accept Apple Pay or Google Pay? | اپل‌پی یا گوگل‌پی قبول می‌کنید؟
+Is there a minimum for card payments? | برای پرداخت با کارت حداقل مبلغی هست؟
+Can I pay half cash, half card? | می‌توانم نصف نقد و نصف کارت بدهم؟
+I want to open a bank account. | می‌خواهم حساب بانکی باز کنم.
+What documents do I need for that? | برای آن چه مدارکی لازم است؟
+I need to transfer money abroad. | باید به خارج پول حواله کنم.
+How long does an international transfer take? | حواله بین‌المللی چقدر طول می‌کشد؟
+What is the SWIFT code for this branch? | کد سوئیفت این شعبه چیست؟
+I need a bank statement for visa. | برای ویزا صورت‌حساب بانکی می‌خواهم.
+Can you stamp this document for me? | می‌توانید این مدرک را برایم مهر کنید؟
+I want to withdraw some cash today. | امروز می‌خواهم کمی پول نقد برداشت کنم.
+What is the daily withdrawal limit? | سقف برداشت روزانه چقدر است؟
+I need to deposit this check. | باید این چک را واریز کنم.
+Has the payment cleared yet? | پرداخت هنوز تسویه شده است؟
+There is a mistake on my receipt. | در رسید من اشتباهی هست.
+I was charged twice for this. | برای این مورد دو بار از من کسر شده.
+Can you refund the extra amount? | می‌توانید مبلغ اضافه را برگردانید؟
+How many days does a refund take? | استرداد وجه چند روز طول می‌کشد؟
+I lost my wallet with my cards. | کیف پولم با کارت‌ها گم شده است.
+I need to block my credit card. | باید کارت اعتباری‌ام را مسدود کنم.
+Who is the bank manager on duty? | مدیر شعبه‌ای که الان حضور دارد کیست؟
+Please write down the reference number. | لطفاً شماره پیگیری را یادداشت کنید.
+Is this receipt valid for tax refund? | این رسید برای بازگشت مالیات معتبر است؟
+Where is the tax-free refund desk? | باجه بازگشت مالیات بدون عوارض کجاست؟
+I need to show my passport here. | اینجا باید پاسپورتم را نشان دهم.
+Can I pay in the local currency? | می‌توانم به ارز محلی پرداخت کنم؟
+Dynamic currency conversion is usually expensive. | تبدیل ارز لحظه‌ای معمولاً گران درمی‌آید.
+Please charge my card in local currency. | لطفاً کارتم را به ارز محلی بکشید.
+Do you have a money belt for travel? | کمربند پول برای سفر دارید؟
+Keep your PIN hidden when typing. | موقع زدن رمز، حواستان باشد دیده نشود.
+I need to verify my identity first. | اول باید هویتم را تأیید کنم.
+My account is temporarily frozen. | حساب من موقتاً مسدود شده است.
+Why was this transaction flagged? | چرا این تراکنش مشکوک اعلام شد؟
+I authorize this payment on my app. | این پرداخت را در اپ خودم تأیید می‌کنم.
+Do you have traveler's checks? | چک مسافرتی دارید؟
+The exchange booth is closed now. | صرافی الان بسته است.
+Try the bank inside the mall. | بانک داخل مرکز خرید را امتحان کنید.
+What are the banking hours here? | ساعت کاری بانک‌ها اینجا چطور است؟
+Banks are closed on Sunday mornings. | بانک‌ها صبح یکشنبه تعطیل‌اند.
+I need a receipt for my expenses. | برای هزینه‌هایم رسید می‌خواهم.
+Can you split the bill between us? | می‌توانید صورت‌حساب را بین ما نصف کنید؟
+I owe you ten dollars for coffee. | بابت قهوه ده دلار به شما بدهکارم.
+Let me pay you back via transfer. | بگذار با انتقال پول حسابت را صاف کنم.
+Do you carry foreign currency notes? | اسکناس ارز خارجی دارید؟
+This note looks a bit fake. | این اسکناس کمی تقلبی به نظر می‌رسد.
+Can you check it under the light? | می‌توانید زیر نور بررسی‌اش کنید؟
+I prefer larger bills for my safe. | برای گاوصندوق اسکناس درشت‌تر ترجیح می‌دهم.
+Is there a fee for cash advance? | دریافت وجه نقد با کارت کارمزد دارد؟
+My online banking isn't loading. | اینترنت‌بانکم بالا نمی‌آید.
+I need to reset my banking password. | باید رمز بانکی‌ام را ریست کنم.
+Please send a verification code to email. | لطفاً کد تأیید را به ایمیل بفرستید.
+I didn't make this purchase online. | این خرید اینترنتی را من نکرده‌ام.
+I want to dispute a transaction. | می‌خواهم به یک تراکنش اعتراض کنم.
+How much balance is left on card? | چقدر موجودی روی کارت مانده است؟
+The interest rate seems very low. | نرخ سود خیلی پایین به نظر می‌رسد.
+Do you offer student accounts here? | اینجا حساب دانشجویی دارید؟
+I need to update my phone number. | باید شماره تلفنم را به‌روز کنم.
+Is there a queue for the teller? | برای باجه صندوق صف هست؟
+Take a number from that machine. | از آن دستگاه نوبت بگیرید.
+Now serving number forty-two. | الان نوبت شماره چهل‌ودو است.
+Can I pay my utility bill here? | می‌توانم قبض آب و برق را اینجا بدهم؟
+What is the service charge today? | کارمزد خدمات امروز چقدر است؟
+I need a currency converter app. | یک اپ تبدیل ارز نیاز دارم.
+The dollar went up against the euro. | دلار در برابر یورو بالا رفت.
+Inflation is affecting prices everywhere. | تورم همه‌جا روی قیمت‌ها اثر گذاشته.
+Please keep a copy for records. | لطفاً یک نسخه برای بایگانی نگه دارید.
+Your PIN has been changed successfully. | رمز شما با موفقیت تغییر کرد.
+Don't share your CVV code. | کد CVV را با کسی به اشتراک نگذارید.
+I need to pick up a wire. | باید یک حواله بانکی تحویل بگیرم.
+Is my ID enough for pickup? | برای تحویل گرفتن، کارت شناسایی کافی است؟
+Can I get a cash receipt? | می‌توانم رسید نقدی بگیرم؟
+Thank you for your help today. | بابت کمک امروزتان ممنونم.
+Have a great rest of your day. | بقیه روزتان عالی باشد.
+Sorry for the long wait. | بابت انتظار طولانی عذرخواهی می‌کنم.
+Everything is settled, thank you. | همه‌چیز تسویه شد، ممنون.
+Let me double-check the total. | بگذار جمع کل را دوباره چک کنم.
+I don't have change for a hundred. | برای صدتایی خرد ندارم.
+Could you break this fifty for me? | می‌توانید این پنجاه‌تایی را برایم خرد کنید؟
+We only accept exact change here. | اینجا فقط پول دقیق قبول می‌کنیم.
+That's a very fair rate. | نرخ بسیار منصفانه‌ای است.
+I'll come back tomorrow morning. | فردا صبح برمی‌گردم.
+# تعداد: ۱۰۰
