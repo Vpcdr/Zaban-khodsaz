@@ -1,0 +1,157 @@
+## 40
+Where is the bookstore near here? | کتاب‌فروشی این نزدیکی کجاست؟
+I am looking for a travel guide. | دنبال یک راهنمای سفر می‌گردم.
+Do you have this novel in English? | این رمان را به انگلیسی دارید؟
+Is it available in paperback or hardcover? | نسخه شومیز دارد یا گالینگور؟
+Where is the fiction section located? | بخش داستان و رمان کجاست؟
+Can you recommend a good mystery book? | می‌توانید یک کتاب معمایی خوب پیشنهاد دهید؟
+Who is the author of this book? | نویسنده این کتاب کیست؟
+Is this a recent translation? | این ترجمه جدیدی است؟
+Let's read the summary on the back. | خلاصه پشت جلد را بخوانیم.
+Do you have a reading corner here? | اینجا گوشه مطالعه دارید؟
+Can I order this book if out of stock? | اگر موجود نباشد می‌توانم سفارش دهم؟
+How long does a special order take? | سفارش ویژه چقدر طول می‌کشد؟
+Do you sell used or secondhand books? | کتاب دست‌دوم هم می‌فروشید؟
+Where is the children's book aisle? | راهروی کتاب کودک کجاست؟
+I need a bilingual dictionary for study. | برای درس خواندن یک دیکشنری دوزبانه می‌خواهم.
+Is there a student discount on textbooks? | کتاب‌های درسی تخفیف دانشجویی دارد؟
+Where is the stationery department? | بخش لوازم‌التحریر کجاست؟
+I need a few blue ballpoint pens. | چند تا خودکار آبی می‌خواهم.
+Do these gel pens smudge easily? | این خودکارهای ژله‌ای راحت پخش می‌شوند؟
+I'm looking for a fine-liner marker. | دنبال یک ماژیک راپید نازک هستم.
+Do you have highlighters in pastel colors? | هایلایتر رنگ پاستلی دارید؟
+Can I test how this pen writes? | می‌توانم تست کنم این خودکار چطور می‌نویسد؟
+Give me a ruled A5 notebook. | یک دفتر خط‌دار A5 بدهید.
+Do you carry dotted notebooks for journaling? | دفتر نقطه‌دار برای ژورنال‌نویسی دارید؟
+I need sticky notes and page flags. | یادداشت چسبنده و برچسب صفحه می‌خواهم.
+Where are the paper clips and staples? | گیره کاغذ و منگنه کجاست؟
+Do you sell a mini stapler? | منگنه کوچک هم می‌فروشید؟
+I need refillable mechanical pencils. | مداد مکانیکی با نوک یدکی می‌خواهم.
+What lead thickness do you have? | ضخامت نوک چه سایزهایی دارید؟
+Give me a soft rubber eraser. | یک پاک‌کن نرم بدهید.
+Where is the correction tape kept? | غلط‌گیر نواری کجا نگه داشته می‌شود؟
+I need a metal pencil sharpener. | یک مدادتراش فلزی می‌خواهم.
+Do you have a thirty-centimeter ruler? | خط‌کش سی‌سانتی‌متری دارید؟
+I'm looking for clear document folders. | دنبال پوشه شفاف مدارک هستم.
+Do you sell envelopes in different sizes? | پاکت نامه در سایزهای مختلف می‌فروشید؟
+I need packing tape and scissors. | چسب پهن و قیچی می‌خواهم.
+Where are the art supplies and sketchbooks? | لوازم هنری و دفتر اسکچ کجاست؟
+Give me a pack of index cards. | یک بسته برگه فیش‌برداری بدهید.
+Do you have desk organizers or trays? | نظم‌دهنده یا سینی رومیزی دارید؟
+Can I buy a refillable fountain pen? | می‌توانم یک خودنویس قابل شارژ بخرم؟
+Do you sell bottled ink for it? | جوهر شیشه‌ای برایش می‌فروشید؟
+This calendar is for next year. | این تقویم برای سال آینده است.
+I need a pocket planner for trips. | برای سفر یک سررسید جیبی می‌خواهم.
+Do you have bookmarks made of metal? | نشانک کتاب فلزی دارید؟
+Can you gift-wrap this book for me? | می‌توانید این کتاب را برایم کادوپیچ کنید؟
+Is there a loyalty card for readers? | کارت وفاداری برای کتاب‌خوان‌ها هست؟
+I'll take this one, thank you. | این یکی را برمی‌دارم، ممنون.
+Where is the checkout counter? | صندوق پرداخت کجاست؟
+Please put it in a paper bag. | لطفاً در یک کیسه کاغذی بگذارید.
+Have a great time reading! | از خواندنش حسابی لذت ببرید!
+# تعداد: ۱۰۰
+
+## 41
+What do you do for a living? | شغلتان چیست؟
+I work as a software engineer. | مهندس نرم‌افزار هستم.
+She is a graphic designer at an agency. | او طراح گرافیک در یک آژانس است.
+He runs his own small business. | او کسب‌وکار کوچک خودش را اداره می‌کند.
+I'm currently a university student. | در حال حاضر دانشجوی دانشگاهم.
+I work remotely from home most days. | بیشتر روزها دورکاری و از خانه کار می‌کنم.
+I'm in the marketing department. | در بخش بازاریابی هستم.
+We manage social media campaigns. | کمپین‌های شبکه‌های اجتماعی را مدیریت می‌کنیم.
+I teach English at a language school. | در یک آموزشگاه زبان انگلیسی تدریس می‌کنم.
+She works as a nurse in pediatrics. | او در بخش کودکان پرستار است.
+He is a licensed pharmacist. | او داروساز دارای مجوز است.
+I'm an accountant for a retail firm. | حسابدار یک شرکت خرده‌فروشی هستم.
+We handle logistics and supply chains. | امور لجستیک و زنجیره تامین را انجام می‌دهیم.
+I work in customer support by chat. | در پشتیبانی مشتریان از طریق چت کار می‌کنم.
+She is a project manager in tech. | او مدیر پروژه در حوزه فناوری است.
+He owns a neighborhood bakery. | او صاحب یک نانوایی محلی است.
+I'm a freelance translator and editor. | مترجم و ویراستار آزاد هستم.
+I just started a new role last week. | هفته گذشته در یک نقش جدید شروع کردم.
+I'm between jobs right now. | الان بین دو شغل هستم.
+I'm looking for a full-time position. | دنبال یک موقعیت تمام‌وقت هستم.
+Do you prefer part-time or contract work? | کار پاره‌وقت را ترجیح می‌دهید یا قراردادی؟
+I work on a hybrid schedule. | به‌صورت ترکیبی و هیبریدی کار می‌کنم.
+My company is based in Berlin. | شرکت من در برلین مستقر است.
+We have a team of twelve people. | یک تیم دوازده‌نفره داریم.
+I report directly to the operations director. | مستقیم به مدیر عملیات گزارش می‌دهم.
+I'm responsible for client onboarding. | مسئول فرآیند پذیرش مشتریان هستم.
+She specializes in data analytics. | او در تحلیل داده تخصص دارد.
+He works as an architect in town. | او در شهر معمار است.
+I'm training to become a chef. | دارم برای آشپز شدن آموزش می‌بینم.
+We run a small tour agency. | یک آژانس تور کوچک اداره می‌کنیم.
+I work in human resources and recruiting. | در منابع انسانی و استخدام کار می‌کنم.
+I'm a civil engineer on site. | مهندس عمران در پروژه هستم.
+She is a content writer for blogs. | او نویسنده محتوا برای وبلاگ‌هاست.
+He drives a delivery van locally. | او در سطح شهر ون پخش می‌راند.
+I'm an interior designer for homes. | طراح دکوراسیون داخلی منازل هستم.
+We do legal consulting for startups. | برای استارتاپ‌ها مشاوره حقوقی می‌دهیم.
+I work at a hotel front desk. | در پذیرش یک هتل کار می‌کنم.
+She is a photographer for events. | او عکاس رویدادها و مراسم است.
+He repairs medical equipment. | او تجهیزات پزشکی تعمیر می‌کند.
+I'm a researcher at a lab. | در یک آزمایشگاه پژوهشگرم.
+How long have you been in this field? | چقدر است در این حوزه فعالیت می‌کنید؟
+I've been doing this for five years. | پنج سال است این کار را می‌کنم.
+I switched careers two years ago. | دو سال پیش تغییر شغل دادم.
+It's a fast-paced industry to be in. | صنعت پرجنب‌وجوشی برای کار کردن است.
+I really enjoy collaborating with designers. | واقعاً از همکاری با طراح‌ها لذت می‌برم.
+The commute takes about forty minutes. | رفت‌وآمد حدود چهل دقیقه طول می‌کشد.
+We have flexible working hours. | ساعت کاری انعطاف‌پذیر داریم.
+I'm on call once a month. | ماهی یک بار کشیک آن‌کال دارم.
+It's challenging, but very rewarding. | چالش‌برانگیز است، اما بسیار رضایت‌بخش است.
+Nice to learn about your work. | خوشحال شدم درباره کارتان دانستم.
+# تعداد: ۱۰۰
+
+## 42
+Thank you for inviting me to interview. | ممنون که مرا به مصاحبه دعوت کردید.
+It is great to meet you in person. | از دیدنتان از نزدیک خیلی خوشحالم.
+Can you tell me about yourself? | می‌توانید کمی درباره خودتان بگویید؟
+I have six years of experience in sales. | شش سال سابقه کار در فروش دارم.
+What drew you to this role? | چه چیزی شما را به این نقش جذب کرد؟
+I really admire your company's product. | واقعاً محصول شرکت شما را تحسین می‌کنم.
+What do you know about our company? | درباره شرکت ما چه می‌دانید؟
+I read your recent annual report. | گزارش سالانه اخیرتان را خواندم.
+What is your biggest professional strength? | بزرگ‌ترین نقطه قوت حرفه‌ای شما چیست؟
+I'm strong at solving complex problems. | در حل مسائل پیچیده قوی هستم.
+What is one area you're improving? | در چه بخشی دارید خودتان را تقویت می‌کنید؟
+I used to overcommit, now I prioritize. | قبلاً زیاد تعهد می‌دادم، حالا اولویت‌بندی می‌کنم.
+Can you share a challenging project? | می‌توانید یک پروژه چالش‌برانگیز تعریف کنید؟
+We launched on time despite delays. | با وجود تأخیرها، پروژه را سر وقت لانچ کردیم.
+How do you handle tight deadlines? | چطور با ضرب‌الاجل‌های فشرده کنار می‌آیید؟
+I break tasks down and track progress. | کارها را خرد می‌کنم و پیشرفت را می‌سنجم.
+How do you resolve team conflicts? | چطور تعارض‌های تیمی را حل می‌کنید؟
+I listen first and focus on facts. | اول گوش می‌دهم و روی واقعیت‌ها تمرکز می‌کنم.
+Why are you leaving your current job? | چرا می‌خواهید از شغل فعلی‌تان جدا شوید؟
+I'm looking for more growth opportunities. | دنبال فرصت‌های رشد بیشتری هستم.
+Where do you see yourself in five years? | پنج سال دیگر خودتان را کجا می‌بینید؟
+Leading a product team or mentoring. | در حال رهبری یک تیم محصول یا منتورینگ.
+Are you comfortable working with remote teams? | با کار کردن با تیم‌های دورکار راحتید؟
+Yes, I've done it for three years. | بله، سه سال است این کار را می‌کنم.
+What tools do you use daily? | روزانه از چه ابزارهایی استفاده می‌کنید؟
+Excel, Jira, Slack, and SQL mostly. | بیشتر اکسل، جیرا، اسلک و SQL.
+Can you walk me through your resume? | می‌توانید رزومه‌تان را برایم توضیح دهید؟
+My last role focused on retention. | نقش آخرم روی حفظ مشتری متمرکز بود.
+Do you have any questions for us? | سؤالی از ما دارید؟
+What does success look like in ninety days? | موفقیت در نود روز اول چطور تعریف می‌شود؟
+Who would I be working with closely? | با چه کسانی از نزدیک همکاری خواهم داشت؟
+What is the team's biggest priority now? | بزرگ‌ترین اولویت تیم الان چیست؟
+How is performance reviewed here? | ارزیابی عملکرد اینجا چطور انجام می‌شود؟
+What are the next steps in hiring? | مراحل بعدی استخدام چیست؟
+When can you start if selected? | اگر انتخاب شوید کی می‌توانید شروع کنید؟
+I can give two weeks' notice. | می‌توانم دو هفته مهلت اطلاع‌رسانی بدهم.
+What are your salary expectations? | انتظارات حقوقی شما چیست؟
+I'm flexible based on the full package. | بر اساس کل پکیج مزایا انعطاف‌پذیرم.
+Does the offer include health benefits? | پیشنهاد شامل بیمه و مزایای درمانی هست؟
+Do you offer a training budget? | بودجه آموزشی هم در نظر می‌گیرید؟
+Is relocation support available for this? | برای این موقعیت حمایت جابه‌جایی هست؟
+May I take a moment to think? | می‌توانم لحظه‌ای فکر کنم؟
+Let me double-check that metric for you. | بگذارید آن شاخص را برایتان دقیق‌تر بگویم.
+I'd be happy to share references. | خوشحال می‌شوم معرف معرفی کنم.
+Can I send a portfolio link afterward? | می‌توانم بعداً لینک نمونه‌کار بفرستم؟
+Thanks for your time and feedback. | ممنون بابت وقت و بازخوردتان.
+I look forward to hearing from you. | منتظر شنیدن خبر از شما هستم.
+Have a wonderful rest of the day. | بقیه روز خوبی داشته باشید.
+Goodbye and thank you again. | خداحافظ و دوباره ممنون.
+# تعداد: ۱۰۰

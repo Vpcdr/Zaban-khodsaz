@@ -1,0 +1,156 @@
+## 37
+When does the farmers market open? | بازار روز کشاورزان کی باز می‌شود؟
+Let's go early for the freshest produce. | صبح زود برویم تا محصولات تازه‌تر باشند.
+How much are these strawberries per kilo? | این توت‌فرنگی‌ها کیلویی چند است؟
+Can I taste one before buying? | می‌توانم قبل از خرید یکی بچشم؟
+These peaches smell so sweet and ripe. | این هلوها خیلی شیرین و رسیده بوی می‌دهند.
+Do you sell local organic honey here? | اینجا عسل طبیعی محلی می‌فروشید؟
+Give me two kilos of sweet oranges. | دو کیلو پرتقال شیرین بدهید.
+Are these lemons juicy or thick-skinned? | این لیموها آبدارند یا پوست‌کلفت؟
+Pick the firmest avocados for me, please. | لطفاً سفت‌ترین آووکادوها را برایم جدا کنید.
+I need some ripe ones for tonight. | برای امشب چند تا رسیده می‌خواهم.
+How much is a bunch of grapes? | یک خوشه انگور چقدر می‌شود؟
+These cherries are very dark and crisp. | این گیلاس‌ها خیلی تیره و تردند.
+Do you have seedless watermelons today? | امروز هندوانه بی‌هسته دارید؟
+Can you cut this melon in half? | می‌توانید این خربزه را نصف کنید؟
+Where are the fresh herbs kept? | سبزی‌های تازه کجا نگه داشته می‌شوند؟
+Give me a bundle of mint and basil. | یک دسته نعناع و ریحان بدهید.
+Are these tomatoes grown in greenhouses? | این گوجه‌فرنگی‌ها گلخانه‌ای‌اند یا محلی؟
+I prefer vine-ripened tomatoes for salad. | برای سالاد گوجه‌فرنگی بوته‌رس ترجیح می‌دهم.
+How much are the red potatoes? | سیب‌زمینی قرمز چقدر است؟
+Do you have purple onions in stock? | پیاز بنفش موجود دارید؟
+These garlic bulbs look nice and big. | این سیرها خوب و درشت به نظر می‌رسند.
+Can I bag my own vegetables here? | اینجا می‌توانم خودم سبزیجات را کیسه کنم؟
+Please weigh this bag for me. | لطفاً این کیسه را برایم وزن کنید.
+That comes to twelve dollars total. | جمع کل می‌شود دوازده دلار.
+Do you take cards at this stall? | در این غرفه کارت می‌کشید؟
+Sorry, cash only at the market. | ببخشید، در بازار فقط نقدی می‌گیریم.
+Can you break a fifty-dollar bill? | می‌توانید یک اسکناس پنجاه‌دلاری خرد کنید؟
+Do you give a discount for buying boxes? | اگر جعبه‌ای بخرم تخفیف می‌دهید؟
+Let's check the next stall too. | غرفه بعدی را هم ببینیم.
+These figs are super soft and fresh. | این انجیرها فوق‌العاده نرم و تازه‌اند.
+Are the pomegranates sour or sweet? | انارها ترش است یا شیرین؟
+Give me three pomegranates, please. | سه تا انار بدهید، لطفاً.
+Where do you sell farm-fresh eggs? | تخم‌مرغ محلی تازه کجا می‌فروشید؟
+Are these eggs free-range? | این تخم‌مرغ‌ها محلی و آزادند؟
+I need a dozen large eggs. | یک شانه دوازده‌تایی تخم‌مرغ درشت می‌خواهم.
+Do you have fresh walnuts and almonds? | گردو و بادام تازه دارید؟
+How much is half a kilo of dates? | نیم کیلو خرما چقدر است؟
+These olives are cured in brine. | این زیتون‌ها در آب‌نمک عمل آمده‌اند.
+Can I try the green olives first? | می‌توانم اول زیتون سبزها را تست کنم؟
+Give me two hundred grams of feta. | دویست گرم پنیر فتا بدهید.
+Is this cheese made from sheep's milk? | این پنیر از شیر گوسفند است؟
+Where is the fresh fish vendor? | فروشنده ماهی تازه کجاست؟
+Please clean and scale this fish. | لطفاً این ماهی را پاک و پولک‌گیری کنید.
+These shrimp were caught this morning. | این میگوها امروز صبح صید شده‌اند.
+Do you have reusable market bags? | کیسه‌های بازاری قابل استفاده مجدد دارید؟
+Put the heavy items at bottom. | وسایل سنگین را ته کیسه بگذارید.
+Don't squash the berries on top. | توت‌ها را رویش له نکنید.
+Thank you for the extra fruit! | ممنون بابت میوه اضافه!
+That's a great price for today. | قیمت امروزش عالی است.
+Let's carry these back to car. | این‌ها را ببریم سمت ماشین.
+# تعداد: ۱۰۰
+
+## 38
+Happy birthday! Wishing you all the best. | تولدت مبارک! بهترین‌ها را برایت آرزو می‌کنم.
+Congratulations on your new job! | بابت شغل جدیدت تبریک می‌گویم!
+Best wishes for your wedding day. | بهترین آرزوها را برای روز عروسیتان دارم.
+I brought a small gift for you. | یک هدیه کوچک برایت آوردم.
+Hope you like it, no pressure. | امیدوارم خوشت بیاید، تعارفی نیست.
+Can you wrap this as a gift? | می‌توانید این را کادوپیچ کنید؟
+Do you have birthday cards with envelopes? | کارت تولد با پاکت دارید؟
+What should I write inside card? | داخل کارت چه بنویسم؟
+Let's sign our names at bottom. | پایینش اسم‌هایمان را امضا کنیم.
+Don't forget to remove price tag. | یادت نرود اتیکت قیمت را بکنی.
+Is it okay to give a gift card? | کارت هدیه دادن اشکالی ندارد؟
+Yes, people love picking their own. | بله، مردم دوست دارند خودشان انتخاب کنند.
+What is the dress code for party? | پوشش مناسب مهمانی چیست؟
+Is it formal or smart casual? | رسمی است یا نیمه‌رسمی؟
+Should I bring flowers or wine? | گل بیاورم یا نوشیدنی؟
+A bouquet of lilies looks lovely. | یک دسته گل سوسن قشنگ می‌شود.
+Where is the gift table located? | میز هدایا کجاست؟
+Let's take a group photo now. | الان یک عکس دسته‌جمعی بگیریم.
+Everyone say cheese and smile! | همه بگویید چیز و لبخند بزنید!
+Thank you so much for inviting me. | خیلی ممنون که مرا دعوت کردید.
+It was a wonderful celebration tonight. | امشب جشن فوق‌العاده‌ای بود.
+The cake looks amazing, who made it? | کیک عالی به نظر می‌رسد، کی درستش کرده؟
+Let's sing happy birthday together. | با هم آهنگ تولد مبارک بخوانیم.
+Make a wish and blow candles. | یک آرزو کن و شمع‌ها را فوت کن.
+Cheers to many more happy years! | به سلامتی سال‌های خوش بیشتر!
+Congrats on graduating with honors! | فارغ‌التحصیلی ممتازت را تبریک می‌گویم!
+Welcome to your new home! | به خانه جدیدتان خوش آمدید!
+Here is a housewarming plant for you. | این یک گیاه برای خوش‌آمدگویی به خانه جدید است.
+Wishing you a speedy recovery soon. | برایتان آرزوی بهبودی سریع دارم.
+Thinking of you during this time. | در این روزها به یاد شما هستم.
+I'm so sorry for your loss. | بابت فقدانتان خیلی متأسفم.
+Please accept my deepest condolences. | تسلیت صمیمانه مرا بپذیرید.
+Can I send a sympathy wreath? | می‌توانم تاج گل تسلیت بفرستم؟
+What time does the ceremony start? | مراسم ساعت چند شروع می‌شود؟
+Are plus-ones allowed on invitation? | همراه اضافه در دعوت‌نامه مجاز است؟
+Please RSVP before the deadline. | لطفاً قبل از مهلت حضور را اعلام کنید.
+I can't make it, so sorry. | متأسفم، نمی‌توانم بیایم.
+We'll celebrate together next week. | هفته بعد با هم جشن می‌گیریم.
+Where can I buy ribbon and bows? | روبان و پاپیون از کجا بخرم؟
+Use tissue paper inside the box. | داخل جعبه کاغذ پوستی بگذار.
+That gift bag is super festive. | آن ساک هدیه خیلی حال‌وهوای جشن دارد.
+Is there a registry for gifts? | لیست هدایای از پیش تعیین‌شده هست؟
+Let's chip in for a big gift. | برای یک هدیه بزرگ پول روی هم بگذاریم.
+Whose turn is it to host? | نوبت میزبانی کیست؟
+Thanks for hosting such a crowd. | ممنون که میزبان این همه جمعیت شدید.
+The decorations look very classy. | تزیینات خیلی شیک و باکلاس است.
+Let's save a slice of cake. | یک برش کیک کنار بگذاریم.
+Have a safe trip back home. | برگشت خوبی به خانه داشته باشید.
+Hope to see you next year! | امیدوارم سال بعد ببینمتان!
+# تعداد: ۱۰۰
+
+## 39
+I need to pay my utility bills. | باید قبوض خدمات شهری‌ام را بدهم.
+Where is the payment due date? | مهلت پرداخت قبض کجاست؟
+This electricity bill is higher than usual. | این قبض برق از همیشه بیشتر است.
+We ran the heater all month. | تمام ماه بخاری را روشن گذاشتیم.
+Can I pay my water bill online? | می‌توانم قبض آب را آنلاین بدهم؟
+Is there a late fee for overdue? | برای قبض عقب‌افتاده جریمه دیرکرد هست؟
+My gas service was shut off. | جریان گاز من قطع شده است.
+Who do I call to reconnect? | برای وصل مجدد به چه کسی زنگ بزنم؟
+There's a leak on the main pipe. | روی لوله اصلی نشتی وجود دارد.
+Please send an emergency crew quickly. | لطفاً سریع یک تیم امداد بفرستید.
+The street lights are out tonight. | چراغ‌های خیابان امشب خاموش است.
+We had a power outage this morning. | امروز صبح قطعی برق داشتیم.
+How long will the maintenance last? | تعمیرات چقدر طول می‌کشد؟
+Check the meter reading outside please. | لطفاً کنتور بیرون را چک کنید.
+This bill looks like an estimate. | این قبض شبیه تخمینی به نظر می‌رسد.
+Can you adjust it to actual usage? | می‌توانید بر اساس مصرف واقعی اصلاحش کنید؟
+I want to set up autopay today. | امروز می‌خواهم پرداخت خودکار فعال کنم.
+Where is my account number printed? | شماره حسابم کجا چاپ شده است؟
+Do you accept bank transfers for bills? | برای قبض انتقال بانکی قبول می‌کنید؟
+Can I pay at the municipal office? | می‌توانم در شهرداری پرداخت کنم؟
+I need a receipt for tax filing. | برای اظهارنامه مالیاتی رسید می‌خواهم.
+My internet bill increased this month. | قبض اینترنتم این ماه گران‌تر شده.
+Let's call and ask for loyalty rate. | زنگ بزنیم و نرخ وفاداری بخواهیم.
+Trash collection is on Mondays here. | جمع‌آوری زباله اینجا دوشنبه‌هاست.
+Put recycling in the blue bin. | بازیافت را در سطل آبی بگذارید.
+Hazardous waste goes to special center. | زباله خطرناک به مرکز ویژه می‌رود.
+Is there a property tax notice? | اخطار مالیات ملکی هست؟
+How do I dispute a billing error? | چطور به خطای صورت‌حساب اعتراض کنم؟
+Attach photos of the meter reading. | عکس کنتور را پیوست کنید.
+The sewage drain is blocked again. | فاضلاب دوباره گرفته است.
+Please schedule a municipal inspection. | لطفاً یک بازرسی شهری هماهنگ کنید.
+Where can I renew my parking permit? | مجوز پارک را کجا تمدید کنم؟
+I need a resident parking sticker. | برچسب پارک ساکنین می‌خواهم.
+Do you offer senior discounts on utilities? | برای قبوض تخفیف سالمندان دارید؟
+The bill shows an unfamiliar charge. | قبض یک هزینه ناآشنا نشان می‌دهد.
+Let's review the breakdown together. | ریز هزینه‌ها را با هم بررسی کنیم.
+I already paid this last week. | این را هفته گذشته پرداخت کردم.
+Wait a few days for posting. | چند روز صبر کنید تا ثبت شود.
+Can I get a payment plan? | می‌توانم قسط‌بندی پرداخت بگیرم؟
+We can split it into three. | می‌توانیم به سه قسط تقسیمش کنیم.
+Is there a paperless billing option? | گزینه قبض کاغذی قطع‌شده دارید؟
+Yes, you'll get PDFs by email. | بله، فایل PDF با ایمیل می‌گیرید.
+My phone bill includes roaming fees. | قبض تلفنم هزینه رومینگ دارد.
+Cancel the extra add-on package. | بسته الحاقی اضافه را لغو کنید.
+The municipal water tastes fine now. | آب شهری الان طعم خوبی دارد.
+Report the pothole on main road. | چاله جاده اصلی را گزارش دهید.
+City hall closes at three today. | ساختمان شهرداری امروز ساعت سه می‌بندد.
+Thank you for confirming my payment. | ممنون که پرداختم را تأیید کردید.
+Keep the confirmation number safe. | شماره تأیید را امن نگه دارید.
+# تعداد: ۱۰۰

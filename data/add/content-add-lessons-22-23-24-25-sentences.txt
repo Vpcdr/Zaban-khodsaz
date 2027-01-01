@@ -1,0 +1,209 @@
+## 22
+Where is the men's clothing section? | بخش لباس مردانه کجاست؟
+I am looking for a casual jacket. | دنبال یک ژاکت کژوال می‌گردم.
+Do you have this shirt in medium? | این پیراهن را در سایز مدیوم دارید؟
+What sizes do you carry for jeans? | شلوار جین چه سایزهایی دارید؟
+This sweater looks very soft and warm. | این پلیور خیلی نرم و گرم به نظر می‌رسد.
+Where are the fitting rooms located? | اتاق‌های پرو کجا هستند؟
+Can I try this dress on please? | می‌توانم این لباس را پرو کنم؟
+Do you have a larger size in back? | در انبار سایز بزرگ‌ترش را دارید؟
+This coat is a bit too tight. | این پالتو کمی زیادی تنگ است.
+These trousers are a little loose. | این شلوارها کمی گشاد است.
+It fits me really well across shoulders. | روی شانه‌هایم کاملاً خوب نشسته است.
+The sleeves are slightly too long. | آستین‌ها کمی بلندتر از حد معمول است.
+Can you tailor the hem for me? | می‌توانید دم‌پایش را برایم کوتاه کنید؟
+Do you have this in navy blue? | این را به رنگ سرمه‌ای دارید؟
+Neutral colors are easier to match. | رنگ‌های خنثی راحت‌تر ست می‌شوند.
+Does this fabric shrink in wash? | این پارچه موقع شستن آب می‌رود؟
+Should I hand wash or dry clean? | با دست بشویم یا خشکشویی بدهم؟
+It is made of one hundred percent cotton. | صددرصد پنبه است.
+This linen shirt is great for summer. | این پیراهن کتان برای تابستان عالی است.
+Do you have a matching belt for this? | کمربند ست این را دارید؟
+I need comfortable shoes for walking. | کفش راحت برای پیاده‌روی می‌خواهم.
+These boots pinch my toes a bit. | این بوت‌ها کمی انگشتانم را می‌زند.
+Do you have half sizes in sneakers? | در کتانی نیم‌سایز هم دارید؟
+Let me try the left shoe too. | بگذار کفش پای چپ را هم امتحان کنم.
+Where is the full-length mirror? | آینه قدی کجاست؟
+How do I look in this outfit? | با این لباس چطور به نظر می‌رسم؟
+It really suits your skin tone. | واقعاً به رنگ پوستتان می‌آید.
+That color washes you out a bit. | آن رنگ کمی چهره‌تان را بی‌روح می‌کند.
+I prefer a more classic style. | سبک کلاسیک‌تر را ترجیح می‌دهم.
+Streetwear is very popular right now. | استایل خیابانی الان خیلی پرطرفدار است.
+Do you sell winter scarves and gloves? | شال‌گردن و دستکش زمستانی می‌فروشید؟
+I need a formal suit for wedding. | برای عروسی یک کت‌وشلوار رسمی می‌خواهم.
+Is there a tie that matches this? | کراواتی هست که با این ست شود؟
+Where are the socks and underwear? | جوراب و لباس زیر کجاست؟
+This hoodie has a nice thick lining. | این هودی آستر ضخیم و خوبی دارد.
+The zipper feels a bit stuck here. | زیپ اینجایش کمی گیر می‌کند.
+Can you check for any stains or tears? | می‌توانید چک کنید لکه یا پارگی نداشته باشد؟
+I like the minimalist design on front. | طرح مینیمال جلویش را دوست دارم.
+Is this brand true to size? | سایز این برند استاندارد و واقعی است؟
+I usually wear a large in tops. | در بالاتنه معمولاً لارج می‌پوشم.
+This dress is too formal for brunch. | این لباس برای برانچ خیلی رسمی است.
+Let's check the sale rack first. | اول رگال حراجی را ببینیم.
+Are all seasonal items on clearance? | همه لباس‌های فصلی حراج شده‌اند؟
+Can I exchange this if it doesn't fit? | اگر اندازه نشد می‌توانم عوض کنم؟
+What is your return policy for clothes? | قانون مرجوعی لباس‌ها چیست؟
+Please keep the tags attached until home. | تا خانه اتیکت‌ها را جدا نکنید.
+Do you have a gift box for this? | برای این جعبه کادو دارید؟
+I'll take the black one, thank you. | مشکیه را برمی‌دارم، ممنون.
+This raincoat folds into its pocket. | این بارانی توی جیب خودش جمع می‌شود.
+See you next season for new arrivals. | فصل بعد برای مدل‌های جدید می‌بینمتان.
+# تعداد: ۱۰۰
+
+## 23
+Where is the electronics department? | بخش لوازم الکترونیکی کجاست؟
+I need a reliable universal power adapter. | یک مبدل برق همه‌کاره مطمئن می‌خواهم.
+Does this charger support fast charging? | این شارژر از شارژ سریع پشتیبانی می‌کند؟
+I am looking for noise-canceling headphones. | دنبال هدفون نویزکنسلینگ می‌گردم.
+Can I test the sound quality first? | می‌توانم اول کیفیت صدا را تست کنم؟
+How long does the battery last here? | باتری این چقدر شارژ نگه می‌دارد؟
+Is there a wireless charging case? | کیس شارژ بی‌سیم هم دارد؟
+Do you sell USB-C to Lightning cables? | کابل تایپ‌سی به لایتنینگ می‌فروشید؟
+This cable looks too short for desk. | این کابل برای میز خیلی کوتاه به نظر می‌رسد.
+Where can I buy a power bank? | از کجا می‌توانم پاوربانک بخرم؟
+What is the capacity in milliampere-hours? | ظرفیتش چند میلی‌آمپر ساعت است؟
+Can I bring this power bank on flights? | می‌توانم این پاوربانک را در پرواز ببرم؟
+I need a screen protector for my phone. | برای گوشی‌ام محافظ صفحه می‌خواهم.
+Can you apply this tempered glass cleanly? | می‌توانید این گلس را تمیز بچسبانید؟
+Do you have a shockproof phone case? | قاب ضدضربه برای گوشی دارید؟
+My camera lens needs a cleaning cloth. | لنز دوربینم به دستمال تمیزکننده نیاز دارد.
+Where are the memory cards kept? | کارت‌های حافظه کجا نگه‌داری می‌شوند؟
+Is this SD card fast enough for 4K? | این کارت حافظه برای 4K به اندازه کافی سریع است؟
+I need an external SSD for backups. | برای بکاپ گرفتن یک SSD اکسترنال می‌خواهم.
+Does it work with both Mac and Windows? | هم با مک کار می‌کند و هم با ویندوز؟
+What is the warranty period on this? | مدت گارانتی این چقدر است؟
+Is international warranty covered here? | گارانتی بین‌المللی اینجا شامل می‌شود؟
+Do you offer an extended protection plan? | طرح محافظت تمدیدشده هم ارائه می‌دهید؟
+This laptop feels very light to carry. | این لپ‌تاپ برای حمل خیلی سبک است.
+How much RAM and storage does it have? | چقدر رم و حافظه داخلی دارد؟
+Is the keyboard backlit for night work? | کیبوردش برای کار شب نور پس‌زمینه دارد؟
+Can I check the display brightness here? | می‌توانم روشنایی صفحه‌نمایش را اینجا ببینم؟
+Where is the HDMI port on this? | پورت HDMI این کجاست؟
+Do you sell Bluetooth travel speakers? | اسپیکر مسافرتی بلوتوثی می‌فروشید؟
+How do I pair it with my phone? | چطور آن را با گوشی جفت کنم؟
+The Bluetooth connection keeps cutting out. | اتصال بلوتوث مدام قطع می‌شود.
+I need a compact mirrorless camera. | یک دوربین بدون‌آینه کوچک می‌خواهم.
+Do you carry spare camera batteries? | باتری اضافه دوربین دارید؟
+Where is the tripod section located? | بخش سه‌پایه کجاست؟
+Can you recommend a gimbal for phones? | می‌توانید گیمبال برای گوشی پیشنهاد دهید؟
+My smartwatch charger is missing. | شارژر ساعت هوشمندم گم شده است.
+Does this e-reader have a warm light? | این کتاب‌خوان نور گرم دارد؟
+Is it water-resistant for beach days? | برای روزهای ساحل ضدآب است؟
+The voltage here is two-twenty volts. | ولتاژ اینجا دویست‌و‌بیست ولت است.
+Check the label for dual voltage support. | برای پشتیبانی از دو ولتاژ برچسب را چک کن.
+This hair dryer blew a fuse. | این سشوار فیوز پراند.
+I need a surge protector strip. | یک محافظ برق چندپریز می‌خواهم.
+Can you repair a cracked screen here? | اینجا می‌توانید صفحه ترک‌خورده را تعمیر کنید؟
+How long does a battery replacement take? | تعویض باتری چقدر طول می‌کشد؟
+Will I lose my data during repair? | حین تعمیر اطلاعاتم پاک می‌شود؟
+Please back up your files beforehand. | لطفاً از قبل فایل‌هایتان را بکاپ بگیرید.
+Can I get a loaner phone meanwhile? | در این مدت می‌توانم گوشی امانتی بگیرم؟
+This device is currently out of stock. | این دستگاه فعلاً ناموجود است.
+When is the next shipment arriving? | محموله بعدی کی می‌رسد؟
+Thank you for the technical advice. | بابت مشاوره فنی ممنون.
+# تعداد: ۱۰۰
+
+## 24
+Where is the main checkout counter? | صندوق اصلی پرداخت کجاست؟
+Are you open for payment right now? | الان برای تسویه باز هستید؟
+How much is the total altogether? | جمع کل چقدر می‌شود؟
+Can I pay with a credit card? | می‌توانم با کارت اعتباری پرداخت کنم؟
+Do you accept contactless tap payments? | پرداخت لمسی بدون تماس قبول می‌کنید؟
+Is Apple Pay working at this terminal? | اپل‌پی روی این دستگاه کار می‌کند؟
+I prefer to pay in cash today. | امروز ترجیح می‌دهم نقدی پرداخت کنم.
+Do you take foreign currency notes here? | اینجا اسکناس ارز خارجی می‌گیرید؟
+Sorry, I only have a large bill. | ببخشید، فقط اسکناس درشت دارم.
+Can you break a fifty for me? | می‌توانید یک پنجاه‌تایی برایم خرد کنید؟
+Here is the exact change, thank you. | این هم پول دقیق، ممنون.
+Please enter your PIN on the keypad. | لطفاً رمز را روی صفحه‌کلید بزنید.
+The card reader declined my payment. | دستگاه کارت‌خوان پرداختم را رد کرد.
+Let me try another card instead. | بگذار کارت دیگری را امتحان کنم.
+Can I split this bill into two? | می‌توانم این حساب را دو تکه کنم؟
+Half on card and half cash. | نصفش روی کارت و نصفش نقد.
+Is tax already included in the price? | مالیات از قبل در قیمت حساب شده؟
+Why is there an extra service charge? | چرا کارمزد خدمات اضافه دارد؟
+I think this item rang up twice. | فکر می‌کنم این قلم دو بار ثبت شده.
+The shelf price was lower than this. | قیمت روی قفسه از این کمتر بود.
+Could you do a quick price check? | می‌توانید سریع استعلام قیمت بگیرید؟
+I have a coupon code on my phone. | روی گوشی‌ام کد تخفیف دارم.
+Does this promo apply to sale items? | این تخفیف شامل اجناس حراجی هم می‌شود؟
+Can I use my loyalty points here? | می‌توانم از امتیازهای باشگاه مشتریان اینجا استفاده کنم؟
+Here is my membership number. | این شماره عضویت من است.
+Can I get a printed receipt please? | لطفاً یک رسید چاپی به من بدهید.
+Please email me the invoice instead. | در عوض فاکتور را به ایمیلم بفرستید.
+I need an itemized receipt for work. | برای کار یک رسید جزئیات‌دار می‌خواهم.
+Is this receipt good for tax refund? | این رسید برای بازگشت مالیات معتبر است؟
+Please fill out the tax-free form. | لطفاً فرم معافیت مالیاتی را پر کنید.
+Do I need to show my passport? | باید پاسپورتم را نشان دهم؟
+Can you wrap this as a gift? | می‌توانید این را کادوپیچ کنید؟
+Is gift wrapping free or extra? | کادوپیچ رایگان است یا هزینه دارد؟
+I don't need a bag, thank you. | کیسه نمی‌خواهم، ممنون.
+Can I have a paper bag instead? | می‌توانم در عوض یک کیسه کاغذی بگیرم؟
+Put the fragile glass in bubble wrap. | شیشه شکستنی را در نایلون حباب‌دار بگذارید.
+Thank you for packing it so carefully. | ممنون که این‌قدر با دقت بسته‌بندی کردید.
+Don't forget my change on counter. | یادتان نرود خرد پولم را روی پیشخوان بگذارید.
+Let me check the receipt before leaving. | قبل از رفتن رسید را چک کنم.
+There is a small mistake on total. | در جمع کل یک اشتباه کوچک هست.
+Can you fix that right away? | می‌توانید همین الان درستش کنید؟
+What is the refund deadline on receipt? | مهلت مرجوعی روی رسید تا کی است؟
+Do I need the original card for refund? | برای استرداد وجه اصل کارت لازم است؟
+I forgot my wallet in the car. | کیف پولم را توی ماشین جا گذاشتم.
+Can you hold these items for five minutes? | می‌توانید این اقلام را پنج دقیقه نگه دارید؟
+Sorry for holding up the line. | ببخشید که صف را معطل کردم.
+No worries at all, take your time. | اصلاً اشکالی ندارد، راحت باشید.
+Have a great rest of your day. | بقیه روزتان عالی باشد.
+Thanks for your help, goodbye. | ممنون از کمکتان، خداحافظ.
+# تعداد: ۱۰۰
+
+## 25
+Is there any discount on this item? | این قلم تخفیف دارد؟
+What is your best price for cash? | بهترین قیمت نقدی شما چقدر است؟
+Can you do a little better on price? | می‌توانید کمی قیمت را پایین‌تر بیاورید؟
+That is a bit above my budget. | این کمی از بودجه من بالاتر است.
+I am buying two, any bundle deal? | دوتا می‌خرم، تخفیف پکیج ندارد؟
+Do you offer a student discount here? | اینجا تخفیف دانشجویی دارید؟
+Is there a senior or tourist discount? | تخفیف سالمندان یا گردشگران هست؟
+When is your next big sale? | حراج بزرگ بعدی شما کی است؟
+Are these items final sale only? | این اجناس فقط فروش نهایی‌اند؟
+Can I get a price match on this? | می‌توانید قیمت را با آنجا هم‌سطح کنید؟
+I saw it cheaper at another shop. | در یک مغازه دیگر ارزان‌تر دیدمش.
+Do you have a promo code for today? | برای امروز کد تخفیف دارید؟
+This tag says fifty percent off. | این اتیکت نوشته پنجاه درصد تخفیف.
+Is the discount taken at checkout? | تخفیف پای صندوق کم می‌شود؟
+Can you waive the shipping fee? | می‌توانید هزینه ارسال را حذف کنید؟
+I'll buy it if you include delivery. | اگر ارسال را حساب کنید می‌خرمش.
+How much is the clearance markdown? | میزان کاهش قیمت حراجی چقدر است؟
+It has a small scratch on side. | کنارش یک خط‌وخش کوچک دارد.
+Can you lower it for the defect? | به خاطر این ایراد می‌توانید کم کنید؟
+Let's meet halfway on the price. | وسط راه روی قیمت توافق کنیم.
+No, that's really too steep for me. | نه، واقعاً برای من خیلی بالاست.
+Okay, I can stretch to that amount. | باشه، می‌توانم تا آن مبلغ بروم.
+I am just browsing, thank you. | فقط دارم نگاه می‌کنم، ممنون.
+I'll walk away if that's firm. | اگر قیمت مقطوع است، می‌روم.
+Wait, let me talk to manager. | صبر کنید، با مدیر صحبت کنم.
+That is the lowest I can go. | این پایین‌ترین قیمتی است که می‌توانم بدهم.
+Deal, let's wrap it up then. | قبوله، پس جمعش کنیم.
+Do you accept coupons on sale goods? | روی اجناس حراجی کوپن قبول می‌کنید؟
+How much do I save with this? | با این چقدر صرفه‌جویی می‌کنم؟
+Buy two and get the third free. | دوتا بخر و سومی را رایگان ببر.
+It's a limited-time flash sale. | حراج سریع و زمان‌محدود است.
+Sign up for ten percent off. | ثبت‌نام کنید تا ده درصد تخفیف بگیرید.
+Is there a minimum spend for coupon? | برای کوپن حداقل خرید لازم است؟
+The discount didn't apply at register. | تخفیف پای صندوق اعمال نشد.
+Can you honor the advertised price? | می‌توانید قیمت تبلیغ‌شده را حساب کنید؟
+This is a fair offer, I agree. | پیشنهاد منصفانه‌ای است، موافقم.
+Thank you for giving me a break. | ممنون که تخفیف دادید.
+I'll definitely recommend your shop. | حتماً مغازه‌تان را معرفی می‌کنم.
+Can I pay in cash for discount? | برای تخفیف می‌توانم نقدی بپردازم؟
+No extra discount on electronics. | روی لوازم الکترونیکی تخفیف اضافه نداریم.
+Let's check the loyalty app offers. | پیشنهادهای اپ باشگاه مشتریان را ببینیم.
+Cashback is credited within three days. | کش‌بک ظرف سه روز واریز می‌شود.
+I missed the holiday sale yesterday. | حراج دیروز را از دست دادم.
+Do you offer rain checks on items? | برای اجناس ناموجود برگه قیمت ثابت می‌دهید؟
+That price is a real steal. | آن قیمت واقعاً مفت و عالی است.
+I'm not paying full retail price. | قیمت کامل فروشگاهی را نمی‌دهم.
+Let's sleep on it before buying. | قبل از خرید یک شب فکر کنیم.
+Good negotiating with you today. | امروز چانه‌زنی خوبی با هم داشتیم.
+See you next time during sales. | دفعه بعد موقع حراج‌ها می‌بینمتان.
+# تعداد: ۱۰۰

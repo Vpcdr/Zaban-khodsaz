@@ -1,0 +1,208 @@
+## 26
+Do you have a table for two? | میز دونفره دارید؟
+We have a reservation under Ali. | با نام علی رزرو داریم.
+Can we sit by the window? | می‌توانیم کنار پنجره بنشینیم؟
+This table is a bit too drafty. | این میز کمی بادگیر است.
+Could we see the menu, please? | لطفاً می‌توانیم منو را ببینیم؟
+Do you have an English menu? | منوی انگلیسی دارید؟
+What do you recommend tonight? | امشب چه چیزی را پیشنهاد می‌دهید؟
+What is today's house special? | غذای ویژه امروز سرآشپز چیست؟
+Are there any vegetarian options here? | گزینه گیاه‌خواری هم اینجا دارید؟
+Is this dish spicy or mild? | این غذا تند است یا ملایم؟
+Does it contain nuts or dairy? | آجیل یا لبنیات دارد؟
+I have a severe peanut allergy. | به بادام‌زمینی حساسیت شدید دارم.
+Can I get a glass of water? | می‌توانم یک لیوان آب داشته باشم؟
+Still or sparkling water, please? | آب معمولی یا گازدار، لطفاً؟
+We are ready to order now. | الان آماده سفارش دادن هستیم.
+I'll start with the tomato soup. | با سوپ گوجه‌فرنگی شروع می‌کنم.
+Can I have the steak medium-rare? | استیک را مدیوم‌رِر می‌خواهم.
+Please substitute fries for salad. | لطفاً سیب‌زمینی را با سالاد عوض کنید.
+Sauce on the side, please. | سس را جدا بدهید، لطفاً.
+How long will the food take? | غذا چقدر طول می‌کشد؟
+Would you like any appetizers first? | اول پیش‌غذا میل دارید؟
+Let's share a platter to start. | برای شروع یک سینی مشترک بگیریم.
+Can we order another round of drinks? | می‌توانیم یک دور دیگر نوشیدنی سفارش دهیم؟
+This isn't what I ordered. | این آن چیزی نیست که سفارش دادم.
+Excuse me, my soup is cold. | ببخشید، سوپ من سرد است.
+Could you send this back, please? | لطفاً می‌توانید این را پس بفرستید؟
+The steak is a bit overcooked. | استیک کمی زیاد پخته شده است.
+Thank you for replacing it quickly. | ممنون که سریع عوضش کردید.
+Is everything tasting all right? | همه‌چیز خوب و خوشمزه است؟
+It is delicious, thank you. | عالی و خوشمزه است، ممنون.
+Could we get some more napkins? | می‌توانیم دستمال بیشتری بگیریم؟
+Please pass the salt and pepper. | لطفاً نمک و فلفل را بدهید.
+Do you have a dessert menu? | منوی دسر دارید؟
+Let's split one slice of cake. | یک برش کیک را نصف کنیم.
+I'll have a decaf coffee after. | بعدش یک قهوه بدون کافئین می‌خورم.
+Could we have the check, please? | می‌توانیم صورت‌حساب را داشته باشیم؟
+Can we split the bill evenly? | می‌توانیم حساب را مساوی نصف کنیم؟
+Can I pay separately for mine? | می‌توانم حساب خودم را جدا بدهم؟
+Is service charge included here? | حق سرویس اینجا حساب شده است؟
+Please keep the change, thank you. | بقیه پول برای خودتان، ممنون.
+Can I get a doggy bag? | می‌توانم باقی‌مانده غذا را ببرم؟
+Please pack the leftovers to go. | لطفاً باقی‌مانده را بیرون‌بر ببندید.
+That was a wonderful meal tonight. | امشب غذای فوق‌العاده‌ای بود.
+We'll definitely come back soon. | حتماً زودتر دوباره برمی‌گردیم.
+Who is our server tonight? | گارسون امشب ما کیست؟
+Do you have a kids' menu? | منوی کودک دارید؟
+Can you bring a high chair? | می‌توانید صندلی کودک بیاورید؟
+Is there a corkage fee here? | هزینه باز کردن بطری اینجا هست؟
+The music is a bit loud. | موسیقی کمی بلند است.
+Thank you for the great hospitality. | بابت مهمان‌نوازی عالی ممنون.
+# تعداد: ۱۰۰
+
+## 27
+What would you like to drink? | چه نوشیدنی‌ای میل دارید؟
+I'll have a large iced latte. | یک لاته سرد بزرگ می‌خورم.
+Can I get oat milk instead? | می‌توانم در عوض شیر جو دوسر بگیرم؟
+Make it with a double shot. | با شات دوبل درست کنید.
+Not too sweet, please. | خیلی شیرین نباشد، لطفاً.
+Is this for here or to go? | اینجا می‌خورید یا بیرون‌بر است؟
+Can I get a burger combo? | می‌توانم یک منوی کامل برگر بگیرم؟
+No pickles and extra cheese, please. | بدون خیارشور و پنیر اضافه، لطفاً.
+Do you have crispy onion rings? | پیاز حلقه ترد دارید؟
+Where is the ketchup dispenser? | دستگاه سس کچاپ کجاست؟
+Can I grab a few straws? | می‌توانم چند تا نی بردارم؟
+Is the Wi-Fi free here? | وای‌فای اینجا رایگان است؟
+What's the Wi-Fi password on receipt? | رمز وای‌فای روی رسید چیست؟
+Can I charge my phone here? | می‌توانم اینجا گوشی‌ام را شارژ کنم؟
+That table is taken, sorry. | ببخشید، آن میز اشغال است.
+Your order number is forty-eight. | شماره سفارش شما چهل‌وهشت است.
+I've been waiting ten minutes already. | ده دقیقه است که منتظرم.
+Did you forget my fries? | سیب‌زمینی‌های من را یادتان رفت؟
+Here's a fresh batch for you. | این یک سری تازه برای شماست.
+Do you have breakfast all day? | تمام روز صبحانه دارید؟
+I'd like a croissant and espresso. | یک کروسان و اسپرسو می‌خواهم.
+Can you warm this pastry up? | می‌توانید این شیرینی را گرم کنید؟
+Do you serve matcha lattes? | ماچا لاته هم سرو می‌کنید؟
+I'm looking for a quick lunch. | دنبال یک ناهار سریع هستم.
+Is the drive-thru open right now? | لاین ماشین‌رو الان باز است؟
+Pull up to the second window. | تا پنجره دوم جلو بروید.
+Don't forget the dipping sauces. | سس‌های کنار غذا یادتان نرود.
+This milkshake is super thick. | این میلک‌شیک فوق‌العاده غلیظ است.
+Can I get a lid for my cup? | می‌توانم درب لیوانم را بگیرم؟
+Watch out, the coffee is hot. | حواستان باشد، قهوه داغ است.
+Where do I drop off trays? | سینی‌ها را کجا بگذارم؟
+Please wipe down this booth. | لطفاً این غرفه را تمیز کنید.
+Do you have vegan nuggets? | ناگت گیاهی دارید؟
+The line moves really fast today. | صف امروز خیلی سریع جلو می‌رود.
+I need a fork and knife. | چنگال و کارد می‌خواهم.
+Can I refill my soda once? | می‌توانم نوشابه‌ام را یک بار شارژ کنم؟
+That combo is great value. | آن منو خیلی به‌صرفه است.
+Let's grab a booth in back. | یک غرفه عقب بگیریم.
+Do you have gluten-free buns? | نان بدون گلوتن دارید؟
+My sandwich is a bit dry. | ساندویچ من کمی خشک است.
+Can you add more mayo? | می‌توانید سس مایونز بیشتری بزنید؟
+Is there a happy hour discount? | ساعت خوش و تخفیف دارد؟
+I'll grab a muffin for later. | یک مافین برای بعد می‌گیرم.
+Thanks for the quick service. | بابت سرویس سریع ممنون.
+See you next coffee break. | استراحت قهوه بعدی می‌بینمت.
+Where is the pickup counter? | پیشخوان تحویل سفارش کجاست؟
+This iced tea tastes refreshing. | این چای سرد باطراوت است.
+Can I get extra ice, please? | یخ اضافه می‌خواهم، لطفاً.
+Enjoy your coffee and snack. | از قهوه و میان‌وعده‌تان لذت ببرید.
+# تعداد: ۱۰۰
+
+## 28
+Is this website safe to buy from? | خرید از این سایت امن است؟
+Let's check customer reviews first. | اول نظرات خریداران را ببینیم.
+Do you have this in stock? | این کالا را موجود دارید؟
+When will it be back in stock? | کی دوباره موجود می‌شود؟
+How much is the shipping fee? | هزینه ارسال چقدر است؟
+Do you offer free shipping over fifty? | بالای پنجاه دلار ارسال رایگان دارید؟
+How long does standard delivery take? | ارسال عادی چقدر طول می‌کشد؟
+Is express shipping available to my city? | ارسال سریع به شهر من امکان دارد؟
+Can I track my order online? | می‌توانم سفارشم را آنلاین پیگیری کنم؟
+Where is the tracking number? | شماره پیگیری کجاست؟
+My package has been delayed again. | بسته‌ام دوباره تأخیر خورده است.
+Can I change the delivery address? | می‌توانم آدرس تحویل را تغییر دهم؟
+Please leave it with the concierge. | لطفاً به نگهبان یا پذیرش تحویل دهید.
+Leave the parcel at my door. | بسته را دم در بگذارید.
+Does it require a signature? | نیاز به امضا دارد؟
+I wasn't home for delivery. | موقع تحویل خانه نبودم.
+Can I cancel my order now? | الان می‌توانم سفارشم را لغو کنم؟
+It already shipped, too late. | قبلاً ارسال شده، دیگر دیر است.
+Do you have a promo code? | کد تخفیف دارید؟
+Apply the coupon at checkout. | کوپن را پای تسویه اعمال کنید.
+Is cash on delivery available? | پرداخت در محل امکان دارد؟
+Can I pay with a virtual card? | می‌توانم با کارت مجازی پرداخت کنم؟
+The checkout page keeps crashing. | صفحه پرداخت مدام کرش می‌کند.
+Let's try another browser instead. | در عوض یک مرورگر دیگر امتحان کنیم.
+Check the size chart before buying. | قبل از خرید جدول سایز را چک کن.
+This product looks different from photos. | این محصول با عکس‌ها فرق دارد.
+The box arrived slightly damaged. | جعبه کمی آسیب‌دیده رسید.
+Record a video while unboxing. | موقع باز کردن جعبه فیلم بگیر.
+Missing accessories inside the box. | لوازم جانبی داخل جعبه کم است.
+I received the wrong item color. | رنگ اشتباه برایم فرستاده شده است.
+Request a replacement in your account. | در حسابتان درخواست تعویض ثبت کنید.
+Is return shipping free for defects? | برای ایرادات، مرجوعی رایگان است؟
+How many days is the return window? | مهلت مرجوعی چند روز است؟
+Will I get a full refund? | کل پولم برگردانده می‌شود؟
+Refunds take five business days. | استرداد وجه پنج روز کاری طول می‌کشد.
+Do you ship internationally to Iran? | ارسال بین‌المللی دارید؟
+Are customs duties included at checkout? | عوارض گمرکی پای خرید حساب شده؟
+Beware of fake seller accounts. | مراقب حساب‌های فروشنده جعلی باشید.
+Always use buyer protection features. | همیشه از قابلیت‌های حمایت از خریدار استفاده کنید.
+Save this item to my wishlist. | این مورد را در لیست علاقه‌مندی‌ها ذخیره کن.
+Add to cart and proceed. | به سبد اضافه کن و ادامه بده.
+There's a flash sale at midnight. | نیمه‌شب حراج سریع داریم.
+Price dropped right after I bought. | درست بعد از خریدم قیمت افت کرد.
+Does this seller have high ratings? | این فروشنده امتیاز بالایی دارد؟
+Confirm your email address first. | اول آدرس ایمیلتان را تأیید کنید.
+I didn't get the order confirmation. | ایمیل تأیید سفارش برایم نیامد.
+Check your spam folder too. | پوشه اسپم را هم چک کنید.
+The courier called five minutes ago. | پیک پنج دقیقه پیش زنگ زد.
+Thank you for the smooth delivery. | بابت تحویل بی‌دردسر ممنون.
+# تعداد: ۱۰۰
+
+## 29
+I'd like to return this item. | می‌خواهم این کالا را مرجوع کنم.
+Do you have the original receipt? | رسید اصلی را همراه دارید؟
+I have the digital invoice here. | فاکتور دیجیتال اینجا همراهم است.
+The tags are still attached. | اتیکت‌ها هنوز وصل است.
+It's still in its original packaging. | هنوز در بسته‌بندی اصلی است.
+Can I exchange it for another size? | می‌توانم با سایز دیگر عوض کنم؟
+I'd prefer store credit instead. | در عوض اعتبار فروشگاه را ترجیح می‌دهم.
+Can I get a refund to card? | می‌توانم وجه را به کارت پس بگیرم؟
+Is this item still under warranty? | این کالا هنوز گارانتی دارد؟
+How long is the warranty period? | مدت گارانتی چقدر است؟
+Does it cover accidental drops? | افتادن اتفاقی را هم پوشش می‌دهد؟
+Water damage voids the warranty. | آب‌خوردگی گارانتی را باطل می‌کند.
+It stopped working after two days. | بعد از دو روز از کار افتاد.
+The screen has dead pixels. | صفحه‌نمایش پیکسل سوخته دارد.
+The battery drains way too fast. | باتری خیلی سریع خالی می‌شود.
+It won't turn on at all. | اصلاً روشن نمی‌شود.
+Let me show you the issue. | بگذار مشکل را به شما نشان دهم.
+Can you repair it under warranty? | می‌توانید تحت گارانتی تعمیرش کنید؟
+Where is the authorized service center? | مرکز خدمات مجاز کجاست؟
+Do I need to book a repair? | باید برای تعمیر وقت بگیرم؟
+How long does the repair take? | تعمیر چقدر طول می‌کشد؟
+Will I get a loaner device? | دستگاه جایگزین به من می‌دهند؟
+Is there a diagnostic fee? | هزینه عیب‌یابی دارد؟
+If it's defective, it's waived. | اگر ایراد کارخانه‌ای باشد، رایگان است.
+We can issue a full replacement. | می‌توانیم کاملاً تعویض کنیم.
+Please fill out this RMA form. | لطفاً این فرم مرجوعی را پر کنید.
+Here is the serial number sticker. | این برچسب شماره سریال است.
+Keep a photo of the label. | یک عکس از برچسب نگه دارید.
+Back up your data before service. | قبل از تعمیر از اطلاعاتتان بکاپ بگیرید.
+Did you keep the warranty card? | کارت گارانتی را نگه داشته‌اید؟
+The return window expired yesterday. | مهلت مرجوعی دیروز تمام شد.
+Can you make a one-time exception? | می‌توانید یک بار استثنا قائل شوید؟
+Sorry, final sale items can't return. | ببخشید، اجناس حراج نهایی مرجوع نمی‌شوند.
+I can talk to the manager. | می‌توانم با مدیر صحبت کنم.
+Restocking fee applies to open boxes. | برای جعبه‌های بازشده هزینه کسر می‌شود.
+Let's inspect it together right now. | همین الان با هم بررسی‌اش کنیم.
+No signs of misuse or wear. | هیچ نشانه سوءاستفاده یا فرسودگی نیست.
+Your refund has been processed. | استرداد وجه شما ثبت شد.
+It shows up in three days. | ظرف سه روز در حساب می‌نشیند.
+Please sign the return slip here. | لطفاً برگه مرجوعی را اینجا امضا کنید.
+Can I get a shipping label? | می‌توانم برچسب ارسال مرجوعی بگیرم؟
+Drop it off at post office. | در اداره پست تحویل بدهید.
+Track the return until it arrives. | مرجوعی را تا رسیدن پیگیری کنید.
+Do you offer extended protection? | طرح محافظت تمدیدشده هم دارید؟
+This receipt proves the purchase date. | این رسید تاریخ خرید را ثابت می‌کند.
+Thank you for resolving this quickly. | بابت حل سریع این موضوع ممنون.
+Great customer support, really appreciate it. | پشتیبانی عالی بود، واقعاً قدردانم.
+Let me know once it's fixed. | وقتی درست شد خبرم کنید.
+Have a good day, goodbye. | روز خوبی داشته باشید، خداحافظ.
+# تعداد: ۱۰۰

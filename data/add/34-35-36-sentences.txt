@@ -1,0 +1,308 @@
+## 34
+I am looking for a two-bedroom apartment. | دنبال یک آپارتمان دوخوابه می‌گردم.
+Is this flat still available for rent? | این واحد هنوز برای اجاره موجود است؟
+How much is the monthly rent? | اجاره ماهانه چقدر است؟
+Are utilities included in the rent? | آب و برق و گاز روی اجاره هست؟
+What is the security deposit amount? | مبلغ ودیعه چقدر است؟
+When is the apartment available to move in? | کی می‌شود به آپارتمان اسباب‌کشی کرد؟
+Can I schedule a viewing for tomorrow? | می‌توانم برای فردا وقت بازدید بگیرم؟
+Is the building pet-friendly? | آیا ساختمان اجازه نگهداری حیوان خانگی می‌دهد؟
+Does it come furnished or unfurnished? | مبله است یا بدون وسایل؟
+How long is the minimum lease term? | حداقل مدت قرارداد اجاره چقدر است؟
+Is there an elevator in the building? | آیا ساختمان آسانسور دارد؟
+Does the apartment have a balcony? | آپارتمان بالکن دارد؟
+Is parking included with the unit? | آیا واحد پارکینگ دارد؟
+How far is the nearest metro station? | نزدیک‌ترین ایستگاه مترو چقدر فاصله دارد؟
+What floor is the apartment on? | آپارتمان طبقه چندم است؟
+Is this a quiet neighborhood at night? | آیا اینجا شب‌ها محله آرامی است؟
+Does the unit get natural sunlight? | آیا واحد نورگیر طبیعی دارد؟
+Is there central heating or air conditioning? | گرمایش مرکزی دارد یا کولر؟
+Are there laundry facilities inside the unit? | داخل واحد ماشین لباسشویی هست؟
+Can I paint the walls or hang pictures? | می‌توانم دیوارها را رنگ کنم یا تابلو بزنم؟
+Who pays for the building maintenance fee? | شارژ ساختمان را چه کسی می‌پردازد؟
+I would like to make an offer. | می‌خواهم یک پیشنهاد قیمت بدهم.
+Is the rent negotiable for a year? | اگر یک‌ساله اجاره کنم، قیمت قابل مذاکره است؟
+What documents do you need for application? | برای درخواست اجاره چه مدارکی لازم است؟
+I have proof of income ready. | گواهی درآمدم آماده است.
+Do you require a local guarantor? | آیا ضامن محلی لازم است؟
+Let's review the lease agreement carefully. | قرارداد اجاره را با دقت مرور کنیم.
+When is the rent due every month? | سررسید اجاره هر ماه کی است؟
+Is there a penalty for late payment? | برای تأخیر در پرداخت جریمه دارد؟
+What is the notice period to leave? | مهلت اعلام برای تخلیه چقدر است؟
+Can we take photos of existing damages? | می‌توانیم از آسیب‌های قبلی عکس بگیریم؟
+Please list all appliances in the inventory. | لطفاً همه لوازم را در صورت‌جلسه ثبت کنید.
+Where do I get the mailbox key? | کلید صندوق پست را از کجا بگیرم؟
+When do we sign the final contract? | کی قرارداد نهایی را امضا می‌کنیم؟
+I am interested in buying this house. | علاقه‌مند به خرید این خانه هستم.
+What is the asking price right now? | قیمت پیشنهادی الان چقدر است؟
+How old is the building structure? | عمر بنای ساختمان چقدر است؟
+Has the roof been renovated recently? | آیا سقف اخیراً بازسازی شده است؟
+Are there any pending property taxes? | آیا مالیات معوقه‌ای روی ملک هست؟
+What is the total square footage? | متراژ کل چقدر است؟
+We should hire a home inspector. | باید یک کارشناس بازرسی ملک بگیریم.
+Is the plumbing in good condition? | آیا لوله‌کشی در وضعیت خوبی است؟
+Check the electrical panel for issues. | تابلو برق را از نظر مشکل چک کنید.
+How much is the real estate commission? | حق کمیسیون مشاور املاک چقدر است؟
+I am pre-approved for a mortgage. | تأییدیه اولیه وام مسکن را دارم.
+What is the down payment percentage? | درصد پیش‌پرداخت چقدر است؟
+Are closing costs shared or split? | هزینه‌های سند و انتقال تقسیم می‌شود؟
+When is the handover of the keys? | تحویل کلیدها کی انجام می‌شود؟
+I want to verify the title deed. | می‌خواهم سند مالکیت را استعلام کنم.
+Thank you for showing us around today. | ممنون که امروز اینجا را نشانمان دادید.
+I'll discuss this with my partner. | در این مورد با همسرم مشورت می‌کنم.
+We'll give you an answer by Monday. | تا دوشنبه به شما خبر می‌دهیم.
+Is the internet connection fiber optic? | آیا اینترنت اینجا فیبر نوری است؟
+Where is the water shut-off valve? | شیر اصلی آب کجاست؟
+Who handles emergency repairs at night? | تعمیرات اضطراری شبانه با کیست؟
+Do neighbors complain about noise easily? | آیا همسایه‌ها زود به صدا اعتراض می‌کنند؟
+There is a small leak under sink. | زیر سینک یک نشتی کوچک هست.
+Can the landlord fix this before move-in? | صاحب‌خانه می‌تواند قبل از اسباب‌کشی درستش کند؟
+Is there a storage room in basement? | در زیرزمین انباری دارد؟
+How secure is the main entrance? | ورودی اصلی چقدر امنیت دارد؟
+Is there an intercom with a camera? | آیا آیفون تصویری دارد؟
+What schools are in this district? | چه مدارسی در این منطقه هستند؟
+Is there a supermarket within walking distance? | سوپرمارکت در فاصله پیاده‌روی هست؟
+Does the kitchen have a dishwasher? | آیا آشپزخانه ماشین ظرفشویی دارد؟
+The bedroom closet is very spacious. | کمد اتاق خواب خیلی جادار است.
+I love the wooden flooring here. | از کفپوش چوبی اینجا خوشم می‌آید.
+Is the bathroom window opening outward? | پنجره حمام به بیرون باز می‌شود؟
+There is a nice view from terrace. | تراس منظره قشنگی دارد.
+Can I sublet a room if needed? | در صورت نیاز می‌توانم اتاقی را اجاره بدهم؟
+How often is the rent reviewed? | اجاره هر چند وقت یک‌بار بازنگری می‌شود؟
+I need a copy of the signed lease. | یک نسخه از قرارداد امضاشده می‌خواهم.
+Please send the bank details for deposit. | لطفاً شماره حساب ودیعه را بفرستید.
+We'll transfer the first month today. | اجاره ماه اول را امروز واریز می‌کنیم.
+What time does the trash get collected? | زباله‌ها ساعت چند جمع‌آوری می‌شوند؟
+Where is the recycling bin area? | بخش سطل‌های بازیافت کجاست؟
+Is smoking allowed on the balcony? | سیگار کشیدن در بالکن آزاد است؟
+Do you have the Wi-Fi setup info? | اطلاعات راه‌اندازی وای‌فای را دارید؟
+I'll contact the electricity company tomorrow. | فردا با شرکت برق تماس می‌گیرم.
+Let's transfer the gas account today. | امروز حساب گاز را منتقل کنیم.
+Who is the building manager here? | مدیر ساختمان اینجا کیست؟
+Can I leave my bike in lobby? | می‌توانم دوچرخه‌ام را در لابی بگذارم؟
+The hallway lights work on a timer. | چراغ‌های راهرو با تایمر کار می‌کنند.
+Watch out for the low ceiling here. | حواست به سقف کوتاه اینجا باشد.
+This street gets busy during mornings. | این خیابان صبح‌ها شلوغ می‌شود.
+It's a really cozy place to live. | جای خیلی دنجی برای زندگی است.
+We'll need to measure for our sofa. | باید برای مبل‌مان اندازه بگیریم.
+Will a king-size bed fit in here? | تخت کینگ‌سایز اینجا جا می‌شود؟
+The hallway is wide enough for movers. | راهرو برای کارگران اسباب‌کشی به اندازه کافی پهن است.
+Reserve the service elevator for Saturday. | آسانسور باری را برای شنبه رزرو کنید.
+Where can the moving truck park? | کامیون اسباب‌کشی کجا می‌تواند پارک کند؟
+I'm excited to move into our new home. | برای رفتن به خانه جدیدمان هیجان‌زده‌ام.
+Let's grab a coffee with the agent. | با مشاور املاک یک قهوه بخوریم.
+Could you lower the deposit slightly? | می‌توانید مبلغ ودیعه را کمی کمتر کنید؟
+Everything is clear in the contract. | همه‌چیز در قرارداد واضح است.
+Please initial every page of the lease. | لطفاً پایین همه صفحات قرارداد را پاراف کنید.
+Welcome to your new apartment! | به آپارتمان جدیدتان خوش آمدید!
+I hope you'll be very happy here. | امیدوارم اینجا خیلی خوشحال باشید.
+Thank you for making this process smooth. | ممنون که این روند را بی‌دردسر کردید.
+I'll call you if we need anything. | اگر چیزی لازم داشتیم با شما تماس می‌گیرم.
+Have a wonderful day ahead. | روز فوق‌العاده‌ای پیش رو داشته باشید.
+# تعداد: ۱۰۰
+
+## 35
+Let's rearrange the living room furniture. | بیایید وسایل پذیرایی را دوباره بچینیم.
+The sofa looks better near the window. | مبل کنار پنجره بهتر به نظر می‌رسد.
+Where should we put the coffee table? | میز جلو مبلی را کجا بگذاریم؟
+Can you help me move this armchair? | می‌توانی کمکم کنی این مبل تک را جابه‌جا کنم؟
+We need a brighter lamp for reading. | برای مطالعه به یک چراغ پرنورتر نیاز داریم.
+Please plug in the floor lamp. | لطفاً چراغ پایه بلند را به برق بزن.
+The curtains block out the morning sun. | پرده‌ها جلوی آفتاب صبح را می‌گیرند.
+Open the blinds to let light in. | کرکره‌ها را باز کن تا نور بیاید تو.
+This rug ties the whole room together. | این فرش کل اتاق را با هم ست می‌کند.
+Let's hang this painting above the fireplace. | این تابلو را بالای شومینه نصب کنیم.
+Grab the hammer and a few nails. | چکش و چند تا میخ بیاور.
+Is the frame hanging completely straight? | قاب کاملاً صاف آویزان شده؟
+I need to assemble this bookshelf today. | امروز باید این قفسه کتاب را سرهم کنم.
+Where is the screwdriver and Allen key? | پیچ‌گوشتی و آچار آلن کجاست؟
+Follow the instructions step by step. | دستورالعمل را قدم به قدم دنبال کن.
+We are missing two tiny screws. | دوتا پیچ ریز کم داریم.
+Turn on the ceiling fan, please. | لطفاً پنکه سقفی را روشن کن.
+The air conditioner remote is on counter. | کنترل کولر روی پیشخوان است.
+Lower the thermostat by two degrees. | ترموستات را دو درجه پایین بیاور.
+It feels chilly, close the patio door. | هوا سرد است، درِ پاسیو را ببند.
+Please sweep the kitchen floor first. | لطفاً اول کف آشپزخانه را جارو بزن.
+Where did you put the vacuum cleaner? | جاروبرقی را کجا گذاشتی؟
+The vacuum bag needs to be emptied. | کیسه جاروبرقی باید خالی شود.
+I'll mop the hallway after dinner. | بعد از شام راهرو را تی می‌کشم.
+Wipe down the dining table with cloth. | میز ناهارخوری را با دستمال پاک کن.
+Use coasters so you don't leave rings. | زیرلیوانی بگذار تا رد لیوان نماند.
+The kitchen sink is slightly clogged. | سینک آشپزخانه کمی گرفته است.
+Pass me the plunger under the sink. | تلمبه زیر سینک را به من بده.
+Load the dirty dishes into dishwasher. | ظرف‌های کثیف را بگذار توی ماشین ظرفشویی.
+We ran out of dishwasher detergent pods. | قرص ماشین ظرفشویی‌مان تمام شده است.
+Empty the trash before it smells. | زباله را خالی کن قبل از اینکه بو بگیرد.
+Put a fresh liner in the bin. | یک کیسه جدید توی سطل بگذار.
+The fridge is making a humming noise. | یخچال دارد صدای وزوز می‌دهد.
+Close the freezer door tightly please. | لطفاً درِ فریزر را محکم ببند.
+Where is the toaster kept now? | توستر الان کجا نگه داشته می‌شود؟
+The electric kettle boiled over slightly. | کتری برقی کمی سر رفت.
+Turn off the stove after cooking. | بعد از آشپزی اجاق گاز را خاموش کن.
+Wash your hands at the sink. | دست‌هایت را در سینک بشوی.
+The bathroom mirror is fogged up. | آینه حمام بخار گرفته است.
+Grab a fresh towel from the linen closet. | از کمد ملحفه یک حوله تازه بردار.
+We need to change the bed sheets. | باید ملحفه‌های تخت را عوض کنیم.
+Fluff the pillows before making bed. | قبل از مرتب کردن تخت، بالش‌ها را پف بده.
+Fold the blanket neatly at the end. | پتو را مرتب پایین تخت تا کن.
+My closet is running out of hangers. | چوب‌لباسی‌های کمدم دارد تمام می‌شود.
+Put winter coats in vacuum bags. | پالتوهای زمستانی را توی کیسه‌های وکیوم بگذار.
+The washing machine finished its cycle. | ماشین لباسشویی کارش تمام شد.
+Move the wet clothes to the dryer. | لباس‌های خیس را ببر توی خشک‌کن.
+Don't forget to clean the lint trap. | یادت نرود فیلتر پرز را تمیز کنی.
+Iron this shirt before hanging it. | قبل از آویزان کردن این پیراهن را اتو کن.
+Plug the iron into the wall outlet. | اتو را به پریز دیوار بزن.
+The lightbulb in hallway burned out. | لامپ راهرو سوخته است.
+Do we have a spare LED bulb? | لامپ ال‌ای‌دی اضافه داریم؟
+Turn off the breaker before changing wiring. | قبل از دست زدن به سیم‌کشی فیوز را ببند.
+Lock the front door before sleeping. | قبل از خوابیدن درِ اصلی را قفل کن.
+Check the peephole before opening up. | قبل از باز کردن از چشمی در نگاه کن.
+Water the potted plants by window. | به گلدان‌های کنار پنجره آب بده.
+The fern needs less direct sunlight. | سرخس به نور مستقیم کمتری نیاز دارد.
+Remember to take your keys from bowl. | یادت نرود کلیدهایت را از توی کاسه برداری.
+The doorbell just rang twice. | زنگ در همین الان دو بار خورد.
+Can you check who is at door? | می‌توانی چک کنی چه کسی دم در است؟
+Put your shoes on the shoe rack. | کفش‌هایت را روی جاکفشی بگذار.
+Hang your wet umbrella near entrance. | چتر خیست را نزدیک ورودی آویزان کن.
+This hallway smells like fresh pine. | این راهرو بوی کاج تازه می‌دهد.
+Let's light a scented candle tonight. | امشب یک شمع معطر روشن کنیم.
+Keep matches out of kids' reach. | کبریت را دور از دسترس بچه‌ها نگه دار.
+The Wi-Fi router needs a quick reboot. | مودم وای‌فای یک ریست سریع می‌خواهد.
+Where is the extension cord for TV? | سه‌راهی برق برای تلویزیون کجاست؟
+Hide those messy cables behind cabinet. | آن سیم‌های شلخته را پشت کابینت قایم کن.
+The bookshelf feels a bit wobbly. | قفسه کتاب کمی لق به نظر می‌رسد.
+Tighten the screws on the legs. | پیچ‌های پایه‌ها را سفت کن.
+The faucet is dripping all night. | شیر آب تمام شب چکه می‌کند.
+We should call a plumber soon. | باید زودتر به لوله‌کش زنگ بزنیم.
+Keep a flashlight ready for blackouts. | برای قطعی برق یک چراغ‌قوه آماده نگه دار.
+Where are the spare batteries kept? | باتری‌های اضافه کجا نگه داشته می‌شوند؟
+The smoke detector beeped once just now. | دتکتور دود همین الان یک بوق زد.
+We need to change its nine-volt battery. | باید باتری نه‌ولتی‌اش را عوض کنیم.
+Open the balcony door for fresh air. | برای هوای تازه درِ بالکن را باز کن.
+Close the screen door against bugs. | توری در را ببند تا حشره نیاید.
+It feels so nice and cozy here. | اینجا خیلی خوب و دنج حس می‌شود.
+Let's tidy up before guests arrive. | قبل از رسیدن مهمان‌ها کمی مرتب کنیم.
+Put away the clutter on counter. | خرت‌وپرت‌های روی پیشخوان را جمع کن.
+Fluff up the sofa cushions nicely. | کوسن‌های مبل را قشنگ مرتب کن.
+Everything is spotless and ready now. | الان همه‌چیز بی‌نقص و آماده است.
+Home sweet home at the end of day. | آخر روز هیچ‌جا خانه خود آدم نمی‌شود.
+Let's put on some soft music. | یک موسیقی ملایم بگذاریم.
+Grab a throw blanket and relax. | یک پتوی سبک بردار و استراحت کن.
+Are we forgetting anything in kitchen? | چیزی توی آشپزخانه یادمان نرفته؟
+Make sure the back window is latched. | مطمئن شو پنجره پشتی قفل است.
+Turn off the patio lights outside. | چراغ‌های بیرون تراس را خاموش کن.
+Plug your phone in on nightstand. | گوشی‌ات را روی پاتختی به شارژ بزن.
+Set the alarm for seven AM. | ساعت را برای هفت صبح کوک کن.
+Good night, sleep well everyone. | شب بخیر، همه خوب بخوابید.
+Look how clean the carpet looks. | ببین فرش چقدر تمیز به نظر می‌رسد.
+Let's vacuum under the bed tomorrow. | فردا زیر تخت را جارو می‌زنیم.
+Where is the broom and dustpan? | جارو و خاک‌انداز کجاست؟
+I spilled some juice on the rug. | کمی آبمیوه روی فرش ریختم.
+Blot the stain, don't rub it. | روی لکه را فقط فشار بده، نمال.
+Use a little club soda on it. | کمی آب گازدار رویش بریز.
+Great, the spot is totally gone. | عالیه، لکه کاملاً رفت.
+Now I can finally sit down. | الان بالاخره می‌توانم بنشینم.
+# تعداد: ۱۰۰
+
+## 36
+What are we cooking for dinner tonight? | امشب برای شام چه می‌پزیم؟
+Let's check what is in the fridge. | ببینیم توی یخچال چه داریم.
+We need a new recipe to try. | یک دستور غذای جدید برای امتحان لازم داریم.
+Do we have all the ingredients ready? | آیا همه مواد اولیه آماده است؟
+Wash the vegetables under cold water. | سبزیجات را زیر آب سرد بشوی.
+Chop the onions into small cubes. | پیازها را ریز نگینی خرد کن.
+Be careful with that sharp knife. | مراقب آن چاقوی تیز باش.
+Mince two cloves of fresh garlic. | دو حبه سیر تازه را ریز رنده یا خرد کن.
+Peel the potatoes before boiling them. | سیب‌زمینی‌ها را قبل از آب‌پز کردن پوست بکن.
+Grate the carrots on the fine side. | هویج‌ها را با سمت ریز رنده کن.
+Preheat the oven to two hundred degrees. | فر را روی دویست درجه از قبل گرم کن.
+Line the baking tray with parchment paper. | کف سینی فر را کاغذ روغنی بینداز.
+Heat two tablespoons of olive oil. | دو قاشق غذاخوری روغن زیتون داغ کن.
+Sauté the onions until golden brown. | پیازها را تفت بده تا طلایی شوند.
+Don't burn the garlic, lower heat. | سیر را نسوزان، شعله را کم کن.
+Add the tomatoes and stir well. | گوجه‌فرنگی‌ها را اضافه کن و خوب هم بزن.
+Season with salt, pepper, and paprika. | با نمک، فلفل و پاپریکا طعم‌دار کن.
+Let it simmer for twenty minutes. | بگذار بیست دقیقه آرام بپزد.
+Cover the pot with the lid. | درِ قابلمه را بگذار.
+Taste the sauce before turning off. | قبل از خاموش کردن، سس را بچش.
+Does it need a pinch of salt? | یک ذره نمک لازم دارد؟
+Add a squeeze of fresh lemon juice. | کمی آبلیمو تازه اضافه کن.
+Boil water in a large pot. | در یک قابلمه بزرگ آب بجوشان.
+Drop the pasta in salted water. | ماکارونی را توی آب نمک‌دار بریز.
+Cook until it is al dente. | بپز تا کمی مغزدار بماند.
+Save a cup of pasta water. | یک لیوان از آب ماکارونی نگه دار.
+Drain the pasta in the colander. | ماکارونی را در آبکش بریز.
+Toss everything together in the pan. | همه را با هم در تابه مخلوط کن.
+Marinate the chicken for an hour. | مرغ را یک ساعت مرینیت کن.
+Grill the meat on medium heat. | گوشت را روی حرارت متوسط گریل کن.
+Flip the steak halfway through cooking. | وسط پخت استیک را برگردان.
+Let the meat rest before slicing. | قبل از برش زدن، بگذار گوشت استراحت کند.
+Beat two eggs in a bowl. | دوتا تخم‌مرغ را در کاسه هم بزن.
+Whisk the flour and milk smoothly. | آرد و شیر را تا یکدست شدن هم بزن.
+Melt a knob of butter first. | اول یک تکه کره آب کن.
+Pour the batter onto hot griddle. | مایه را روی تابه داغ بریز.
+Flip the pancake when bubbles appear. | وقتی حباب زد پنکیک را برگردان.
+Serve warm with honey or syrup. | گرم با عسل یا شربت سرو کن.
+Rinse the rice until water clears. | برنج را بشوی تا آبش شفاف شود.
+Soak the rice for thirty minutes. | برنج را سی دقیقه خیس کن.
+Ratio is one cup rice, two water. | نسبت یک پیمانه برنج به دو پیمانه آب است.
+Fluff the rice with a fork. | برنج را با چنگال دانه کن.
+Slice the bread thickly for toast. | نان را برای تست ضخیم ببر.
+Keep stirring so it doesn't stick. | مدام هم بزن تا ته نگیرد.
+Turn the burner down to low. | شعله گاز را کم کن.
+Use an oven mitt for hot trays. | برای سینی داغ از دستکش فر استفاده کن.
+Set a timer for fifteen minutes. | تایمر را برای پانزده دقیقه بگذار.
+Check if the cake is done. | چک کن ببین کیک پخته است.
+Insert a toothpick into the center. | یک خلال دندان در مرکزش فرو کن.
+If it comes out clean, ready! | اگر تمیز بیرون آمد، آماده است!
+Let it cool on a wire rack. | بگذار روی توری خنک شود.
+Garnish with fresh parsley on top. | رویش را با جعفری تازه تزیین کن.
+Drizzle a bit of olive oil. | کمی روغن زیتون رویش بچکان.
+Pass the measuring cups over here. | پیمانه‌های اندازه‌گیری را بده اینجا.
+How many grams is half a cup? | نصف پیمانه چند گرم است؟
+Sift the flour to remove lumps. | آرد را الک کن تا گلوله نداشته باشد.
+Fold the cream in gently here. | اینجا خامه را به‌آرامی مخلوط کن.
+Don't overmix the muffin batter. | مایه مافین را زیادی هم نزن.
+Grease the pan with butter first. | اول تابه را با کره چرب کن.
+Steam the broccoli until bright green. | کلم بروکلی را بخارپز کن تا سبز روشن شود.
+Roast the veggies in the oven. | سبزیجات را در فر برشته کن.
+Chop the herbs right before serving. | سبزی‌های معطر را درست قبل از سرو خرد کن.
+This dish smells absolutely incredible! | عطر این غذا واقعاً فوق‌العاده است!
+Can I have a quick taste? | می‌توانم سریع بچشمش؟
+It is a little too spicy. | کمی زیادی تند شده است.
+Add yogurt to tone down heat. | ماست اضافه کن تا تندی‌اش کم شود.
+Store the leftovers in glass containers. | باقی‌مانده را در ظروف شیشه‌ای نگه دار.
+It keeps well in the fridge. | در یخچال خوب می‌ماند.
+Let's freeze half of the soup. | نصف سوپ را فریز کنیم.
+Thaw the chicken in the fridge overnight. | مرغ را یک شب در یخچال یخ‌زدایی کن.
+Don't wash raw chicken in sink. | مرغ خام را در سینک نشوی.
+Use separate boards for raw meat. | برای گوشت خام از تخته جدا استفاده کن.
+Wash the cutting board right away. | تخته برش را همان موقع بشوی.
+Clean as you go while cooking. | همان‌طور که می‌پزی تمیز کن.
+Where is the black pepper grinder? | آسیاب فلفل سیاه کجاست؟
+This garlic press saves so much time. | این سیرله‌کن خیلی در زمان صرفه‌جویی می‌کند.
+I need a wooden spoon to stir. | برای هم زدن یک قاشق چوبی می‌خواهم.
+Watch out, the oil is splattering. | مواظب باش، روغن می‌پاشد.
+Keep the pan handle turned inward. | دسته تابه را به سمت داخل بچرخان.
+Turn on the kitchen exhaust fan. | هود آشپزخانه را روشن کن.
+Open the window to clear steam. | پنجره را باز کن تا بخار برود.
+What should we make for side dish? | کنار غذا چه درست کنیم؟
+A simple cucumber salad works nicely. | یک سالاد خیار ساده خوب می‌شود.
+Make a quick vinaigrette with mustard. | با خردل یک سس وینیگرت سریع درست کن.
+Whisk oil and vinegar together well. | روغن و سرکه را خوب با هم بزن.
+Dinner will be ready in five! | شام پنج دقیقه دیگر آماده است!
+Set the table with forks and spoons. | میز را با چنگال و قاشق بچین.
+Don't forget the serving ladle. | ملاقه سرو یادت نرود.
+Let's eat while it is hot. | تا داغ است بخوریم.
+This is the best meal yet! | این بهترین غذای تا الان است!
+Write down this recipe for me. | این دستور را برایم یادداشت کن.
+We should make this again soon. | زودتر باید دوباره این را درست کنیم.
+Who is doing the dishes tonight? | امشب ظرف‌ها با کیست؟
+I cooked, so you clean up! | من پختم، پس تمیزکاری با تو!
+Fair deal, thanks for the dinner. | معامله منصفانه‌ای است، ممنون بابت شام.
+Everything turned out delicious tonight. | امشب همه‌چیز خوشمزه از آب درآمد.
+Let's make herbal tea after eating. | بعد از غذا چای گیاهی درست کنیم.
+Pass me the teapot and mugs. | قوری و ماگ‌ها را بده.
+Sit back and enjoy your meal. | راحت بنشین و از غذایت لذت ببر.
+Happy cooking and bon appétit! | آشپزی خوش بگذرد و نوش جان!
+# تعداد: ۱۰۰
