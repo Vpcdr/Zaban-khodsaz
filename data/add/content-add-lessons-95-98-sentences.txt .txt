@@ -1,0 +1,211 @@
+## 95
+What movie do you want to watch? | دوست داری چه فیلمی ببینی؟
+Let's check the showtimes for tonight. | بیایید سانس‌های امشب را چک کنیم.
+Are there tickets left for eight? | برای ساعت هشت بلیت مانده است؟
+Two tickets for the comedy, please. | دو تا بلیت برای کمدی، لطفاً.
+I prefer seats in the middle. | صندلی‌های وسط را ترجیح می‌دهم.
+Not too close to the screen. | خیلی نزدیک به پرده نباشد.
+Is this movie in English with subtitles? | این فیلم انگلیسی با زیرنویس است؟
+No, it is dubbed in English. | نه، دوبله انگلیسی است.
+Let's grab popcorn before going in. | قبل از رفتن تو پاپ‌کورن بگیریم.
+Can I get a large soda too? | می‌توانم یک نوشابه بزرگ هم بگیرم؟
+Where are the restrooms near here? | سرویس‌های بهداشتی این نزدیکی کجاست؟
+Please turn your phones to silent. | لطفاً گوشی‌ها را روی سایلنت بگذارید.
+The trailers are always so long. | تریلرها همیشه خیلی طولانی‌اند.
+The sound system here is amazing. | سیستم صوتی اینجا فوق‌العاده است.
+Who is the director of this film? | کارگردان این فیلم کیست؟
+I really like the lead actor. | بازیگر نقش اول را خیلی دوست دارم.
+The plot is a bit predictable. | داستان کمی قابل پیش‌بینی است.
+Wait for the post-credits scene. | برای صحنه بعد از تیتراژ صبر کنید.
+That twist at the end shocked me. | آن پیچش آخر شوکه کننده‌ام کرد.
+It was a masterpiece of cinema. | یک شاهکار سینمایی بود.
+I fell asleep halfway through it. | وسط‌هایش خوابم برد.
+Let's watch a sci-fi series instead. | در عوض یک سریال علمی‌تخیلی ببینیم.
+Have you seen the new season? | فصل جدید را دیده‌ای؟
+No spoilers, I haven't finished it. | لو نده، هنوز تمامش نکرده‌ام.
+It's a great show to binge. | سریال عالی‌ای برای پشت‌سرهم دیدن است.
+Where can I stream this documentary? | این مستند را کجا می‌توانم استریم کنم؟
+My subscription expires next week. | اشتراکم هفته آینده تمام می‌شود.
+The Wi-Fi is buffering too much. | وای‌فای زیادی بافر می‌کند.
+Let's lower the video quality slightly. | کیفیت ویدیو را کمی پایین بیاوریم.
+This thriller keeps me on edge. | این فیلم هیجانی نگهم می‌دارد.
+I'm not really into horror movies. | زیاد اهل فیلم ترسناک نیستم.
+Can we watch a family animation? | می‌توانیم یک انیمیشن خانوادگی ببینیم؟
+The voice acting is super funny. | دوبله و صداپیشگی خیلی خنده‌دار است.
+What's your all-time favorite movie? | فیلم محبوب همیشگی‌ات چیست؟
+I read the book before the movie. | قبل از فیلم کتابش را خواندم.
+The adaptation missed a few details. | اقتباس چندتا جزئیات را جا انداخت.
+The cinematography looks like a painting. | فیلم‌برداری مثل یک نقاشی است.
+Do you prefer subtitles or dubbing? | زیرنویس را ترجیح می‌دهی یا دوبله؟
+Let's pause and get some tea. | کمی استپ کنیم و چای بریزیم.
+It's a slow burn at first. | اولش کمی کند پیش می‌رود.
+The dialogue feels very natural. | دیالوگ‌ها خیلی طبیعی به نظر می‌رسد.
+He nailed that dramatic monologue. | آن مونولوگ دراماتیک را عالی اجرا کرد.
+I laughed out loud the whole time. | تمام مدت بلند بلند خندیدم.
+That was a total waste of time. | کاملاً اتلاف وقت بود.
+Let's check the reviews before deciding. | قبل از تصمیم‌گیری نقدها را ببینیم.
+The rating is pretty high online. | امتیازش در اینترنت نسبتاً بالاست.
+Is it appropriate for young kids? | برای بچه‌های کوچک مناسب است؟
+There's a ten-minute intermission. | ده دقیقه آنتراکت دارد.
+Grab your coat, the movie ended. | پالتویت را بردار، فیلم تمام شد.
+Let's talk about it over dinner. | موقع شام درباره‌اش حرف بزنیم.
+# تعداد: ۱۰۰
+
+## 96
+Do you play any musical instruments? | ساز موسیقی می‌زنی؟
+I started learning guitar last year. | سال گذشته یادگیری گیتار را شروع کردم.
+She has a really strong voice. | صدای واقعاً قدرتمندی دارد.
+What kind of music are you into? | به چه سبک موسیقی علاقه داری؟
+I listen to jazz while working. | موقع کار جاز گوش می‌دهم.
+Turn the volume up a little. | صدا را کمی زیاد کن.
+Can you pass me the headphones? | می‌توانی هدفون را به من بدهی؟
+This beat is super catchy. | این ریتم خیلی تو گوش می‌ماند.
+I can't get this song out of my head. | این آهنگ از سرم بیرون نمی‌رود.
+Who wrote the lyrics for this? | شعر این را چه کسی نوشته؟
+The concert starts at nine sharp. | کنسرت راس ساعت نه شروع می‌شود.
+Our seats are near the stage. | صندلی‌های ما نزدیک صحنه است.
+The crowd went wild during the encore. | موقع اجرای اضافه جمعیت دیوانه شد.
+The band sounded even better live. | گروه در اجرای زنده حتی بهتر بود.
+The acoustics in this hall are great. | آکوستیک این سالن عالی است.
+Can you tune the piano first? | اول می‌توانی پیانو را کوک کنی؟
+She reads sheet music very fast. | خیلی سریع نت‌خوانی می‌کند.
+Let's jam together this weekend. | این آخر هفته با هم بداهه‌نوازی کنیم.
+Do you have a spare guitar pick? | پیک گیتار اضافه داری؟
+The bassline drives the whole track. | خط باس کل قطعه را می‌چرخاند.
+I'm going to an art gallery today. | امروز به یک گالری هنری می‌روم.
+Is admission free on Sundays? | یکشنبه‌ها ورود رایگان است؟
+No photography is allowed inside. | عکاسی در داخل ممنوع است.
+Look at the brush strokes here. | ضربه‌های قلم‌مو را اینجا ببین.
+This sculpture is made of bronze. | این مجسمه از برنز ساخته شده است.
+The colors really pop in daylight. | رنگ‌ها در نور روز واقعاً زنده می‌شوند.
+What era is this painting from? | این تابلو مربوط به چه دوره‌ای است؟
+The exhibition runs until next month. | نمایشگاه تا ماه آینده ادامه دارد.
+There's an audio guide at the desk. | در میز راهنمای صوتی هست.
+I love minimalist modern art. | هنر مدرن مینیمال را دوست دارم.
+That abstract piece confuses me. | آن اثر انتزاعی گیجم می‌کند.
+The museum shop has great prints. | فروشگاه موزه چاپ‌های عالی دارد.
+Can I buy a postcard of this? | می‌توانم کارت‌پستال این را بخرم؟
+He works as a freelance illustrator. | به‌عنوان تصویرگر آزاد کار می‌کند.
+She designs album covers for bands. | برای گروه‌ها جلد آلبوم طراحی می‌کند.
+The lighting highlights the texture. | نورپردازی بافت کار را برجسته می‌کند.
+Let's sketch the fountain in the square. | بیایید از فواره میدان اسکچ بزنیم.
+I need charcoal pencils for shading. | برای سایه‌زنی مداد ذغالی می‌خواهم.
+The canvas is already primed. | بوم از قبل آستر خورده است.
+Do you prefer oil or watercolor? | رنگ روغن را ترجیح می‌دهی یا آبرنگ؟
+The symphony played a classic piece. | ارکستر سمفونیک یک قطعه کلاسیک نواخت.
+The violinist stole the show. | نوازنده ویولن صحنه را از آن خود کرد.
+Turn down the bass on the speakers. | باس اسپیکرها را کم کن.
+Let's make a playlist for the road. | برای مسیر یک پلی‌لیست بسازیم.
+This vinyl record has a scratch. | این صفحه وینیل خط‌وخش دارد.
+Can you add this track to queue? | می‌توانی این قطعه را به صف اضافه کنی؟
+The singer forgot the second verse. | خواننده بند دوم را فراموش کرد.
+Art brings people together everywhere. | هنر همه‌جا آدم‌ها را کنار هم می‌آورد.
+It takes years to master a craft. | تسلط بر یک هنر سال‌ها طول می‌کشد.
+Thank you for such a moving show. | بابت چنین اجرای تأثیرگذاری ممنون.
+# تعداد: ۱۰۰
+
+## 97
+Do you play any sports regularly? | به‌طور منظم ورزش می‌کنی؟
+I go running three times a week. | هفته‌ای سه بار می‌دوم.
+Let's warm up before we start. | قبل از شروع بدن را گرم کنیم.
+Don't forget to stretch afterward. | بعدش کشش دادن یادت نرود.
+Where is the nearest gym around here? | نزدیک‌ترین باشگاه ورزشی این حوالی کجاست؟
+Do they offer a monthly membership? | اشتراک ماهانه هم دارند؟
+Can I book a tennis court? | می‌توانم زمین تنیس رزرو کنم؟
+Bring your own racket and balls. | راکت و توپ خودت را بیاور.
+Whose turn is it to serve? | نوبت سرویس زدن کیست؟
+That was a great backhand shot. | ضربه بک‌هند عالی‌ای بود.
+Are you watching the match tonight? | امشب مسابقه را می‌بینی؟
+Which team do you support? | طرفدار کدام تیمی؟
+They scored in the final minute. | در دقیقه آخر گل زدند.
+The referee called a foul there. | داور آنجا خطا گرفت.
+It was a clear offside in my view. | به نظر من آفساید واضحی بود.
+The game ended in a draw. | بازی با تساوی تمام شد.
+We lost by one point. | یک امتیاز کمتر آوردیم و باختیم.
+They won the championship last year. | سال گذشته قهرمان شدند.
+Who is the captain of the squad? | کاپیتان تیم کیست؟
+The coach changed the strategy. | مربی استراتژی را عوض کرد.
+We need a substitute right now. | همین الان به تعویض نیاز داریم.
+The stadium is completely sold out. | بلیت‌های استادیوم کاملاً تمام شده است.
+Where is gate B for entry? | درِ ورودی B کجاست؟
+Keep your ticket handy for scanning. | بلیتت را برای اسکن دم دست نگه دار.
+I pull a muscle easily without rest. | بدون استراحت راحت عضله‌ام می‌گیرد.
+Let's pace ourselves on this trail. | در این مسیر سرعتمان را متعادل کنیم.
+How many laps did you swim? | چند دور شنا کردی؟
+I prefer freestyle over breaststroke. | کرال سینه را به قورباغه ترجیح می‌دهم.
+Do you wear goggles in the pool? | توی استخر عینک شنا می‌زنی؟
+The water feels a bit chilly. | آب کمی خنک به نظر می‌رسد.
+Let's lift lighter weights today. | امروز وزنه‌های سبک‌تری بزنیم.
+Keep your back straight during squats. | موقع اسکوات کمرت را صاف نگه دار.
+Focus on your breathing and form. | روی نفس کشیدن و فرم حرکت تمرکز کن.
+I'm training for a half marathon. | برای نیمه‌ماراتن تمرین می‌کنم.
+My new sneakers have great cushioning. | کتانی‌های جدیدم کفی نرم و خوبی دارد.
+The track is wet from the rain. | پیست از باران خیس شده است.
+Pass the ball to the open player. | توپ را به بازیکن آزاد پاس بده.
+Great defense in the second half. | دفاع عالی در نیمه دوم.
+They're going into overtime now. | الان می‌روند وقت اضافه.
+The crowd cheered for every save. | تماشاگران برای هر مهار تشویق کردند.
+He broke the world record yesterday. | دیروز رکورد جهان را شکست.
+She won a bronze medal at trials. | در مسابقات انتخابی مدال برنز گرفت.
+Cycling is easy on the knees. | دوچرخه‌سواری به زانو فشار نمی‌آورد.
+Wear a helmet on busy roads. | در جاده‌های شلوغ کلاه ایمنی بگذار.
+Let's play a friendly game tomorrow. | فردا یک بازی دوستانه بکنیم.
+Fair play matters more than winning. | بازی جوانمردانه از برد مهم‌تر است.
+I need a sip of water. | یک جرعه آب می‌خواهم.
+That's a tough opponent to beat. | حریف سرسختی برای بردن است.
+Good game, everyone played well. | بازی خوبی بود، همه عالی بازی کردند.
+See you at practice next Tuesday. | سه‌شنبه بعدی سر تمرین می‌بینمت.
+# تعداد: ۱۰۰
+
+## 98
+Look at that bird on the fence. | آن پرنده روی نرده را ببین.
+Is that a wild fox over there? | آن طرف روباه وحشی است؟
+Don't feed the monkeys in the park. | به میمون‌های پارک غذا نده.
+Keep your distance from bears. | از خرس‌ها فاصله بگیر.
+The squirrels here aren't afraid. | سنجاب‌های اینجا نمی‌ترسند.
+We saw dolphins near the boat. | کنار قایق دلفین دیدیم.
+Whales migrate through these waters. | نهنگ‌ها از این آب‌ها مهاجرت می‌کنند.
+A sea turtle swam right past us. | یک لاک‌پشت دریایی درست از کنارمان رد شد.
+Watch out for jellyfish when swimming. | موقع شنا حواست به عروس دریایی باشد.
+The coral reef is full of life. | صخره مرجانی پر از حیات است.
+Let's go birdwatching at dawn. | سپیده‌دم برای پرنده‌نگری برویم.
+Bring binoculars to spot wildlife. | برای دیدن حیات‌وحش دوربین دوچشمی بیاور.
+This forest is home to deer. | این جنگل زیستگاه گوزن است.
+We heard owls calling at night. | شب صدای جغدها را شنیدیم.
+There are fresh tracks in the mud. | ردپای تازه در گل است.
+The national park protects endangered species. | پارک ملی از گونه‌های در خطر محافظت می‌کند.
+Stay on the marked hiking trails. | در مسیرهای علامت‌گذاری‌شده کوهنوردی بمان.
+Don't leave any trash behind. | هیچ زباله‌ای پشت سر نگذار.
+Pack out everything you bring in. | هرچه می‌آوری دوباره با خودت ببر.
+The air smells so fresh here. | هوای اینجا خیلی تازه و خوب است.
+Look at the view from the ridge. | منظره از بالای خط‌الراس را ببین.
+The valley is covered in mist. | دره را مه پوشانده است.
+The waterfall is loud after rain. | آبشار بعد از باران پرصداست.
+This river flows into the lake. | این رودخانه به دریاچه می‌ریزد.
+The canyon walls are steep and red. | دیواره‌های دره پرشیب و قرمز است.
+Autumn leaves are turning golden. | برگ‌های پاییزی دارند طلایی می‌شوند.
+Wildflowers bloom across the meadow. | گل‌های وحشی در سراسر چمنزار شکفته‌اند.
+The desert gets cold at night. | کویر شب‌ها سرد می‌شود.
+Camels are adapted to dry climates. | شترها با اقلیم خشک سازگارند.
+A herd of sheep crossed the road. | یک گله گوسفند از جاده رد شد.
+The dog is wagging its tail happily. | سگ با خوشحالی دمش را تکان می‌دهد.
+Is your cat friendly with strangers? | گربه‌ات با غریبه‌ها مهربان است؟
+We adopted him from a shelter. | از یک پناهگاه به سرپرستی گرفتیمش.
+Remember to vaccinate your pet. | یادت نرود حیوان خانگی‌ات را واکسینه کنی.
+Where can I buy organic dog food? | کجا می‌توانم غذای ارگانیک سگ بخرم؟
+Bees are vital for pollinating crops. | زنبورها برای گرده‌افشانی محصولات حیاتی‌اند.
+A butterfly landed on my sleeve. | یک پروانه روی آستینم نشست.
+There's a beehive in that tree. | توی آن درخت یک کندوی زنبور است.
+Mosquitoes are bad near the swamp. | نزدیک باتلاق پشه‌ها زیاد است.
+Use insect repellent before dusk. | قبل از گرگ‌ومیش دافع حشرات بزن.
+Climate change affects mountain glaciers. | تغییر اقلیم روی یخچال‌های کوهی اثر می‌گذارد.
+Deforestation destroys natural habitats. | جنگل‌زدایی زیستگاه‌های طبیعی را نابود می‌کند.
+Solar panels help reduce emissions. | پنل‌های خورشیدی به کاهش انتشار کمک می‌کند.
+Recycling saves energy and resources. | بازیافت باعث صرفه‌جویی در انرژی و منابع می‌شود.
+The tide is coming in fast. | جزر و مد دارد سریع بالا می‌آید.
+The sunset painted the sky orange. | غروب آسمان را نارنجی رنگ کرد.
+Stars are bright far from cities. | دور از شهرها ستاره‌ها پرنورند.
+The soil here is rich and fertile. | خاک اینجا غنی و حاصلخیز است.
+Nature always finds a way back. | طبیعت همیشه راهی برای بازگشت پیدا می‌کند.
+Respect all living creatures around us. | به همه موجودات زنده اطرافمان احترام بگذاریم.
+# تعداد: ۱۰۰
