@@ -1,0 +1,155 @@
+## 52
+When are salaries paid each month? | حقوق‌ها هر ماه چه روزی پرداخت می‌شود؟
+Is this salary gross or net? | این حقوق ناخالص است یا خالص؟
+What is the overtime pay rate? | نرخ اضافه‌کاری چقدر است؟
+I need a copy of my payslip. | یک نسخه از فیش حقوقی‌ام می‌خواهم.
+Why was there a tax deduction? | چرا مالیات کسر شده است؟
+Let's review my annual compensation package. | پکیج حقوق و مزایای سالانه‌ام را بررسی کنیم.
+Are bonuses based on team performance? | پاداش‌ها بر اساس عملکرد تیم است؟
+When is the annual salary review? | بررسی سالانه حقوق کی انجام می‌شود؟
+I'd like to request a raise. | می‌خواهم درخواست افزایش حقوق بدهم.
+How many paid vacation days do I have? | چند روز مرخصی استحقاقی با حقوق دارم؟
+Can I roll over unused PTO? | می‌توانم مرخصی استفاده‌نشده را به سال بعد منتقل کنم؟
+I want to take five days off. | می‌خواهم پنج روز مرخصی بگیرم.
+Who approves vacation requests here? | اینجا چه کسی درخواست مرخصی را تأیید می‌کند؟
+Please submit your leave in HRIS. | لطفاً مرخصی‌تان را در سامانه ثبت کنید.
+I need to take a sick day. | باید مرخصی استعلاجی بگیرم.
+Do I need a doctor's note? | گواهی پزشک لازم است؟
+I am taking emergency family leave. | مرخصی اضطراری خانوادگی می‌گیرم.
+How long is parental leave here? | مرخصی والدین اینجا چقدر است؟
+Is unpaid leave an option too? | مرخصی بدون حقوق هم امکان‌پذیر است؟
+Can I work half-days this week? | این هفته می‌توانم نیمه‌وقت کار کنم؟
+Let's arrange coverage for my tasks. | برای کارهایم جانشین هماهنگ کنیم.
+I'll set an out-of-office auto-reply. | پاسخ خودکار غیبت در دفتر را فعال می‌کنم.
+Who is my backup while I'm away? | وقتی نیستم چه کسی جایگزین من است؟
+I'm accruing sick leave every month. | هر ماه مرخصی استعلاجی برایم ذخیره می‌شود.
+Did my direct deposit go through? | واریز مستقیم حقوقم انجام شده است؟
+I need to update my bank details. | باید اطلاعات حساب بانکی‌ام را به‌روز کنم.
+Is there a year-end performance bonus? | پاداش عملکرد پایان سال داریم؟
+What is the commission structure here? | ساختار پورسانت اینجا چطور است؟
+Does the company match retirement contributions? | شرکت سهم بازنشستگی را هم می‌دهد؟
+Do we get meal vouchers or stipends? | بن غذا یا کمک‌هزینه غذا داریم؟
+Health insurance starts after probation. | بیمه درمان بعد از دوره آزمایشی شروع می‌شود.
+How long is the probation period? | دوره آزمایشی چقدر است؟
+I received a reimbursement for travel. | هزینه سفرم تسویه و برگشت داده شد.
+Submit expenses before the fifth. | هزینه‌ها را قبل از پنجم ثبت کنید.
+Can I take comp time for weekends? | بابت آخر هفته‌ها مرخصی جبرانی می‌گیرم؟
+My holiday balance looks incorrect. | مانده مرخصی‌ام اشتباه به نظر می‌رسد.
+Let's check with HR about that. | با منابع انسانی در این باره چک کنیم.
+Are public holidays paid automatically? | تعطیلات رسمی خودکار با حقوق حساب می‌شوند؟
+I'm requesting bereavement leave today. | امروز درخواست مرخصی سوگواری می‌دهم.
+Thank you for approving my time off. | ممنون که مرخصی‌ام را تأیید کردید.
+I'll be back online on Monday. | دوشنبه دوباره در دسترس خواهم بود.
+Please don't ping me unless urgent. | لطفاً مگر در موارد فوری پیام ندهید.
+Can I cash out my accrued PTO? | می‌توانم مرخصی ذخیره‌شده را نقد کنم؟
+What is the severance policy here? | قانون سنوات و حق‌السنوات اینجا چیست؟
+My contract includes a signing bonus. | قرارداد من پاداش امضا دارد.
+Let's confirm my tax withholding status. | وضعیت کسر مالیاتم را تأیید کنیم.
+Is there a housing allowance included? | کمک‌هزینه مسکن هم شامل می‌شود؟
+Thanks for clarifying my pay details. | ممنون که جزئیات حقوقم را روشن کردید.
+I'll check the portal later today. | اواخر امروز پورتال را چک می‌کنم.
+Have a great vacation, enjoy! | تعطیلات خوبی داشته باش، خوش بگذرد!
+# تعداد: ۱۰۰
+
+## 53
+Who is our target audience for this? | مخاطب هدف ما برای این چیست؟
+Let's define the buyer persona first. | اول شخصیت خریدار را تعریف کنیم.
+What is our main value proposition? | ارزش پیشنهادی اصلی ما چیست؟
+Our brand voice should be friendly. | لحن برند ما باید صمیمی باشد.
+Let's launch a new social campaign. | یک کمپین شبکه‌های اجتماعی جدید راه بیندازیم.
+Which channel brings the highest ROI? | کدام کانال بیشترین بازگشت سرمایه را دارد؟
+Check the click-through rate on ads. | نرخ کلیک روی تبلیغات را چک کن.
+Conversion rate dropped after the redesign. | نرخ تبدیل بعد از طراحی مجدد افت کرد.
+What is our cost per acquisition? | هزینه جذب هر مشتری ما چقدر است؟
+Let's run an A/B test on headlines. | روی تیترها یک تست A/B اجرا کنیم.
+This landing page needs clearer CTAs. | این لندینگ‌پیج به دکمه‌های اقدام واضح‌تر نیاز دارد.
+Organic search traffic is growing steadily. | ترافیک جست‌وجوی ارگانیک پیوسته رشد می‌کند.
+We need stronger keyword research first. | اول به تحقیق کلمات کلیدی قوی‌تری نیاز داریم.
+Let's optimize the meta titles and tags. | عنوان‌ها و تگ‌های متا را بهینه‌سازی کنیم.
+Email open rates look really healthy. | نرخ باز شدن ایمیل‌ها واقعاً خوب است.
+Segment the newsletter list by behavior. | لیست خبرنامه را بر اساس رفتار دسته‌بندی کن.
+Retargeting ads work well for carts. | تبلیغات ریتارگتینگ برای سبدهای رهاشده خوب است.
+Influencer partnerships boost brand awareness. | همکاری با اینفلوئنسرها آگاهی از برند را بالا می‌برد.
+Vet their audience before signing deals. | قبل از امضای قرارداد، مخاطبشان را بررسی کن.
+User-generated content feels more authentic. | محتوای تولیدشده توسط کاربر واقعی‌تر به نظر می‌رسد.
+Let's shoot short videos for Reels. | برای ریلز ویدیوهای کوتاه بگیریم.
+Keep the hook in first three seconds. | قلاب را در سه ثانیه اول نگه دار.
+We need a content calendar this month. | این ماه به یک تقویم محتوایی نیاز داریم.
+Repurpose that webinar into blog posts. | آن وبینار را به پست وبلاگ تبدیل کن.
+Let's track attribution across all touchpoints. | انتساب را در همه نقاط تماس رصد کنیم.
+Customer lifetime value is rising nicely. | ارزش طول عمر مشتری خوب بالا می‌رود.
+Reduce churn with better onboarding. | با آن‌بوردینگ بهتر، ریزش را کم کن.
+What is our share of voice? | سهم ما از گفت‌وگوی بازار چقدر است؟
+Competitors launched a rival promo today. | رقبای ما امروز یک پروموشن رقیب زدند.
+Let's update our messaging immediately. | پیام‌رسانی‌مان را فوراً به‌روز کنیم.
+Social proof builds trust fast. | تایید اجتماعی سریع اعتماد می‌سازد.
+Feature real customer testimonials on site. | نظر واقعی مشتریان را در سایت بیاور.
+Offer a limited-time referral bonus. | یک پاداش معرفی محدودزمانی بده.
+Check the ad spend pacing today. | سرعت خرج شدن بودجه تبلیغات را امروز چک کن.
+Pause underperforming ad sets right now. | مجموعه‌تبلیغات‌های ضعیف را همین الان متوقف کن.
+Creative fatigue is hurting CTR. | خستگی بصری دارد به نرخ کلیک آسیب می‌زند.
+Let's refresh the visuals next week. | هفته بعد تصویرسازی‌ها را تازه کنیم.
+Align marketing goals with sales targets. | اهداف بازاریابی را با اهداف فروش هم‌راستا کن.
+Lead quality matters more than quantity. | کیفیت لید از کمیت مهم‌تر است.
+Host a live Q&A on Instagram. | یک پرسش‌وپاسخ زنده در اینستاگرام برگزار کن.
+Sponsor a niche industry podcast. | حامی مالی یک پادکست تخصصی شو.
+Write a press release for launch. | برای رونمایی یک بیانیه مطبوعاتی بنویس.
+Measure brand sentiment after PR. | بعد از روابط عمومی، حس برند را بسنج.
+Avoid misleading claims in copy. | در متن از ادعاهای گمراه‌کننده بپرهیز.
+Review compliance rules before publishing. | قبل از انتشار قوانین انطباق را چک کن.
+Export the campaign report as PDF. | گزارش کمپین را به‌صورت PDF خروجی بگیر.
+Great teamwork on this launch! | کار تیمی عالی در این لانچ!
+Let's debrief lessons learned tomorrow. | فردا درس‌آموخته‌ها را جمع‌بندی کنیم.
+See you at the growth sync. | در جلسه رشد می‌بینمت.
+# تعداد: ۱۰۰
+
+## 54
+Thank you for contacting customer support. | ممنون که با پشتیبانی مشتریان تماس گرفتید.
+How can I help you today? | امروز چطور می‌توانم کمکتان کنم؟
+Could you share your order number? | می‌توانید شماره سفارشتان را بدهید؟
+I am sorry for the inconvenience. | بابت این مشکل پیش‌آمده عذرخواهی می‌کنم.
+Let me look into this right away. | بگذارید همین الان بررسی‌اش کنم.
+I see the issue on your account. | مشکل را در حسابتان می‌بینم.
+Can you verify your email address? | می‌توانید آدرس ایمیلتان را تأیید کنید؟
+Let's troubleshoot this step by step. | بیایید قدم‌به‌قدم عیب‌یابی کنیم.
+Have you tried refreshing the page? | رفرش کردن صفحه را امتحان کرده‌اید؟
+Please send a screenshot of error. | لطفاً یک اسکرین‌شات از خطا بفرستید.
+I'll escalate this to tier two. | این را به سطح دو ارجاع می‌دهم.
+A specialist will reply within hours. | یک متخصص ظرف چند ساعت پاسخ می‌دهد.
+We are processing a full refund. | داریم استرداد وجه کامل را انجام می‌دهیم.
+You'll receive a confirmation email shortly. | به‌زودی ایمیل تأیید دریافت می‌کنید.
+I've sent a replacement order free. | یک سفارش جایگزین رایگان برایتان فرستادم.
+Here is your new tracking link. | این لینک رهگیری جدید شماست.
+Can I update your shipping address? | می‌توانم آدرس ارسالتان را تغییر دهم؟
+Yes, it hasn't shipped yet. | بله، هنوز ارسال نشده است.
+Sorry, it's already with courier. | ببخشید، الان دست پیک است.
+We can waive the late fee. | می‌توانیم جریمه دیرکرد را ببخشیم.
+Let's add credit to your balance. | به حسابتان اعتبار اضافه کنیم.
+Your subscription is now canceled. | اشتراک شما الان لغو شد.
+No further charges will be billed. | دیگر هیچ هزینه‌ای کسر نخواهد شد.
+You can reactivate anytime you want. | هر وقت بخواهید می‌توانید دوباره فعال کنید.
+Is there anything else I can assist? | کار دیگری هست که بتوانم کمکتان کنم؟
+Thank you for your patience today. | بابت صبر امروزتان ممنون.
+I understand how frustrating that is. | کاملاً درک می‌کنم چقدر کلافه‌کننده است.
+Let's make this right for you. | بیایید این را برایتان جبران کنیم.
+Please hold for one quick moment. | لطفاً یک لحظه کوتاه پشت خط بمانید.
+Thanks for waiting, I'm back now. | ممنون که منتظر ماندید، برگشتم.
+I've documented your feedback for product. | بازخوردتان را برای تیم محصول ثبت کردم.
+Our team reviews every single suggestion. | تیم ما تک‌تک پیشنهادها را بررسی می‌کند.
+Please keep your ticket ID handy. | شماره تیکتتان را دم دست نگه دارید.
+You can reply directly to thread. | می‌توانید مستقیم به همین رشته ایمیل پاسخ دهید.
+Is the chat clear and helpful? | آیا چت شفاف و مفید است؟
+We'd love a quick rating after. | بعدش خوشحال می‌شویم یک امتیاز سریع بدهید.
+Let me double-check the warranty terms. | بگذارید شرایط گارانتی را دوباره چک کنم.
+This falls under our return policy. | این شامل قانون مرجوعی ما می‌شود.
+Please print the prepaid return label. | لطفاً برچسب مرجوعی پیش‌پرداخت را پرینت بگیرید.
+Drop it off at any locker. | در هر لاکر تحویل بدهید.
+Your refund posts in five days. | وجه شما ظرف پنج روز می‌نشیند.
+I can't verify without ID proof. | بدون مدرک شناسایی امکان تأیید نیست.
+Let's check the billing history together. | تاریخچه صورت‌حساب را با هم چک کنیم.
+That charge was a temporary hold. | آن مبلغ یک مسدودسازی موقت بود.
+It drops off automatically soon. | به‌زودی خودکار حذف می‌شود.
+Thank you for being a loyal member. | ممنون که عضو وفادار ما هستید.
+Have a wonderful rest of day. | بقیه روزتان عالی باشد.
+Goodbye and take good care. | خداحافظ و مراقب خودتان باشید.
+# تعداد: ۱۰۰

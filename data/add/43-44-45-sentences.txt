@@ -1,0 +1,155 @@
+## 43
+I am applying for the marketing manager role. | برای سمت مدیر بازاریابی درخواست می‌دهم.
+Where can I submit my resume online? | رزومه‌ام را کجا می‌توانم آنلاین بفرستم؟
+Should I send my CV as a PDF? | رزومه را به‌صورت PDF بفرستم؟
+Do you require a tailored cover letter? | نامه انگیزشی اختصاصی لازم دارید؟
+I updated my resume for this position. | رزومه‌ام را برای این موقعیت به‌روز کردم.
+Keep your resume concise and results-focused. | رزومه را کوتاه و متمرکز بر نتیجه نگه دار.
+Highlight measurable achievements on your CV. | دستاوردهای قابل‌سنجش را در رزومه برجسته کن.
+My portfolio link is at the top. | لینک نمونه‌کارم بالای صفحه است.
+I included two recent client case studies. | دو مطالعه موردی اخیر از مشتری‌ها گذاشتم.
+Should I list my graduation year? | سال فارغ‌التحصیلی‌ام را بنویسم؟
+No need to include your home address. | نیازی به نوشتن آدرس منزل نیست.
+Check for typos before hitting send. | قبل از ارسال، غلط تایپی‌ها را چک کن.
+Use a clear, professional file name. | از یک نام فایل واضح و حرفه‌ای استفاده کن.
+I attached my references on page two. | معرف‌هایم را در صفحه دوم پیوست کردم.
+Did you get permission from your references? | از معرف‌هایت اجازه گرفتی؟
+Can you review my cover letter draft? | می‌توانی پیش‌نویس نامه انگیزشی‌ام را ببینی؟
+Tailor the opening to the company's mission. | مقدمه را متناسب با مأموریت شرکت تنظیم کن.
+Explain why you want this specific team. | توضیح بده چرا این تیم خاص را می‌خواهی.
+I applied through your careers page today. | امروز از طریق صفحه استخدامتان درخواست دادم.
+When is the application deadline for this? | مهلت ارسال درخواست برای این موقعیت کی است؟
+Is this job still open for applicants? | این شغل هنوز متقاضی می‌پذیرد؟
+I received an automated confirmation email. | یک ایمیل تأیید خودکار دریافت کردم.
+How long does screening usually take? | بررسی اولیه معمولاً چقدر طول می‌کشد؟
+Can I follow up with the recruiter? | می‌توانم با مسئول استخدام پیگیری کنم؟
+Who is the hiring manager for this role? | مدیر جذب نیرو برای این نقش کیست؟
+I connected with her on LinkedIn yesterday. | دیروز در لینکدین با او ارتباط گرفتم.
+Ask for a brief informational chat instead. | در عوض درخواست یک گفت‌وگوی کوتاه آشنایی کن.
+I have a referral from a current employee. | از یک کارمند فعلی معرفی‌نامه دارم.
+Referrals often speed up the review process. | معرفی‌نامه معمولاً روند بررسی را سریع‌تر می‌کند.
+Let me know if you need work samples. | اگر نمونه‌کار لازم دارید خبرم کنید.
+My GitHub profile shows recent projects. | پروفایل گیت‌هابم پروژه‌های اخیر را نشان می‌دهد.
+I translated my resume into English. | رزومه‌ام را به انگلیسی ترجمه کردم.
+Avoid buzzwords without concrete proof. | از عبارات کلیشه‌ای بدون مدرک واقعی پرهیز کن.
+Keep the formatting clean and easy to scan. | قالب‌بندی را تمیز و خوانا نگه دار.
+One page works best for early careers. | برای شروع کار، یک صفحه بهترین است.
+Include relevant certifications and languages. | گواهینامه‌ها و زبان‌های مرتبط را وارد کن.
+I passed the initial HR phone screen. | مصاحبه تلفنی اولیه منابع انسانی را گذراندم.
+They invited me to a technical test. | مرا به یک آزمون فنی دعوت کردند.
+Can I reschedule the assessment by one day? | می‌توانم آزمون را یک روز جابه‌جا کنم؟
+What is the expected timeline for feedback? | زمان تقریبی اعلام بازخورد چقدر است؟
+I sent a polite thank-you note afterward. | بعدش یک یادداشت تشکر مؤدبانه فرستادم.
+Don't forget to mention the job ID. | یادت نرود شناسه آگهی را ذکر کنی.
+Is remote work allowed for this listing? | در این آگهی دورکاری مجاز است؟
+Do you sponsor work visas for candidates? | برای متقاضیان اسپانسر ویزای کار می‌دهید؟
+I am open to relocating if needed. | در صورت نیاز آمادگی جابه‌جایی دارم.
+My LinkedIn profile is fully up to date. | پروفایل لینکدینم کاملاً به‌روز است.
+I'll track all applications in a spreadsheet. | همه درخواست‌ها را در یک شیت ثبت می‌کنم.
+Thank you for taking time to review. | ممنون که برای بررسی وقت گذاشتید.
+Hope to hear from you soon! | امیدوارم زودتر خبر بدهم؛ منتظر خبرتان هستم.
+# تعداد: ۱۰۰
+
+## 44
+Please write a clear subject line. | لطفاً یک موضوع واضح و مشخص بنویس.
+I am writing to follow up on proposal. | برای پیگیری پیشنهاد این ایمیل را می‌نویسم.
+Per our call earlier today, here are details. | طبق تماس امروزمان، جزئیات اینجاست.
+Please find the signed contract attached. | قرارداد امضاشده در پیوست تقدیم می‌شود.
+Could you confirm receipt of this email? | می‌توانید دریافت این ایمیل را تأیید کنید؟
+Let me know if you have any questions. | اگر سؤالی داشتید به من اطلاع دهید.
+Thank you in advance for your help. | پیشاپیش بابت کمکتان سپاسگزارم.
+I look forward to hearing from you. | منتظر شنیدن پاسخ شما هستم.
+Please cc our finance team on this. | لطفاً تیم مالی ما را هم در این ایمیل CC کنید.
+I moved the other person to BCC. | نفر دیگر را به BCC منتقل کردم.
+Did you forget to attach the file? | یادت رفت فایل را پیوست کنی؟
+Let me resend it with the attachment. | بگذار با پیوست دوباره بفرستمش.
+The link below takes you to deck. | لینک زیر شما را به فایل ارائه می‌برد.
+Please review by end of business today. | لطفاً تا پایان وقت اداری امروز بررسی کنید.
+Can we schedule a quick call tomorrow? | می‌توانیم فردا یک تماس کوتاه هماهنگ کنیم؟
+Which time slot works best for you? | کدام بازه زمانی برای شما مناسب‌تر است؟
+I am available between two and four. | بین ساعت دو تا چهار در دسترس هستم.
+Sorry for the delayed response on this. | بابت تأخیر در پاسخ این ایمیل عذرخواهی می‌کنم.
+Thanks for flagging this issue so quickly. | ممنون که این مشکل را این‌قدر سریع اطلاع دادید.
+To clarify my previous message, here is context. | برای شفاف‌سازی پیام قبلی، توضیح این است.
+Let's keep all updates in this thread. | همه به‌روزرسانی‌ها را در همین رشته نگه داریم.
+I've summarized the action items below. | موارد اقدام را در ادامه خلاصه کرده‌ام.
+Please approve the draft before publishing. | لطفاً پیش‌نویس را قبل از انتشار تأیید کنید.
+This email is for informational purposes only. | این ایمیل صرفاً جهت اطلاع‌رسانی است.
+Please treat the information as confidential. | لطفاً اطلاعات را محرمانه تلقی کنید.
+I'm looping in Sarah for design input. | سارا را برای نظر طراحی به جمع اضافه می‌کنم.
+Let me know once the invoice is paid. | وقتی فاکتور پرداخت شد خبرم کنید.
+Here is the updated timeline in bullet points. | زمان‌بندی به‌روزشده به‌صورت موردی اینجاست.
+Could you share your calendar availability? | می‌توانید زمان‌های خالی تقویمتان را بفرستید؟
+I've declined the clash and proposed another. | تداخل را رد کردم و زمان دیگری پیشنهاد دادم.
+Keep the tone polite and to point. | لحن را مؤدبانه و سرراست نگه دار.
+Avoid using slang in client emails. | در ایمیل‌های مشتری از اصطلاحات محاوره‌ای بپرهیز.
+Double-check recipient names before sending. | قبل از ارسال، نام گیرنده‌ها را دوباره چک کن.
+Use a professional signature block at bottom. | پایین ایمیل از امضای حرفه‌ای استفاده کن.
+I'll follow up again next Monday morning. | دوشنبه صبح دوباره پیگیری می‌کنم.
+Just bumping this to top of inbox. | فقط برای اینکه بالای صندوق بماند یادآوری می‌کنم.
+Thank you for your time and consideration. | ممنون بابت وقت و توجه شما.
+Please confirm if the date still works. | لطفاً تأیید کنید تاریخ هنوز مناسب است؟
+I've attached the revised PDF for review. | نسخه اصلاح‌شده PDF برای بررسی پیوست شد.
+Feel free to reply directly to me. | راحت مستقیم به من پاسخ دهید.
+We appreciate your prompt feedback today. | قدردان بازخورد سریع امروزتان هستیم.
+Please note our office is closed Friday. | لطفاً توجه کنید دفتر ما جمعه تعطیل است.
+Auto-replies are helpful during vacations. | پاسخ‌های خودکار در مرخصی مفید است.
+Let's finalize the agenda via email first. | اول دستور جلسه را با ایمیل نهایی کنیم.
+Great speaking with you earlier today. | از صحبت با شما در اوایل امروز خوشحال شدم.
+Best regards, Ali Rezaei. | با احترام، علی رضایی.
+Warm regards, Sara Mohammadi. | با مهر، سارا محمدی.
+Thanks again for making this so easy. | دوباره ممنون که این کار را راحت کردید.
+Have a wonderful weekend ahead. | آخر هفته فوق‌العاده‌ای پیش رو داشته باشید.
+# تعداد: ۱۰۰
+
+## 45
+Hello, may I speak with Mr. Karimi? | سلام، می‌توانم با آقای کریمی صحبت کنم؟
+This is Reza calling from VPCDR. | رضا هستم، از VPCDR تماس می‌گیرم.
+Is now a good time to talk? | الان وقت مناسبی برای صحبت است؟
+I'm calling regarding our order from Tuesday. | بابت سفارش سه‌شنبه‌مان تماس می‌گیرم.
+Could you put me through to sales? | می‌توانید مرا به بخش فروش وصل کنید؟
+I'm sorry, the line is busy now. | متأسفم، خط الان اشغال است.
+Would you like to leave a voicemail? | می‌خواهید پیغام صوتی بگذارید؟
+Please tell him I called at ten. | لطفاً بگویید ساعت ده تماس گرفتم.
+Could you ask her to call back? | می‌توانید از ایشان بخواهید تماس بگیرند؟
+What is the best number to reach? | بهترین شماره برای تماس چیست؟
+Let me spell my last name for you. | بگذارید فامیلی‌ام را برایتان هجی کنم.
+The reception is a bit echoey here. | آنتن‌دهی اینجا کمی اکو دارد.
+Can you hear me a little better now? | الان صدای مرا کمی بهتر می‌شنوید؟
+Sorry, you're breaking up for a second. | ببخشید، یک لحظه صدایتان قطع‌ووصل شد.
+I think we have a bad connection. | فکر می‌کنم ارتباطمان ضعیف است.
+Let me call you back on WhatsApp. | بگذار در واتس‌اپ دوباره زنگ بزنم.
+Hold on, I'll grab my notes. | صبر کنید، یادداشت‌هایم را بردارم.
+Thank you for holding, I'm right here. | ممنون که صبر کردید، اینجام.
+Let me double-check that reference number. | بگذارید آن شماره پیگیری را دوباره چک کنم.
+Can I confirm your email address too? | می‌توانم آدرس ایمیلتان را هم تأیید کنم؟
+I'll send a quick recap right after. | درست بعدش یک خلاصه سریع می‌فرستم.
+Just to verify, the meeting is Thursday. | فقط برای تأیید، جلسه پنجشنبه است.
+Do you need anything else on this call? | در این تماس چیز دیگری نیاز دارید؟
+I'm transferring you to technical support. | دارم شما را به پشتیبانی فنی وصل می‌کنم.
+Please stay on the line for moment. | لطفاً یک لحظه روی خط بمانید.
+Sorry to keep you waiting so long. | ببخشید که این‌قدر معطلتان کردم.
+No problem at all, thanks for checking. | اصلاً مشکلی نیست، ممنون که بررسی کردید.
+I'm calling to confirm your appointment. | برای تأیید وقتتان تماس می‌گیرم.
+Can we push it back thirty minutes? | می‌توانیم سی دقیقه عقب بیندازیمش؟
+Sure, two-thirty works for me too. | حتماً، دو و نیم هم برای من مناسب است.
+I have a hard stop at three. | ساعت سه حتماً باید تماس را تمام کنم.
+Let's keep this under five minutes. | زیر پنج دقیقه جمعش کنیم.
+I left a detailed message on voicemail. | یک پیام مفصل در صندوق صوتی گذاشتم.
+What are your direct extension digits? | داخلی مستقیم شما چند است؟
+Please press two for billing inquiries. | برای استعلام حسابداری عدد دو را بزنید.
+Your call is important to us, please wait. | تماس شما برای ما مهم است، لطفاً صبر کنید.
+I'm calling back about your missed call. | بابت تماس ازدست‌رفته شما برگشتم.
+Sorry I missed you earlier this morning. | ببخشید صبح نتوانستم جوابتان را بدهم.
+I was in a back-to-back meeting. | پشت‌سرهم جلسه داشتم.
+Let's recap the next steps before hanging. | قبل از قطع کردن، قدم‌های بعدی را مرور کنیم.
+I'll email the revised quote shortly. | به‌زودی پیش‌فاکتور اصلاح‌شده را ایمیل می‌کنم.
+Thank you for taking my call today. | ممنون که امروز پاسخ دادید.
+I appreciate your quick help on this. | قدردان کمک سریع شما در این مورد هستم.
+Feel free to call anytime if needed. | در صورت نیاز هر زمان خواستید تماس بگیرید.
+Have a great rest of your afternoon. | بقیه بعدازظهرتان عالی باشد.
+Goodbye and thank you for calling. | خداحافظ و ممنون از تماس شما.
+Let me write down your mobile number. | بگذارید شماره موبایلتان را یادداشت کنم.
+I'll talk to you again on Friday. | جمعه دوباره با هم صحبت می‌کنیم.
+Take care, goodbye for now. | مراقب باشید، فعلاً خداحافظ.
+# تعداد: ۱۰۰

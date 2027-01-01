@@ -1,0 +1,158 @@
+## 58
+When is the final exam scheduled? | امتحان نهایی چه ساعتی برنامه‌ریزی شده است؟
+What chapters are covered on the test? | کدام فصل‌ها در امتحان می‌آید؟
+Is the exam open-book or closed-book? | امتحان جزوه‌باز است یا جزوه‌بسته؟
+Can we use a scientific calculator? | می‌توانیم از ماشین‌حساب مهندسی استفاده کنیم؟
+Please bring your student ID card. | لطفاً کارت دانشجویی خود را همراه بیاورید.
+No phones or smartwatches on desks. | گوشی یا ساعت هوشمند روی میز نباشد.
+Where is the examination hall located? | سالن امتحان کجاست؟
+Please sit in your assigned seat. | لطفاً در جای مشخص‌شده خود بنشینید.
+You have ninety minutes to finish. | نود دقیقه وقت دارید تا تمام کنید.
+Read all instructions carefully before starting. | قبل از شروع همه دستورالعمل‌ها را با دقت بخوانید.
+Write your name on every sheet. | نامتان را روی تک‌تک برگه‌ها بنویسید.
+Use blue or black ink only. | فقط با جوهر آبی یا مشکی بنویسید.
+Is there negative marking for wrong answers? | برای جواب‌های غلط نمره منفی دارد؟
+Skip the hard questions and return later. | سؤال‌های سخت را رد کنید و بعداً برگردید.
+Keep an eye on the clock. | حواستان به ساعت باشد.
+Can I ask a clarifying question? | می‌توانم یک سؤال برای رفع ابهام بپرسم؟
+Sorry, I cannot explain that part. | ببخشید، نمی‌توانم آن بخش را توضیح دهم.
+There is a typo in question four. | در سؤال چهار غلط تایپی وجود دارد.
+May I go to the restroom please? | لطفاً می‌توانم به سرویس بهداشتی بروم؟
+Leave your paper face down here. | برگه‌تان را اینجا برعکس بگذارید.
+Five minutes left, please wrap up. | پنج دقیقه مانده، لطفاً جمع‌بندی کنید.
+Time is up, put your pens down. | وقت تمام شد، خودکارها را زمین بگذارید.
+Pass the answer sheets to front. | برگه پاسخ‌ها را به ردیف جلو بدهید.
+How did you find the exam? | امتحان را چطور دیدی؟
+That essay section was really tough. | بخش انشا واقعاً سخت بود.
+I ran out of time at end. | آخرش وقت کم آوردم.
+Let's form a study group tomorrow. | فردا یک گروه مطالعه‌ای تشکیل دهیم.
+I need to review my lecture notes. | باید جزوه‌های سر کلاس را مرور کنم.
+Can I borrow your summary sheets? | می‌توانم برگه خلاصه‌هایت را قرض بگیرم؟
+Let's quiz each other on vocabulary. | از هم لغت بپرسیم.
+Past papers help me understand format. | نمونه‌سؤال‌های سال قبل به فهم قالب کمک می‌کند.
+Where is the quietest study room? | ساکت‌ترین اتاق مطالعه کجاست؟
+My GPA went up this semester. | معدلم این ترم بالاتر رفت.
+When will the grades be posted? | نمره‌ها کی اعلام می‌شود؟
+I passed the course with honors. | درس را با رتبه عالی پاس کردم.
+I barely passed the midterm exam. | میان‌ترم را به زور پاس شدم.
+Can I appeal my final grade? | می‌توانم به نمره نهایی اعتراض کنم؟
+Let's book office hours with professor. | از استاد وقت مشاوره بگیریم.
+I need feedback on my draft. | برای پیش‌نویسم بازخورد می‌خواهم.
+Did you submit the assignment online? | تکلیف را آنلاین تحویل دادی؟
+The portal crashed right before midnight. | پورتال درست قبل از نیمه‌شب قطع شد.
+Can I get a short extension? | می‌توانم کمی مهلت اضافه بگیرم؟
+Late submissions lose ten percent daily. | تحویل دیرهنگام روزی ده درصد کم می‌کند.
+Avoid plagiarism, cite every source. | از سرقت ادبی بپرهیز، هر منبعی را ارجاع بده.
+Let's check the grading rubric first. | اول معیارهای نمره‌دهی را ببینیم.
+I have a scholarship interview next week. | هفته آینده مصاحبه بورسیه دارم.
+Are you taking any electives now? | الان درس اختیاری هم برمی‌داری؟
+How many credits do you need? | چند واحد لازم داری؟
+I am cramming for two tests. | دارم برای دو امتحان شب‌امتحانی می‌خوانم.
+Good luck on your exams! | در امتحاناتت موفق باشی!
+# تعداد: ۱۰۰
+
+## 59
+What is your research topic this year? | موضوع پژوهش شما امسال چیست؟
+I am writing my master's thesis. | دارم پایان‌نامه کارشناسی‌ارشد می‌نویسم.
+Who is your academic advisor? | استاد راهنمای شما کیست؟
+Let's schedule a literature review meeting. | یک جلسه مرور ادبیات هماهنگ کنیم.
+Where can I access journal databases? | چطور به پایگاه‌های مقالات دسترسی پیدا کنم؟
+This paper is behind a paywall. | این مقاله پولی است و دسترسی ندارد.
+Try searching on Google Scholar first. | اول در گوگل اسکالر جست‌وجو کن.
+We need more peer-reviewed sources. | به منابع داوری‌شده بیشتری نیاز داریم.
+What citation style does this journal use? | این مجله از چه سبک ارجاع‌دهی استفاده می‌کند؟
+APA or Chicago format is required. | فرمت APA یا شیکاگو لازم است.
+Let's export the bibliography with Zotero. | کتاب‌نامه را با زوترو خروجی بگیریم.
+What is your research methodology? | روش‌شناسی پژوهش شما چیست؟
+We used a mixed-methods approach. | از روش ترکیبی استفاده کردیم.
+How big was your sample size? | حجم نمونه شما چقدر بود؟
+Is the data statistically significant? | آیا داده‌ها از نظر آماری معنادار است؟
+We need ethics committee approval first. | اول باید تأیید کمیته اخلاق بگیریم.
+Participants signed informed consent forms. | شرکت‌کننده‌ها فرم رضایت آگاهانه امضا کردند.
+The lab equipment needs calibration today. | تجهیزات آزمایشگاه امروز نیاز به کالیبراسیون دارد.
+Let's replicate the experiment twice more. | آزمایش را دو بار دیگر تکرار کنیم.
+Our results contradict the earlier study. | نتایج ما با مطالعه قبلی در تضاد است.
+That is an interesting limitation to note. | نکته محدودیت جالبی است که باید ذکر شود.
+We should run a pilot survey. | باید یک نظرسنجی آزمایشی اجرا کنیم.
+The response rate was lower than expected. | نرخ پاسخ‌گویی کمتر از انتظار بود.
+Please clean up the raw dataset. | لطفاً داده‌های خام را پاک‌سازی کنید.
+Let's visualize the trend in Python. | روند را در پایتون مصورسازی کنیم.
+Can you proofread my abstract please? | لطفاً چکیده مقاله من را ویراستاری می‌کنید؟
+Keep the abstract under two hundred words. | چکیده را زیر دویست کلمه نگه دار.
+The introduction needs a clearer thesis. | مقدمه به یک تز روشن‌تر نیاز دارد.
+Reviewer two asked for major revisions. | داور دوم درخواست اصلاحات اساسی کرده.
+Let's address every comment point by point. | تک‌تک کامنت‌ها را مورد به مورد جواب دهیم.
+Our paper got accepted for publication! | مقاله ما برای چاپ پذیرفته شد!
+When is the academic conference? | کنفرانس علمی کی برگزار می‌شود؟
+I am presenting a poster session. | دارم یک جلسه پوستر ارائه می‌دهم.
+Let's rehearse the ten-minute talk. | ارائه ده‌دقیقه‌ای را تمرین کنیم.
+Keep the slides clean and readable. | اسلایدها را تمیز و خوانا نگه دار.
+Thank you for that thoughtful question. | ممنون بابت آن سؤال عمیق و دقیق.
+Can we collaborate on a grant proposal? | می‌توانیم روی یک طرح گرنت همکاری کنیم؟
+Funding is very competitive this year. | تأمین بودجه امسال خیلی رقابتی است.
+We are applying for a research fellowship. | داریم برای فلوشیپ پژوهشی درخواست می‌دهیم.
+The seminar speaker is from MIT. | سخنران سمینار از MIT است.
+Where is the university library archives? | آرشیو کتابخانه دانشگاه کجاست؟
+I need to interlibrary loan this book. | باید این کتاب را از کتابخانه دیگر امانت بگیرم.
+My dissertation defense is next month. | دفاع رساله‌ام ماه آینده است.
+The committee asked tough follow-up questions. | هیئت داوران سؤال‌های پیگیری سختی پرسید.
+Publish or perish is real here. | اینجا چاپ مقاله یا حذف واقعیت دارد.
+Let's share our preprint on arXiv. | پیش‌چاپ را در arXiv منتشر کنیم.
+Open access helps more readers globally. | دسترسی آزاد به خوانندگان بیشتری در دنیا کمک می‌کند.
+We need a stronger conclusion section. | به بخش نتیجه‌گیری قوی‌تری نیاز داریم.
+Always back up your research files. | همیشه از فایل‌های پژوهشی‌ات بکاپ بگیر.
+Good luck with your defense! | در جلسه دفاعت موفق باشی!
+# تعداد: ۱۰۰
+
+## 60
+What problem does your startup solve? | استارتاپ شما چه مشکلی را حل می‌کند؟
+Who is your target customer segment? | بخش مشتریان هدف شما کیست؟
+Let's validate the idea before building. | قبل از ساختن، ایده را اعتبارسنجی کنیم.
+We interviewed thirty potential users today. | امروز با سی کاربر بالقوه مصاحبه کردیم.
+Let's launch a minimum viable product. | یک محصول حداقلی قابل عرضه منتشر کنیم.
+Focus on core features first. | اول روی ویژگی‌های اصلی تمرکز کن.
+How do you make money from this? | از این راه چطور درآمد کسب می‌کنید؟
+Our revenue model is monthly subscriptions. | مدل درآمدی ما اشتراک ماهانه است.
+What is your customer acquisition cost? | هزینه جذب مشتری شما چقدر است؟
+We need to improve retention rates. | باید نرخ نگهداشت کاربران را بهتر کنیم.
+Who are your main competitors right now? | رقبای اصلی شما الان چه کسانی هستند؟
+What is your unfair advantage here? | مزیت رقابتی منحصربه‌فرد شما اینجا چیست؟
+Let's refine our pitch deck slides. | اسلایدهای پیچ‌دک را دقیق‌تر کنیم.
+Keep the elevator pitch under sixty seconds. | پیچ آسانسوری را زیر شصت ثانیه نگه دار.
+We are bootstrapping with personal savings. | با پس‌انداز شخصی داریم پیش می‌بریم.
+Are you raising a pre-seed round? | در حال جذب سرمایه اولیه هستید؟
+Angel investors asked about traction. | سرمایه‌گذاران فرشته درباره رشد اولیه پرسیدند.
+We have five thousand active users. | پنج هزار کاربر فعال داریم.
+Our monthly recurring revenue is growing. | درآمد تکرارشونده ماهانه‌مان در حال رشد است.
+Let's calculate our burn rate and runway. | نرخ مصرف نقدینگی و مدت بقایمان را حساب کنیم.
+We need to reach profitability soon. | باید زودتر به سوددهی برسیم.
+Let's check our unit economics carefully. | اقتصاد واحد را با دقت بررسی کنیم.
+Draft a founders' agreement early on. | از همان ابتدا توافق‌نامه هم‌بنیان‌گذاران بنویسید.
+How should we split the equity? | سهام را چطور تقسیم کنیم؟
+Vesting schedules protect the whole team. | زمان‌بندی واگذاری سهام از کل تیم محافظت می‌کند.
+We joined a three-month accelerator program. | وارد یک برنامه شتاب‌دهنده سه‌ماهه شدیم.
+Demo day is in six weeks. | روز دمو شش هفته دیگر است.
+Mentors gave us great market feedback. | منتورها بازخورد عالی از بازار دادند.
+Let's pivot if users aren't buying. | اگر کاربران نمی‌خرند، مسیر را عوض کنیم.
+Listen to churned customers for clues. | برای یافتن سرنخ به حرف مشتریان ریزشی گوش بده.
+Organic word-of-mouth is our best channel. | معرفی دهان‌به‌دهان بهترین کانال ماست.
+Let's run a small paid ad test. | یک تست تبلیغ پولی کوچک اجرا کنیم.
+Track conversion rates at every step. | نرخ تبدیل را در هر مرحله رصد کن.
+A/B testing helps optimize landing pages. | تست A/B به بهینه‌سازی صفحات کمک می‌کند.
+We signed our first enterprise pilot. | اولین قرارداد آزمایشی سازمانی را امضا کردیم.
+Negotiating pilot terms takes patience. | مذاکره روی شرایط آزمایشی حوصله می‌خواهد.
+Always protect your intellectual property. | همیشه از مالکیت فکری خود محافظت کنید.
+Check trademarks before naming the brand. | قبل از نام‌گذاری برند، علامت تجاری را چک کنید.
+We need a clear go-to-market plan. | به یک نقشه راه ورود به بازار شفاف نیاز داریم.
+Partnerships can unlock new distribution. | مشارکت‌ها می‌توانند کانال توزیع جدیدی باز کنند.
+Stay lean during uncertain markets. | در بازارهای نامطمئن چابک و کم‌هزینه بمان.
+Cash flow is king in early stages. | در مراحل اولیه جریان نقدینگی حرف اول را می‌زند.
+Don't hire too fast before demand. | قبل از تقاضا خیلی سریع نیرو استخدام نکن.
+Hire people who own their outcomes. | کسانی را استخدام کن که مسئولیت نتیجه را بپذیرند.
+Document your processes for scale. | فرآیندها را برای مقیاس‌پذیری مستند کنید.
+Customer support teaches you product gaps. | پشتیبانی مشتری نقاط ضعف محصول را یادت می‌دهد.
+Celebrate small milestones along the way. | در مسیر موفقیت‌های کوچک را جشن بگیرید.
+Rejection is normal in fundraising. | رد شدن در جذب سرمایه عادی است.
+Keep shipping and learning every week. | هر هفته منتشر کنید و یاد بگیرید.
+Best of luck with your venture! | در کسب‌وکار جدیدتان موفق باشید!
+# تعداد: ۱۰۰

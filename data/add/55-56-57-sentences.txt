@@ -1,0 +1,156 @@
+## 55
+Let's reconcile the bank statement today. | امروز صورت‌حساب بانکی را مغایرت‌گیری کنیم.
+Have you closed the monthly ledger yet? | دفتر ماهانه را هنوز بسته‌ای؟
+We need to verify every single invoice. | باید تک‌تک فاکتورها را راستی‌آزمایی کنیم.
+This expense belongs in operating costs. | این هزینه جزو هزینه‌های عملیاتی است.
+Check the tax rate on this bill. | نرخ مالیات این صورت‌حساب را چک کن.
+Our gross margin improved this quarter. | حاشیه سود ناخالص ما این فصل بهتر شد.
+Net profit came in slightly lower. | سود خالص کمی پایین‌تر از انتظار درآمد.
+Let's review the cash flow statement. | صورت جریان نقدی را بررسی کنیم.
+Accounts receivable are aging past sixty days. | مطالبات از شصت روز گذشته است.
+Follow up with clients on unpaid invoices. | بابت فاکتورهای پرداخت‌نشده با مشتری‌ها پیگیری کن.
+Accounts payable are due next Friday. | بدهی‌های تجاری جمعه آینده سررسید می‌شوند.
+We have enough runway for eight months. | برای هشت ماه نقدینگی و بقا داریم.
+Burn rate went up after hiring. | نرخ مصرف نقدینگی بعد از استخدام بالا رفت.
+Can we cut discretionary spending now? | الان می‌توانیم هزینه‌های غیرضروری را کم کنیم؟
+Attach a receipt to every reimbursement claim. | به هر درخواست تسویه هزینه رسید پیوست کن.
+Depreciation is calculated on a straight line. | استهلاک به‌صورت خط مستقیم محاسبه می‌شود.
+Audit the inventory count before year-end. | موجودی انبار را قبل از پایان سال حسابرسی کن.
+There is a discrepancy in petty cash. | در تنخواه‌گردان مغایرتی وجود دارد.
+Reclassify this payment as a capital asset. | این پرداخت را به‌عنوان دارایی سرمایه‌ای ثبت کن.
+Did you export the trial balance? | تراز آزمایشی را خروجی گرفتی؟
+Balance sheet assets must equal liabilities. | دارایی‌های ترازنامه باید با بدهی‌ها برابر باشد.
+We need to accrue unpaid salaries now. | الان باید حقوق پرداخت‌نشده را تعهدی ثبت کنیم.
+Prepaid rent is amortized over twelve months. | اجاره پیش‌پرداخت در دوازده ماه مستهلک می‌شود.
+What is the exchange rate for booking? | نرخ ارز برای ثبت حسابداری چیست؟
+Unrealized gains affect the comprehensive income. | سودهای تحقق‌نیافته روی سود جامع اثر می‌گذارد.
+Let's prepare the quarterly tax filing. | اظهارنامه مالیاتی فصلی را آماده کنیم.
+Did you deduct withholding tax correctly? | مالیات تکلیفی را درست کسر کردی؟
+Keep supporting documents for seven years. | اسناد پشتیبان را تا هفت سال نگه دار.
+Variance analysis shows higher shipping fees. | تحلیل انحراف، هزینه حمل‌ونقل بالاتری نشان می‌دهد.
+We are over budget on marketing. | در بازاریابی از بودجه جلوتر زده‌ایم.
+Reallocate funds from the travel line. | بودجه را از ردیف سفر جابه‌جا کن.
+Fixed costs stay stable regardless of volume. | هزینه‌های ثابت مستقل از حجم تولید می‌مانند.
+Variable costs rise with each unit. | هزینه‌های متغیر با هر واحد بالا می‌رود.
+What is our break-even point now? | نقطه سر‌به‌سر ما الان کجاست؟
+Forecast revenue conservatively for next year. | درآمد سال آینده را محافظه‌کارانه پیش‌بینی کن.
+Can you double-check the formula in Excel? | می‌توانی فرمول اکسل را دوباره چک کنی؟
+Lock the cells before sharing workbook. | قبل از اشتراک‌گذاری فایل، سلول‌ها را قفل کن.
+We need an external CPA for review. | برای بررسی به یک حسابدار رسمی نیاز داریم.
+The auditor requested supporting contracts. | حسابرس قراردادهای پشتیبان را خواست.
+No missing entries in the journal. | هیچ ثبت ازقلم‌افتاده‌ای در دفتر روزنامه نیست.
+Credit the revenue account and debit cash. | حساب درآمد را بستانکار و نقد را بدهکار کن.
+Refunds should be recorded as credit notes. | مرجوعی‌ها باید به‌صورت یادداشت بستانکار ثبت شوند.
+Check for duplicate payments in ERP. | در سیستم ERP پرداخت‌های تکراری را چک کن.
+Wire transfer fees are minimal here. | کارمزد حواله بانکی اینجا ناچیز است.
+We set aside a reserve fund. | یک صندوق ذخیره کنار گذاشته‌ایم.
+Debt-to-equity ratio looks healthy this year. | نسبت بدهی به حقوق صاحبان سهام امسال سالم است.
+Confirm bank signatories with the branch. | صاحبان امضای مجاز را با شعبه تأیید کن.
+Everything balances to the exact cent. | همه‌چیز تا آخرین سنت تراز است.
+Send the final report to CFO. | گزارش نهایی را برای مدیر مالی بفرست.
+Good work closing the books early. | بابت بستن زودهنگام حساب‌ها خسته نباشید.
+# تعداد: ۱۰۰
+
+## 56
+My laptop keeps freezing during calls. | لپ‌تاپم وسط تماس‌ها مدام هنگ می‌کند.
+Try restarting the system once first. | اول یک بار ریستارت کردن را امتحان کن.
+Can you share your screen with me? | می‌توانی صفحه‌ات را با من شیر کنی؟
+Check if the VPN is connected. | چک کن ببین فیلترشکن وصل است یا نه.
+Clear your browser cache and cookies. | کش و کوکی مرورگرت را پاک کن.
+Update the app to the latest version. | اپ را به آخرین نسخه آپدیت کن.
+Where is the shared drive folder? | پوشه درایو اشتراکی کجاست؟
+Grant view access to the whole team. | دسترسی مشاهده را به کل تیم بده.
+Change permissions to edit for reviewers. | مجوزها را برای بازبین‌ها روی ویرایش بگذار.
+Enable two-factor authentication on your account. | احراز هویت دومرحله‌ای را روی حسابت فعال کن.
+Use a password manager for security. | برای امنیت از مدیر رمز عبور استفاده کن.
+Don't click links in suspicious emails. | روی لینک‌های ایمیل‌های مشکوک کلیک نکن.
+Report that phishing message to IT. | آن پیام فیشینگ را به IT گزارش بده.
+Is your hard drive almost full? | هاردت تقریباً پر شده است؟
+Back up important files to cloud. | فایل‌های مهم را در فضای ابری بکاپ بگیر.
+The printer is jammed with paper. | کاغذ توی پرینتر گیر کرده است.
+Load A4 sheets into the tray. | برگه‌های A4 را توی سینی بگذار.
+Replace the toner cartridge on printer. | کارتریج تونر پرینتر را عوض کن.
+Print double-sided to save paper. | برای صرفه‌جویی در کاغذ دورو پرینت بگیر.
+Scan this contract as a PDF. | این قرارداد را به‌صورت PDF اسکن کن.
+Mute your microphone when not speaking. | وقتی حرف نمی‌زنی میکروفونت را میوت کن.
+Turn on your camera for introductions. | برای معارفه دوربینت را روشن کن.
+Your connection is breaking up slightly. | ارتباطت کمی قطع‌ووصل می‌شود.
+Switch to wired Ethernet if possible. | در صورت امکان به کابل شبکه وصل شو.
+Book a meeting room with whiteboard. | یک اتاق جلسه با وایت‌برد رزرو کن.
+Plug the HDMI cable into monitor. | کابل HDMI را به مانیتور بزن.
+Extend the display instead of mirroring. | به‌جای تکرار تصویر، نمایشگر را بسط بده.
+Dock your laptop at the desk. | لپ‌تاپ را روی داک میز بگذار.
+The wireless mouse battery is dead. | باتری ماوس بی‌سیم تمام شده است.
+Pair the keyboard via Bluetooth again. | کیبورد را دوباره با بلوتوث جفت کن.
+Submit a ticket to the helpdesk. | یک تیکت به میز پشتیبانی ثبت کن.
+What is the ticket priority level? | سطح اولویت تیکت چیست؟
+We deployed the hotfix ten minutes ago. | ده دقیقه پیش پچ فوری را منتشر کردیم.
+Check the server logs for errors. | لاگ‌های سرور را برای خطاها چک کن.
+Staging looks good, ready for production. | محیط استیجینگ خوب است، آماده انتشار است.
+Rollback the release if metrics drop. | اگر شاخص‌ها افت کرد، نسخه را برگردان.
+Write clean documentation in the wiki. | در ویکی مستندات تمیز بنویس.
+Tag me in the pull request. | در پول‌ریکوست من را منشن کن.
+Schedule a sprint retrospective on Friday. | جلسه مرور اسپرینت را جمعه بگذار.
+Track tasks on the Kanban board. | کارها را در بورد کانبان پیگیری کن.
+Automate repetitive reports with scripts. | گزارش‌های تکراری را با اسکریپت خودکار کن.
+Test the API endpoints before merging. | قبل از مرج، اندپوینت‌های API را تست کن.
+Rotate API keys every ninety days. | کلیدهای API را هر نود روز عوض کن.
+Keep the desk clutter-free and organized. | میز را بدون شلوغی و مرتب نگه دار.
+Use cable clips under the table. | زیر میز از گیره کابل استفاده کن.
+Set status to do not disturb. | وضعیت را روی مزاحم نشوید بگذار.
+Sync the calendar across time zones. | تقویم را در مناطق زمانی مختلف همگام کن.
+Everything is backed up and synced. | همه‌چیز بکاپ و همگام‌سازی شده است.
+Have a productive shift today. | امروز شیفت پرباری داشته باش.
+# تعداد: ۱۰۰
+
+## 57
+Good morning, everyone, please take seats. | صبح همگی بخیر، لطفاً سر جایتان بنشینید.
+Let's open our textbooks to page forty. | کتاب‌های درسی را به صفحه چهل باز کنیم.
+Who can summarize yesterday's lesson? | چه کسی می‌تواند درس دیروز را خلاصه کند؟
+Please raise your hand before speaking. | لطفاً قبل از صحبت کردن دستتان را بلند کنید.
+Could you repeat that more slowly? | می‌توانید آن را آرام‌تر تکرار کنید؟
+Write the new vocabulary in notebooks. | واژگان جدید را در دفترچه بنویسید.
+What does this word mean in context? | این کلمه در این جمله چه معنی می‌دهد؟
+Spell that out for me, please. | لطفاً آن را هجی کنید.
+Listen carefully to the audio track. | با دقت به فایل صوتی گوش دهید.
+Read the passage aloud, paragraph one. | متن را بلند بخوان، پاراگراف اول.
+Work in pairs for five minutes. | پنج دقیقه دونفره کار کنید.
+Form groups of four around tables. | دور میزها گروه‌های چهارنفره تشکیل دهید.
+Discuss the question with your partner. | سؤال را با هم‌گروهیت بحث کن.
+Share your answers with the class. | جواب‌هایتان را با کلاس به اشتراک بگذارید.
+Take turns reading the dialogue. | نوبتی دیالوگ را بخوانید.
+Don't read directly from the script. | مستقیم از روی متن نخوانید.
+Try to guess the meaning first. | اول سعی کن معنی را حدس بزنی.
+Look it up in the dictionary. | در دیکشنری پیدایش کن.
+Copy the diagram from the board. | نمودار روی تخته را یادداشت کن.
+Clean the whiteboard before leaving, please. | لطفاً قبل از رفتن وایت‌برد را پاک کنید.
+Where is the dry-erase marker? | ماژیک وایت‌برد کجاست؟
+The projector is out of focus. | ویدئوپروژکتور فوکوس ندارد.
+Turn on the lights to take notes. | برای یادداشت برداشتن چراغ‌ها را روشن کنید.
+Is this going to be on test? | این در امتحان می‌آید؟
+Yes, pay special attention to this rule. | بله، به این قانون توجه ویژه کنید.
+Highlight the key definitions in yellow. | تعریف‌های کلیدی را با زرد هایلایت کنید.
+Make flashcards for irregular verbs. | برای افعال بی‌قاعده فلش‌کارت بسازید.
+Hand in your homework at front. | تکالیفتان را جلو تحویل دهید.
+Upload the assignment to the portal. | تکلیف را در پورتال آپلود کنید.
+Did everyone sign the attendance sheet? | همه برگه حضور و غیاب را امضا کردند؟
+Sorry I'm late, my bus broke down. | ببخشید دیر کردم، اتوبوسم خراب شد.
+Please come in quietly and sit. | لطفاً آرام بیایید تو و بنشینید.
+Don't forget to bring your workbook. | یادتان نرود کتاب کارتان را بیاورید.
+We have a pop quiz next Monday. | دوشنبه بعدی یک کوییز غافلگیرکننده داریم.
+Review units one through three tonight. | امشب درس‌های یک تا سه را مرور کنید.
+Any questions about the instructions? | درباره دستورالعمل سؤالی هست؟
+That's a great question, let's clarify. | سؤال عالی‌ای است، بیایید شفافش کنیم.
+Give me an example sentence using it. | یک جمله مثال با آن به من بده.
+Watch your pronunciation of that sound. | به تلفظ آن صدا دقت کن.
+Stress the second syllable in this word. | روی هجای دوم این کلمه تکیه بگذار.
+Let's check the workbook answers together. | جواب‌های کتاب کار را با هم چک کنیم.
+Correct your mistakes in red pen. | اشتباهاتتان را با خودکار قرمز اصلاح کنید.
+You made great progress this month. | این ماه پیشرفت فوق‌العاده‌ای داشتی.
+Keep practicing a little every day. | هر روز کمی تمرین کردن را ادامه بده.
+The bell just rang, class dismissed. | زنگ خورد، کلاس تمام است.
+Don't leave your belongings behind. | وسایلتان را جا نگذارید.
+See you all on Wednesday morning. | چهارشنبه صبح همگی را می‌بینم.
+Have a safe trip home, everyone. | همگی برگشت خوبی به خانه داشته باشید.
+Enjoy your break before next period. | از زنگ تفریح قبل از زنگ بعد لذت ببرید.
+# تعداد: ۱۰۰

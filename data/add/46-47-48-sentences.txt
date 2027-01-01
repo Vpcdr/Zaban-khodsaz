@@ -1,0 +1,158 @@
+## 46
+Let's get started, everyone is here. | بیایید شروع کنیم، همه آمده‌اند.
+Thank you all for joining on time. | ممنون از همه که به موقع پیوستید.
+Can everyone hear and see me clearly? | همه صدای من را واضح می‌شنوند و می‌بینند؟
+Let's review today's meeting agenda first. | اول دستور جلسه امروز را مرور کنیم.
+Our main goal is approving the plan. | هدف اصلی ما تأیید این برنامه است.
+We have forty-five minutes for this session. | برای این جلسه چهل‌وپنج دقیقه وقت داریم.
+Who would like to take the minutes? | چه کسی می‌خواهد صورت‌جلسه را یادداشت کند؟
+Please keep your microphones muted when listening. | لطفاً موقع گوش دادن میکروفون‌ها را میوت نگه دارید.
+Let's start with updates from sales. | با گزارش‌های به‌روزرسانی فروش شروع کنیم.
+Sara, would you like to go first? | سارا، دوست داری اول تو شروع کنی؟
+We're seeing strong growth in Europe. | در اروپا رشد خوبی می‌بینیم.
+Could you share those numbers on screen? | می‌توانی آن اعداد را روی صفحه شیر کنی؟
+Sorry, I forgot to unmute myself. | ببخشید، یادم رفت میکروفونم را باز کنم.
+Let me zoom in on that chart. | بگذار روی آن نمودار زوم کنم.
+Any questions about the first topic? | درباره موضوع اول سؤالی هست؟
+I have a quick point to add. | یک نکته کوتاه برای اضافه کردن دارم.
+Go ahead, we are listening to you. | بفرمایید، ما گوش می‌دهیم.
+Can we park that for later? | می‌توانیم آن را برای بعد بگذاریم؟
+Let's stay focused on the main agenda. | روی دستور جلسه اصلی متمرکز بمانیم.
+We're running a bit behind schedule. | کمی از زمان‌بندی عقب افتاده‌ایم.
+Let's move on to item two. | برویم سراغ بند دوم.
+What is the current status of design? | وضعیت فعلی طراحی چیست؟
+The mockups will be ready tomorrow. | ماکاپ‌ها فردا آماده می‌شوند.
+Are there any blockers we should know? | آیا مانعی هست که باید بدانیم؟
+We need final sign-off from legal. | به تأیید نهایی تیم حقوقی نیاز داریم.
+I'll follow up with them today. | امروز با آن‌ها پیگیری می‌کنم.
+That sounds like a solid plan. | برنامه مطمئنی به نظر می‌رسد.
+Let's put this to a quick vote. | بیایید یک رأی‌گیری سریع بکنیم.
+Is everyone on board with this? | آیا همه با این موضوع موافقند؟
+I agree, let's move forward. | موافقم، بیایید جلو برویم.
+I have a slight concern about cost. | یک نگرانی کوچک درباره هزینه دارم.
+Let's discuss that in more detail. | درباره آن با جزئیات بیشتری صحبت کنیم.
+Can we find a simpler alternative? | می‌توانیم یک جایگزین ساده‌تر پیدا کنیم؟
+We'll compare both options by Thursday. | تا پنجشنبه هر دو گزینه را مقایسه می‌کنیم.
+Let's summarize the key decisions made. | تصمیم‌های کلیدی گرفته‌شده را خلاصه کنیم.
+Who is responsible for the next step? | مسئول قدم بعدی کیست؟
+Ali will send the updated timeline. | علی زمان‌بندی به‌روزشده را می‌فرستد.
+Please double-check your assigned action items. | لطفاً تسک‌های محول‌شده به خودتان را چک کنید.
+When is our next check-in meeting? | جلسه پیگیری بعدی ما کی است؟
+Let's meet again next Tuesday at ten. | سه‌شنبه آینده ساعت ده دوباره جلسه بگذاریم.
+I'll send a calendar invite shortly. | به‌زودی دعوت‌نامه تقویم می‌فرستم.
+Thank you all for the productive discussion. | ممنون از همه بابت گفت‌وگوی پربار.
+Let's wrap up five minutes early. | پنج دقیقه زودتر جمع‌بندی کنیم.
+Have a great rest of your day. | بقیه روز خوبی داشته باشید.
+I'll stay on for quick questions. | برای سؤال‌های کوتاه روی خط می‌مانم.
+Please review the notes once shared. | وقتی صورت‌جلسه شیر شد، بررسی‌اش کنید.
+Corrections are welcome before end of day. | اصلاحات تا پایان روز پذیرفته می‌شود.
+Let's keep momentum going this week. | این هفته همین شتاب را حفظ کنیم.
+Great job everyone on preparing early. | آفرین به همه بابت آماده‌سازی زودهنگام.
+See you all in the next sync. | همه را در جلسه بعدی می‌بینم.
+# تعداد: ۱۰۰
+
+## 47
+Good morning, everyone, welcome to my talk. | صبح همگی بخیر، به ارائه من خوش آمدید.
+Thank you for having me here today. | ممنون که امروز مرا به اینجا دعوت کردید.
+Today I will talk about user growth. | امروز درباره رشد کاربران صحبت می‌کنم.
+Here is an overview of our agenda. | این مروری بر برنامه امروز ماست.
+Feel free to hold questions until end. | لطفاً سؤال‌ها را تا پایان نگه دارید.
+Let's begin with a quick story. | با یک داستان کوتاه شروع کنیم.
+Imagine waiting an hour for checkout. | تصور کنید یک ساعت در صف پرداخت منتظر بمانید.
+That is the exact problem we solved. | این دقیقاً همان مشکلی است که حل کردیم.
+Let's take a look at this slide. | به این اسلاید نگاه کنیم.
+As you can see on the left. | همان‌طور که در سمت چپ می‌بینید.
+This graph highlights our yearly progress. | این نمودار پیشرفت سالانه ما را نشان می‌دهد.
+We doubled our active users last year. | سال گذشته کاربران فعالمان را دو برابر کردیم.
+Now let's move to the next point. | حالا برویم سراغ نکته بعدی.
+This brings me to our main takeaway. | این مرا به نکته اصلی می‌رساند.
+Speed and trust drive customer loyalty. | سرعت و اعتماد وفاداری مشتری را می‌سازند.
+Let's look at a real example. | به یک مثال واقعی نگاه کنیم.
+In this case study, costs dropped. | در این مطالعه موردی، هزینه‌ها کاهش یافت.
+Can everyone in the back hear me? | همه در ردیف آخر صدای من را می‌شنوند؟
+Sorry, let me fix the microphone. | ببخشید، بگذارید میکروفون را درست کنم.
+Moving on to the third section. | می‌رویم سراغ بخش سوم.
+What does this mean for the future? | این برای آینده چه معنایی دارد؟
+We need to adapt quickly to change. | باید سریع با تغییر سازگار شویم.
+Let me pause here for a moment. | بگذارید لحظه‌ای اینجا مکث کنم.
+To put that into perspective today. | برای اینکه این را بهتر تصور کنیم.
+Our biggest challenge is keeping things simple. | بزرگ‌ترین چالش ما ساده نگه داشتن کارهاست.
+Let's recap the three key lessons. | بیایید سه درس کلیدی را مرور کنیم.
+First, listen closely to your users. | اول، با دقت به کاربرانتان گوش دهید.
+Second, test ideas before building big. | دوم، ایده‌ها را قبل از ساختن تست کنید.
+Third, measure what actually matters most. | سوم، چیزی را که واقعاً مهم است بسنجید.
+In conclusion, small steps create big results. | در پایان، قدم‌های کوچک نتایج بزرگ می‌سازند.
+Thank you very much for your attention. | از توجه شما بسیار سپاسگزارم.
+I am happy to take your questions. | خوشحال می‌شوم به سؤال‌هایتان پاسخ دهم.
+Yes, the gentleman in the front row. | بله، آن آقا در ردیف جلو.
+That is a very insightful question. | سؤال بسیار دقیق و هوشمندانه‌ای است.
+To answer briefly, we started small. | برای پاسخ کوتاه، ما کوچک شروع کردیم.
+I don't have that exact figure now. | الان آن عدد دقیق را ندارم.
+I'll gladly check and email you. | با کمال میل چک می‌کنم و ایمیل می‌زنم.
+We have time for one last question. | برای یک سؤال آخر وقت داریم.
+Thank you all for engaging so well. | ممنون از همه بابت مشارکت عالی.
+I'll share these slides after the session. | بعد از جلسه این اسلایدها را به اشتراک می‌گذارم.
+Feel free to come say hello later. | بعداً راحت بیایید و احوال‌پرسی کنید.
+My contact details are on screen. | اطلاعات تماس من روی صفحه است.
+Let's connect on LinkedIn as well. | در لینکدین هم با هم در ارتباط باشیم.
+Have a wonderful rest of the conference. | بقیه کنفرانس عالی‌ای داشته باشید.
+I appreciate your time and feedback today. | قدردان وقت و بازخورد امروزتان هستم.
+You've been a fantastic audience, thank you! | مخاطبان فوق‌العاده‌ای بودید، ممنون!
+Please don't forget to scan the QR. | یادتان نرود کد QR را اسکن کنید.
+Leave a quick rating for this talk. | برای این ارائه یک امتیاز سریع ثبت کنید.
+Enjoy the coffee break next door. | از استراحت قهوه در سالن کنار لذت ببرید.
+Thank you once again, goodbye! | یک بار دیگر ممنون، خداحافظ!
+# تعداد: ۱۰۰
+
+## 48
+Let's aim for a win-win agreement. | بیایید به دنبال یک توافق برد-برد باشیم.
+Thank you for sending your initial proposal. | ممنون که پیشنهاد اولیه خود را فرستادید.
+We reviewed the terms in detail. | شرایط را با جزئیات بررسی کردیم.
+Our main priority is long-term stability. | اولویت اصلی ما ثبات بلندمدت است.
+What matters most to your team? | چه چیزی برای تیم شما بیشترین اهمیت را دارد؟
+The current price exceeds our budget. | قیمت فعلی از بودجه ما بیشتر است.
+Is there any flexibility on pricing? | در قیمت‌گذاری انعطاف‌پذیری وجود دارد؟
+We can offer a volume discount instead. | در عوض می‌توانیم تخفیف حجمی بدهیم.
+What if we commit to two years? | چطور است اگر قرارداد دوساله ببندیم؟
+For two years, we can lower ten percent. | برای دو سال، می‌توانیم ده درصد کم کنیم.
+That brings us much closer together. | آن ما را خیلی به هم نزدیک‌تر می‌کند.
+Can we adjust the payment schedule? | می‌توانیم زمان‌بندی پرداخت را تعدیل کنیم؟
+We prefer net sixty instead of thirty. | شصت‌روزه را به سی‌روزه ترجیح می‌دهیم.
+We can do net forty-five as compromise. | به‌عنوان مصالحه می‌توانیم چهل‌وپنج‌روزه ببندیم.
+Let's talk about the delivery timeline. | درباره زمان‌بندی تحویل صحبت کنیم.
+Four weeks feels a bit too slow. | چهار هفته کمی دیر به نظر می‌رسد.
+Can you expedite the first batch? | می‌توانید محموله اول را سریع‌تر بفرستید؟
+We'll check with our warehouse today. | امروز با انبارمان چک می‌کنیم.
+What about warranty and ongoing support? | تکلیف گارانتی و پشتیبانی مداوم چه می‌شود؟
+Standard support is included for free. | پشتیبانی استاندارد رایگان شامل می‌شود.
+Premium support requires a small fee. | پشتیبانی ویژه هزینه کمی دارد.
+Can you waive the onboarding fee? | می‌توانید هزینه راه‌اندازی اولیه را ببخشید؟
+I'll need approval from my director. | باید از مدیرم تأییدیه بگیرم.
+Let's take a brief pause to consult. | یک توقف کوتاه برای مشورت داشته باشیم.
+We appreciate your openness in this talk. | قدردان شفافیت شما در این گفت‌وگو هستیم.
+I understand your constraints on budget. | محدودیت‌های بودجه شما را درک می‌کنم.
+However, we cannot go below this floor. | با این حال، از این کف پایین‌تر نمی‌توانیم برویم.
+Let's explore adding extra value instead. | در عوض بیایید اضافه کردن ارزش بیشتر را بررسی کنیم.
+Including free training helps us say yes. | اضافه کردن آموزش رایگان به ما کمک می‌کند موافقت کنیم.
+Deal, we can include two sessions. | قبوله، می‌توانیم دو جلسه بگنجانیم.
+What if we sign by Friday? | چطور است اگر تا جمعه امضا کنیم؟
+We can lock in this promotional rate. | می‌توانیم این نرخ ویژه را ثابت نگه داریم.
+Let's make sure there are no surprises. | مطمئن شویم هیچ غافلگیری‌ای وجود ندارد.
+Are there any renewal caps included? | آیا سقف افزایش برای تمدید وجود دارد؟
+We agree to cap increases at five percent. | توافق می‌کنیم افزایش حداکثر پنج درصد باشد.
+Let's double-check the exit clause terms. | بندهای فسخ را دوباره چک کنیم.
+Thirty days' notice works for both sides. | مهلت سی‌روزه برای هر دو طرف مناسب است.
+Can you summarize what we've agreed on? | می‌توانید چیزهایی را که توافق کردیم خلاصه کنید؟
+Everything sounds fair and well balanced. | همه‌چیز منصفانه و متوازن به نظر می‌رسد.
+I'm happy to shake hands on this. | خوشحالم که سر این موضوع دست بدهیم.
+Let's put this agreement in writing. | بیایید این توافق را مکتوب کنیم.
+I'll send the revised draft tonight. | پیش‌نویس اصلاح‌شده را امشب می‌فرستم.
+Thank you for negotiating in good faith. | ممنون که با حسن نیت مذاکره کردید.
+This sets a strong foundation for us. | این پایه‌ای محکم برای ما می‌سازد.
+We look forward to a great partnership. | مشتاق یک همکاری عالی هستیم.
+If anything changes, let's talk early. | اگر چیزی تغییر کرد، زودتر صحبت کنیم.
+Glad we could find common ground. | خوشحالم که نقطه مشترک پیدا کردیم.
+I'll get the final signatures tomorrow. | فردا امضاهای نهایی را می‌گیرم.
+Pleasure working through this with you. | کار کردن روی این با شما لذت‌بخش بود.
+Have a wonderful rest of the day. | بقیه روز فوق‌العاده‌ای داشته باشید.
+# تعداد: ۱۰۰
