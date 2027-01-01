@@ -1,1 +1,314 @@
+# محتوای افزوده: جمله‌های درس‌های ۱۳ تا ۱۵ (سفر و گردشگری)
+# این فایل را در پوشه data/add گیت‌هاب آپلود کنید (هر نام، پسوند txt).
 
+# برنامه‌ریزی تعطیلات
+## 13
+I need a holiday.|به یک تعطیلات نیاز دارم.
+Let's plan our summer vacation.|بیا برای تعطیلات تابستان برنامه‌ریزی کنیم.
+Where would you like to go this year?|امسال دوست داری کجا بروی؟
+I'd like to visit somewhere warm.|می‌خواهم جایی گرم بروم.
+I prefer a quiet place.|جای آرام را ترجیح می‌دهم.
+Let's go somewhere we've never been.|بیا جایی برویم که هرگز نرفته‌ایم.
+How long is our vacation?|تعطیلاتمان چقدر است؟
+We have ten days off.|ده روز مرخصی داریم.
+When are you free?|کی وقت آزاد داری؟
+I can take leave in August.|در ماه اوت می‌توانم مرخصی بگیرم.
+Let's check the calendar.|بیا تقویم را نگاه کنیم.
+What is our budget?|بودجه‌مان چقدر است؟
+We can spend about two thousand dollars.|می‌توانیم حدود دو هزار دلار خرج کنیم.
+That's too expensive for us.|این برای ما خیلی گران است.
+Let's look for cheaper options.|بیا گزینه‌های ارزان‌تر پیدا کنیم.
+Is it cheaper to travel off-season?|سفر در غیر فصل ارزان‌تر است؟
+Peak season is very crowded.|فصل اوج سفر خیلی شلوغ است.
+Let's search for flights online.|بیا پروازها را آنلاین جست‌وجو کنیم.
+Flights are cheaper on weekdays.|پرواز در روزهای عادی هفته ارزان‌تر است.
+Let's compare prices.|بیا قیمت‌ها را مقایسه کنیم.
+This hotel has great reviews.|این هتل نظرات عالی دارد.
+Let's read the reviews first.|بیا اول نظرات را بخوانیم.
+Does the price include breakfast?|قیمت شامل صبحانه هم می‌شود؟
+Is it close to the beach?|به ساحل نزدیک است؟
+We need a room for four people.|برای چهار نفر اتاق لازم داریم.
+Let's book it now before it sells out.|بیا همین حالا رزرو کنیم قبل از اینکه تمام شود.
+Can we cancel for free?|می‌توانیم رایگان لغو کنیم؟
+Let's read the cancellation policy.|بیا شرایط لغو را بخوانیم.
+Do we need visas?|ویزا لازم داریم؟
+Check if your passport is still valid.|ببین پاسپورتت هنوز معتبر است یا نه.
+It expires in six months.|شش ماه دیگر منقضی می‌شود.
+We should apply for visas early.|باید زود برای ویزا اقدام کنیم.
+Do we need any vaccinations?|واکسن خاصی لازم داریم؟
+Let's buy travel insurance.|بیا بیمه مسافرتی بخریم.
+Does it cover cancelled flights?|لغو پرواز را هم پوشش می‌دهد؟
+Let's make a list of things to see.|بیا فهرستی از جاهای دیدنی بسازیم.
+I've always wanted to see the old city.|همیشه دلم می‌خواست بافت قدیمی را ببینم.
+We can rent a car there.|می‌توانیم آنجا ماشین کرایه کنیم.
+Public transport is good there.|حمل‌ونقل عمومی آنجا خوب است.
+Let's plan a rough itinerary.|بیا یک برنامه کلی بچینیم.
+We'll spend three days in the capital.|سه روز در پایتخت می‌مانیم.
+Then we'll go to the coast.|بعد به ساحل می‌رویم.
+I don't want a tight schedule.|برنامه فشرده نمی‌خواهم.
+Let's leave some free time.|بیا مقداری وقت آزاد بگذاریم.
+I want to relax, not rush.|می‌خواهم استراحت کنم، نه عجله.
+Can we fit everything in?|می‌توانیم همه را جا بدهیم؟
+We need to book tours in advance.|باید تورها را از قبل رزرو کنیم.
+Let's ask friends for recommendations.|بیا از دوستان پیشنهاد بگیریم.
+My colleague just came back from there.|همکارم تازه از آنجا برگشته.
+She said the food is fantastic.|می‌گفت غذا فوق‌العاده است.
+Let's try the local cuisine.|بیا غذاهای محلی را امتحان کنیم.
+What is the weather like in July?|هوا در ماه ژوئیه چطور است؟
+It's very hot, so we need sunscreen.|خیلی گرم است، پس ضدآفتاب لازم داریم.
+What should we pack?|چه چیزهایی ببریم؟
+Let's make a packing list.|بیا فهرست وسایل بسازیم.
+Don't forget the chargers.|شارژرها را فراموش نکن.
+I need to buy a new suitcase.|باید یک چمدان جدید بخرم.
+Let's travel light this time.|این بار سبک سفر کنیم.
+We can only take hand luggage.|فقط می‌توانیم بار دستی ببریم.
+Who will look after the cat?|چه کسی از گربه مراقبت می‌کند؟
+My neighbour can water the plants.|همسایه‌ام می‌تواند به گیاهان آب بدهد.
+I'll ask my sister to collect the mail.|از خواهرم می‌خواهم نامه‌ها را بردارد.
+Let's tell the bank we're travelling.|بیا به بانک بگوییم که سفر می‌کنیم.
+We should get some foreign currency.|باید مقداری ارز خارجی تهیه کنیم.
+Let's download an offline map.|بیا نقشه آفلاین دانلود کنیم.
+I'll learn a few useful phrases.|چند عبارت کاربردی یاد می‌گیرم.
+Do they speak English there?|آنجا انگلیسی حرف می‌زنند؟
+Let's save all the bookings on my phone.|بیا همه رزروها را روی گوشی من ذخیره کنیم.
+I'll print the tickets as a backup.|بلیت‌ها را برای احتیاط چاپ می‌کنم.
+We should get to the airport early.|باید زود به فرودگاه برسیم.
+Let's book a taxi to the airport.|بیا برای فرودگاه تاکسی رزرو کنیم.
+I can't wait for this trip!|برای این سفر بی‌صبرم!
+It's going to be unforgettable.|فراموش‌نشدنی خواهد بود.
+I'm a little nervous about flying.|کمی از پرواز نگرانم.
+Don't worry, it'll be fine.|نگران نباش، همه‌چیز خوب می‌شود.
+Shall we travel with another family?|با یک خانواده دیگر سفر کنیم؟
+It's more fun with friends.|با دوستان بیشتر خوش می‌گذرد.
+But it's harder to agree on plans.|ولی توافق روی برنامه سخت‌تر است.
+Let's vote on the destination.|بیا روی مقصد رأی بدهیم.
+I'm happy with whatever you choose.|هر چه تو انتخاب کنی برایم خوب است.
+Let's compromise.|بیا مصالحه کنیم.
+We could go to the mountains instead.|می‌توانیم به‌جایش کوه برویم.
+The kids would love the beach.|بچه‌ها ساحل را دوست دارند.
+Is it suitable for children?|برای کودکان مناسب است؟
+Let's choose a family-friendly hotel.|بیا هتل مناسب خانواده انتخاب کنیم.
+Does it have a pool?|استخر دارد؟
+We need a place with a kitchen.|جایی با آشپزخانه لازم داریم.
+Let's rent an apartment instead of a hotel.|به‌جای هتل آپارتمان کرایه کنیم.
+It's cheaper and more comfortable.|ارزان‌تر و راحت‌تر است.
+Let's check the host's reviews.|بیا نظرات میزبان را ببینیم.
+I've found a great deal.|یک پیشنهاد عالی پیدا کردم.
+It's a last-minute offer.|پیشنهاد لحظه آخری است.
+Shall I book it?|رزرو کنم؟
+Yes, go ahead.|بله، انجامش بده.
+The booking is confirmed.|رزرو تأیید شد.
+I've sent you the itinerary.|برنامه سفر را برایت فرستادم.
+Let's set a reminder for the visa.|بیا برای ویزا یادآور بگذاریم.
+Only two weeks to go!|فقط دو هفته مانده!
+We've planned everything.|همه‌چیز را برنامه‌ریزی کردیم.
+This is going to be the best holiday ever.|این بهترین تعطیلات عمرمان خواهد بود.
+# تعداد: ۱۰۰
+
+# مشکلات سفر
+## 14
+I've lost my wallet.|کیف پولم را گم کرده‌ام.
+My bag has been stolen.|کیفم دزدیده شده.
+Someone took my phone.|کسی گوشی‌ام را برداشت.
+Where is the nearest police station?|نزدیک‌ترین کلانتری کجاست؟
+I'd like to make a police report.|می‌خواهم گزارش پلیسی بدهم.
+I need a copy of the report for my insurance.|برای بیمه‌ام به یک کپی از گزارش نیاز دارم.
+My passport was in the stolen bag.|پاسپورتم در کیف دزدیده‌شده بود.
+Where is the embassy?|سفارت کجاست؟
+I need an emergency travel document.|یک مدرک سفر اضطراری لازم دارم.
+How long does it take to get a new passport?|گرفتن پاسپورت جدید چقدر طول می‌کشد؟
+I've cancelled my cards.|کارت‌هایم را مسدود کرده‌ام.
+Can you block my credit card?|می‌توانید کارت اعتباری‌ام را مسدود کنید؟
+I have no money left.|هیچ پولی برایم نمانده.
+Can someone transfer money to me?|کسی می‌تواند برایم پول حواله کند؟
+Where can I receive a money transfer?|حواله را کجا می‌توانم بگیرم؟
+My card was declined.|کارتم رد شد.
+The ATM swallowed my card.|خودپرداز کارتم را بلعید.
+I missed my flight.|پروازم را از دست دادم.
+Can I get on the next flight?|می‌توانم پرواز بعدی بروم؟
+Is there an extra charge for changing the ticket?|برای تغییر بلیت هزینه اضافه دارد؟
+My luggage is missing.|چمدانم گم شده.
+When will my luggage be delivered?|چمدانم کی تحویل داده می‌شود؟
+Please send it to my hotel.|لطفاً آن را به هتلم بفرستید.
+I need to buy some clothes until then.|تا آن موقع باید کمی لباس بخرم.
+Will the airline cover the costs?|شرکت هواپیمایی هزینه‌ها را می‌پردازد؟
+Please keep the receipts.|لطفاً رسیدها را نگه دارید.
+I'm not feeling well.|حالم خوب نیست.
+I think I ate something bad.|فکر می‌کنم چیز بدی خورده‌ام.
+I have a stomach ache.|دل‌درد دارم.
+I've got a fever.|تب دارم.
+I need to see a doctor.|باید دکتر ببینم.
+Is there a doctor nearby?|نزدیک اینجا دکتر هست؟
+Could you call an ambulance?|می‌توانید آمبولانس خبر کنید؟
+Is there an English-speaking doctor?|دکتر انگلیسی‌زبان هست؟
+Does my insurance cover this?|بیمه‌ام این را پوشش می‌دهد؟
+I'll need a medical certificate.|به گواهی پزشکی نیاز دارم.
+I've run out of my medication.|دارویم تمام شده.
+Can I get this medicine without a prescription?|این دارو را بدون نسخه می‌توانم بگیرم؟
+My room is not what I booked.|اتاقم همان که رزرو کرده بودم نیست.
+The hotel has no record of my booking.|هتل سابقه‌ای از رزرو من ندارد.
+I have the confirmation here.|تأییدیه رزرو همین‌جاست.
+The hotel is overbooked.|هتل بیش از ظرفیت رزرو کرده.
+Can you find us another hotel?|می‌توانید برایمان هتل دیگری پیدا کنید؟
+We'd like a refund for tonight.|برای امشب بازپرداخت می‌خواهیم.
+The room is dirty.|اتاق کثیف است.
+There are bugs in the room.|در اتاق حشره هست.
+We can't sleep because of the noise.|به‌خاطر سروصدا نمی‌توانیم بخوابیم.
+The Wi-Fi isn't working.|وای‌فای کار نمی‌کند.
+I'd like to file a formal complaint.|می‌خواهم شکایت رسمی ثبت کنم.
+The tour didn't match the description.|تور با توضیحاتش فرق داشت.
+I'd like my money back.|پولم را پس می‌خواهم.
+The guide never showed up.|راهنما اصلاً نیامد.
+The bus didn't arrive.|اتوبوس نیامد.
+The taxi driver overcharged me.|راننده تاکسی بیش از حد کرایه گرفت.
+I think I've been scammed.|فکر می‌کنم کلاه سرم رفته.
+He wouldn't give me my change.|باقی پولم را نداد.
+I don't feel safe here.|اینجا احساس امنیت نمی‌کنم.
+Someone is following me.|کسی دارد دنبالم می‌آید.
+Please help me, I'm lost.|لطفاً کمکم کنید، گم شده‌ام.
+I can't find my hotel.|هتلم را پیدا نمی‌کنم.
+Can you show me where we are on the map?|می‌توانید روی نقشه نشان بدهید کجا هستیم؟
+My phone battery has died.|باتری گوشی‌ام تمام شده.
+Can I borrow your phone for a minute?|می‌توانم یک دقیقه گوشی‌تان را قرض بگیرم؟
+I need to call my embassy.|باید به سفارتم زنگ بزنم.
+I've lost my child in the crowd.|بچه‌ام را در شلوغی گم کرده‌ام.
+He's about six years old.|حدود شش سال دارد.
+He's wearing a red jacket.|کاپشن قرمز پوشیده است.
+Please announce it over the speakers.|لطفاً از بلندگو اعلام کنید.
+There's been an accident.|تصادف شده است.
+Please call an ambulance.|لطفاً آمبولانس خبر کنید.
+Is anyone hurt?|کسی آسیب دیده؟
+Stay calm, help is coming.|آرام باشید، کمک در راه است.
+Don't move him.|او را تکان ندهید.
+I'll stay with you.|من پیشت می‌مانم.
+The flight was cancelled due to a strike.|پرواز به‌خاطر اعتصاب لغو شد.
+We're stuck at the airport.|در فرودگاه گیر کرده‌ایم.
+Where can we get food vouchers?|کوپن غذا را کجا می‌توانیم بگیریم؟
+Is the airline offering hotel rooms?|شرکت هواپیمایی اتاق هتل می‌دهد؟
+When is the next available flight?|پرواز بعدی کی است؟
+I'll have to change my plans.|باید برنامه‌هایم را عوض کنم.
+The storm has closed the road.|طوفان جاده را بسته است.
+We can't leave until tomorrow.|تا فردا نمی‌توانیم برویم.
+Can we extend our stay?|می‌توانیم اقامتمان را تمدید کنیم؟
+I need to rebook my hotel.|باید هتلم را دوباره رزرو کنم.
+I've been overcharged on my bill.|در صورتحسابم بیش از حد پول گرفته‌اند.
+This charge is not correct.|این هزینه درست نیست.
+I never used this service.|من هرگز از این خدمت استفاده نکردم.
+Please check it again.|لطفاً دوباره بررسی کنید.
+I'd like to speak to someone in charge.|می‌خواهم با مسئول صحبت کنم.
+I'll write a review about this.|درباره این نظر می‌نویسم.
+I'm sorry for the trouble.|بابت دردسر معذرت می‌خواهم.
+Thank you for your patience.|بابت صبرتان ممنونم.
+We'll do our best to fix this.|تمام تلاشمان را می‌کنیم درستش کنیم.
+It's not your fault.|تقصیر شما نیست.
+Everything is sorted now.|همه‌چیز درست شد.
+Thank you so much for your help.|خیلی ممنون از کمکتان.
+You've been very kind.|خیلی لطف کردید.
+I was really worried.|واقعاً نگران بودم.
+I'm just glad everyone is safe.|فقط خوشحالم که همه سالم‌اند.
+Let's try to enjoy the rest of the trip.|بیا سعی کنیم از بقیه سفر لذت ببریم.
+# تعداد: ۱۰۰
+
+# صرافی و پول
+## 15
+Which is better, the bank or an exchange office?|کدام بهتر است، بانک یا صرافی؟
+What is today's exchange rate?|نرخ تبدیل امروز چقدر است؟
+What is the rate for dollars?|نرخ دلار چقدر است؟
+What's the rate for euros?|نرخ یورو چقدر است؟
+I'd like to change two hundred dollars.|می‌خواهم دویست دلار تبدیل کنم.
+I'd like to buy some euros.|می‌خواهم مقداری یورو بخرم.
+I'd like to sell these pounds.|می‌خواهم این پوندها را بفروشم.
+Do you charge a commission?|کارمزد می‌گیرید؟
+What is the commission?|کارمزد چقدر است؟
+Is there a service fee?|هزینه خدمات دارد؟
+Your rate is lower than the bank's.|نرخ شما از بانک پایین‌تر است.
+Is this the best rate you can give me?|این بهترین نرخی است که می‌دهید؟
+Can I see the rate board?|می‌توانم تابلوی نرخ‌ها را ببینم؟
+What are your buying and selling rates?|نرخ خرید و فروش شما چقدر است؟
+How much will I get in local currency?|چقدر پول محلی می‌گیرم؟
+Could you give me small notes?|می‌توانید اسکناس خرد بدهید؟
+Could you break this into smaller bills?|می‌توانید این را به اسکناس‌های کوچک‌تر خرد کنید؟
+I need some coins for the bus.|برای اتوبوس سکه لازم دارم.
+Please count it again.|لطفاً دوباره بشمارید.
+That's not the right amount.|این مبلغ درست نیست.
+Here's my passport for identification.|این پاسپورتم برای احراز هویت است.
+Do you need to see my ID?|کارت شناسایی لازم دارید؟
+Here is your receipt.|این هم رسید شما.
+Keep the receipt in case you want to change it back.|رسید را نگه دارید تا اگر خواستید برگردانید.
+I'd like to change the rest back.|می‌خواهم بقیه را برگردانم.
+Where can I withdraw cash?|کجا می‌توانم پول نقد بگیرم؟
+How much can I withdraw per day?|روزی چقدر می‌توانم برداشت کنم؟
+The daily limit is five hundred.|سقف روزانه پانصد است.
+Enter your PIN.|رمز کارت را وارد کنید.
+I forgot my PIN.|رمز کارتم را فراموش کرده‌ام.
+The machine is out of cash.|دستگاه پول ندارد.
+There's a fee for foreign cards.|برای کارت‌های خارجی کارمزد دارد.
+Does my card work abroad?|کارتم در خارج کار می‌کند؟
+I need to notify my bank.|باید به بانکم اطلاع بدهم.
+My card was blocked abroad.|کارتم در خارج مسدود شد.
+Can I pay by card here?|اینجا می‌توانم با کارت پرداخت کنم؟
+We only accept cash.|فقط پول نقد قبول می‌کنیم.
+Do you accept contactless payment?|پرداخت بی‌تماس قبول می‌کنید؟
+Do you take mobile payments?|پرداخت با گوشی قبول می‌کنید؟
+Could you charge it in dollars?|می‌توانید به دلار حساب کنید؟
+Would you like to pay in local currency?|می‌خواهید با پول محلی پرداخت کنید؟
+Always choose the local currency.|همیشه پول محلی را انتخاب کنید.
+The exchange rate changes every day.|نرخ تبدیل هر روز تغییر می‌کند.
+The dollar has gone up.|دلار بالا رفته است.
+The euro has gone down.|یورو پایین آمده است.
+It's better to wait a few days.|بهتر است چند روز صبر کرد.
+Airport exchange rates are poor.|نرخ‌های فرودگاه بد است.
+It's cheaper in the city centre.|در مرکز شهر ارزان‌تر است.
+I'll withdraw cash when I arrive.|وقتی رسیدم پول نقد برمی‌دارم.
+Carry some cash as a backup.|کمی پول نقد برای احتیاط همراه داشته باشید.
+Don't carry too much cash.|زیاد پول نقد همراه نداشته باشید.
+Keep your money in different places.|پولتان را در جاهای مختلف نگه دارید.
+I keep my cash in a money belt.|پول نقدم را در کمربند مخفی نگه می‌دارم.
+Use the hotel safe for valuables.|برای اشیای باارزش از گاوصندوق هتل استفاده کنید.
+How much is this in dollars?|این به دلار چقدر می‌شود؟
+Can you convert this price for me?|می‌توانید این قیمت را برایم تبدیل کنید؟
+I'll use a currency converter app.|از اپلیکیشن مبدل ارز استفاده می‌کنم.
+It's about twenty dollars.|حدود بیست دلار است.
+That's cheap compared to home.|نسبت به کشور خودمان ارزان است.
+Everything is expensive here.|اینجا همه‌چیز گران است.
+How much do I tip?|چقدر انعام بدهم؟
+Ten percent is usual.|ده درصد معمول است.
+Tipping is not expected here.|اینجا انتظار انعام نیست.
+Service is already included.|سرویس از قبل حساب شده.
+I'd like to open a bank account.|می‌خواهم حساب بانکی باز کنم.
+What documents do I need?|چه مدارکی لازم دارم؟
+I'd like to transfer money abroad.|می‌خواهم پول به خارج حواله کنم.
+What is the transfer fee?|کارمزد حواله چقدر است؟
+How long will the transfer take?|حواله چقدر طول می‌کشد؟
+It usually takes two to three days.|معمولاً دو تا سه روز طول می‌کشد.
+I'd like to send money to my family.|می‌خواهم برای خانواده‌ام پول بفرستم.
+What is the recipient's account number?|شماره حساب گیرنده چیست؟
+Please check the details carefully.|لطفاً مشخصات را با دقت بررسی کنید.
+The transfer has been completed.|حواله انجام شد.
+I'd like to check my balance.|می‌خواهم موجودی‌ام را ببینم.
+My balance is low.|موجودی‌ام کم است.
+I'd like to top up my account.|می‌خواهم حسابم را شارژ کنم.
+Can I get a travel money card?|می‌توانم کارت پول مسافرتی بگیرم؟
+It's a prepaid card.|کارت پیش‌پرداخت است.
+Can I load it with dollars?|می‌توانم با دلار شارژش کنم؟
+Is it safe to use online banking here?|استفاده از بانکداری اینترنتی اینجا امن است؟
+Avoid public Wi-Fi for payments.|برای پرداخت از وای‌فای عمومی استفاده نکنید.
+I received a suspicious message.|پیام مشکوکی گرفتم.
+Someone used my card without permission.|کسی بدون اجازه از کارتم استفاده کرده.
+I want to dispute this charge.|می‌خواهم به این هزینه اعتراض کنم.
+I'd like to report a fraud.|می‌خواهم کلاهبرداری را گزارش کنم.
+Please issue me a replacement card.|لطفاً کارت جایگزین صادر کنید.
+How long will the new card take?|کارت جدید چقدر طول می‌کشد؟
+Can you send it to my hotel?|می‌توانید برای هتلم بفرستید؟
+I'd like to close my account.|می‌خواهم حسابم را ببندم.
+I'd like to exchange my leftover money.|می‌خواهم پول باقی‌مانده‌ام را تبدیل کنم.
+Do you buy back local currency?|پول محلی را پس می‌خرید؟
+There's a minimum amount for exchange.|برای تبدیل حداقل مبلغ وجود دارد.
+I still have some coins left.|هنوز مقداری سکه دارم.
+Coins can't be exchanged.|سکه‌ها تبدیل نمی‌شوند.
+I'll keep them as souvenirs.|به‌عنوان یادگاری نگهشان می‌دارم.
+Let me add up my expenses.|بگذار هزینه‌هایم را جمع بزنم.
+We spent less than planned.|کمتر از برنامه خرج کردیم.
+I managed to stay within budget.|توانستم در بودجه بمانم.
+Money well spent!|پولی که خوب خرج شد!
+# تعداد: ۱۰۰
