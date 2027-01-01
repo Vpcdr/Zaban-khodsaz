@@ -1,0 +1,376 @@
+## 30
+I would like to open a bank account. | می‌خواهم یک حساب بانکی باز کنم.
+Do you offer checking or savings accounts? | حساب جاری یا پس‌انداز ارائه می‌دهید؟
+What documents do I need to bring? | چه مدارکی باید همراه بیاورم؟
+Here is my passport and proof of address. | این پاسپورت و مدرک آدرس من است.
+Is there a minimum initial deposit? | حداقل واریز اولیه چقدر است؟
+Are there any monthly maintenance fees? | کارمزد نگهداری ماهانه دارد؟
+I need to deposit some cash today. | امروز می‌خواهم مقداری پول نقد واریز کنم.
+Please fill out this deposit slip. | لطفاً این فیش واریز را پر کنید.
+I want to withdraw five hundred dollars. | می‌خواهم پانصد دلار برداشت کنم.
+Could you give me smaller bills please? | لطفاً می‌توانید اسکناس‌های کوچک‌تر بدهید؟
+Can I cash this check here? | می‌توانم این چک را اینجا نقد کنم؟
+Please endorse the back of the check. | لطفاً پشت چک را امضا کنید.
+How long until the check clears? | چقدر طول می‌کشد تا چک نقد شود؟
+I need to transfer money to another bank. | باید به بانک دیگری پول حواله کنم.
+What is the routing or IBAN number? | شماره شبا یا آی‌بن چیست؟
+Do you charge a wire transfer fee? | برای حواله بانکی کارمزد می‌گیرید؟
+I want to send money internationally. | می‌خواهم به خارج از کشور پول بفرستم.
+What is the exchange rate right now? | نرخ تبدیل ارز الان چقدر است؟
+When will the recipient receive the funds? | گیرنده کی پول را دریافت می‌کند؟
+I need to order a new debit card. | باید یک کارت بانکی جدید سفارش دهم.
+My old card expired last month. | کارت قبلی‌ام ماه گذشته منقضی شد.
+I lost my credit card this morning. | امروز صبح کارت اعتباری‌ام را گم کردم.
+Please block my card immediately. | لطفاً کارتم را فوراً مسدود کنید.
+When will the replacement card arrive? | کارت جایگزین کی می‌رسد؟
+I forgot my ATM PIN code. | رمز کارت خودپردازم را فراموش کرده‌ام.
+Can I reset my PIN at the branch? | می‌توانم رمزم را در شعبه ریست کنم؟
+The ATM didn't dispense my cash. | خودپرداز پول نقد را به من نداد.
+Can you check my recent transactions? | می‌توانید تراکنش‌های اخیرم را چک کنید؟
+I don't recognize this charge here. | این برداشت را اینجا نمی‌شناسم.
+I want to dispute an unauthorized payment. | می‌خواهم به یک پرداخت غیرمجاز اعتراض کنم.
+Could I get a printed bank statement? | می‌توانم صورت‌حساب بانکی چاپی بگیرم؟
+I need a statement for the last three months. | صورت‌حساب سه ماه گذشته را می‌خواهم.
+Can you stamp this document for me? | می‌توانید این مدرک را برایم مهر کنید؟
+I want to apply for a personal loan. | می‌خواهم برای وام شخصی درخواست بدهم.
+What is the current interest rate? | نرخ سود فعلی چقدر است؟
+How long is the repayment period? | دوره بازپرداخت چقدر است؟
+Are there penalties for early repayment? | آیا بازپرداخت زودتر جریمه دارد؟
+I would like to speak with a mortgage advisor. | می‌خواهم با مشاور وام مسکن صحبت کنم.
+Can I set up automatic bill payments? | می‌توانم پرداخت خودکار قبض‌ها را فعال کنم؟
+I need to pay my electricity bill here. | باید قبض برقم را اینجا پرداخت کنم.
+How do I activate mobile banking? | چطور همراه بانک را فعال کنم؟
+I am locked out of my online account. | دسترسی به حساب آنلاینم قفل شده است.
+Could you update my phone number? | می‌توانید شماره تلفنم را به‌روز کنید؟
+I need to change my mailing address. | باید آدرس پستی‌ام را تغییر دهم.
+Is there a daily transfer limit? | سقف انتقال وجه روزانه چقدر است؟
+Can I raise my limit temporarily? | می‌توانم سقفم را موقتاً بالا ببرم؟
+Do you offer safe deposit boxes? | صندوق امانات هم ارائه می‌دهید؟
+I want to close this savings account. | می‌خواهم این حساب پس‌انداز را ببندم.
+Please transfer the remaining balance here. | لطفاً باقی‌مانده موجودی را به اینجا منتقل کنید.
+Take a ticket and wait for your number. | نوبت بگیرید و منتظر شماره‌تان بمانید.
+Now serving counter number four. | الان نوبت باجه شماره چهار است.
+Could you sign on the bottom line? | لطفاً خط پایین را امضا کنید.
+May I see your photo ID please? | می‌توانم کارت شناسایی عکس‌دارتان را ببینم؟
+Your signature doesn't match our records. | امضایتان با سوابق ما مطابقت ندارد.
+Please write the amount in words. | لطفاً مبلغ را به حروف بنویسید.
+We are open until four on Fridays. | جمعه‌ها تا ساعت چهار باز هستیم.
+Branches are closed on public holidays. | شعبه‌ها در تعطیلات رسمی بسته‌اند.
+Do you have a coin counting machine? | دستگاه شمارش سکه دارید؟
+I need to roll these loose coins. | باید این سکه‌ها را دسته‌بندی کنم.
+Can I buy foreign currency without an account? | بدون حساب می‌توانم ارز خارجی بخرم؟
+Please keep your receipt for your records. | لطفاً رسید را برای بایگانی نگه دارید.
+Do you offer high-yield savings options? | حساب‌های پس‌انداز پربازده دارید؟
+What is the credit limit on this card? | سقف اعتبار این کارت چقدر است؟
+My payment is due on the fifteenth. | سررسید پرداخت من پانزدهم است.
+Can I pay my credit card bill here? | می‌توانم بدهی کارت اعتباری‌ام را اینجا بدهم؟
+Avoid paying only the minimum balance. | از پرداخت فقط حداقل بدهی پرهیز کنید.
+Does this card have travel insurance? | این کارت بیمه مسافرتی هم دارد؟
+Is there a foreign transaction fee? | کارمزد تراکنش خارجی دارد؟
+I am traveling abroad next week. | هفته آینده به خارج سفر می‌کنم.
+Please put a travel note on my card. | لطفاً یادداشت سفر روی کارتم بگذارید.
+I need a cashier's check for rent. | برای اجاره یک چک بانکی می‌خواهم.
+Who should I make the check payable to? | چک را به نام چه کسی صادر کنم؟
+The bank app is under maintenance tonight. | اپ بانک امشب در حال به‌روزرسانی است.
+Try calling the twenty-four hour hotline. | با خط پشتیبانی بیست‌وچهار ساعته تماس بگیرید.
+Could you print a confirmation page? | می‌توانید برگه تأیید را پرینت بگیرید؟
+Let me double-check the account number. | بگذارید شماره حساب را دوباره چک کنم.
+Everything looks correct on the screen. | همه‌چیز روی صفحه درست به نظر می‌رسد.
+Please enter your passcode on the pad. | لطفاً رمزتان را روی دستگاه وارد کنید.
+Do you offer student banking packages? | پکیج‌های بانکی دانشجویی دارید؟
+I want to add my spouse to this account. | می‌خواهم همسرم را به این حساب اضافه کنم.
+Both signatures are required for withdrawals. | برای برداشت، امضای هر دو نفر لازم است.
+What is the SWIFT code for this bank? | کد سوئیفت این بانک چیست؟
+Could you explain these hidden fees? | می‌توانید این کارمزدهای پنهان را توضیح دهید؟
+I want to freeze my card temporarily. | می‌خواهم کارتم را موقتاً مسدود کنم.
+You can unfreeze it in the app. | می‌توانید در اپ دوباره فعالش کنید.
+Is my money insured by the government? | آیا پول من تحت بیمه دولت است؟
+I need to notarize a bank letter. | باید یک نامه بانکی را محضری کنم.
+The notary public is upstairs. | دفترخانه اسناد رسمی طبقه بالاست.
+Could you waive this late fee once? | می‌توانید این جریمه دیرکرد را یک بار ببخشید؟
+Since you have a good history, yes. | چون سابقه خوبی دارید، بله.
+Thank you for resolving this issue. | ممنون که این مشکل را حل کردید.
+Have I forgotten to sign anything? | چیزی هست که یادم رفته باشد امضا کنم؟
+Here is your copy of the contract. | این نسخه قرارداد شماست.
+Do you need anything else today? | امروز کار دیگری دارید؟
+No, that covers everything for now. | نه، فعلاً همه‌چیز انجام شد.
+I will check my balance later online. | بعداً موجودی‌ام را آنلاین چک می‌کنم.
+Thank you for your patience and help. | بابت صبر و کمکتان ممنون.
+Have a pleasant afternoon at work. | عصر خوبی در محل کار داشته باشید.
+I appreciate your quick service today. | از خدمات سریع امروزتان سپاسگزارم.
+Goodbye and see you next time. | خداحافظ و تا دیدار بعد.
+# تعداد: ۱۰۰
+
+## 31
+Where is the nearest post office? | نزدیک‌ترین اداره پست کجاست؟
+I need to mail this letter today. | امروز باید این نامه را پست کنم.
+How much is a stamp for abroad? | تمبر برای خارج از کشور چقدر است؟
+I want to buy a book of stamps. | می‌خواهم یک دفترچه تمبر بخرم.
+Where can I find a mailbox outside? | صندوق پست بیرون را کجا پیدا کنم؟
+I need to send this package to London. | باید این بسته را به لندن بفرستم.
+Could you weigh this parcel for me? | می‌توانید این بسته را برایم وزن کنید؟
+What is the cheapest shipping option? | ارزان‌ترین روش ارسال کدام است؟
+How long does standard mail take? | پست عادی چقدر طول می‌کشد؟
+Do you offer express overnight delivery? | ارسال سریع یک‌روزه هم دارید؟
+I need this to arrive by Friday. | باید این بسته تا جمعه برسد.
+Does the price include tracking? | آیا این قیمت شامل کد رهگیری هم می‌شود؟
+Please give me the tracking number. | لطفاً شماره پیگیری را به من بدهید.
+I want to insure this fragile item. | می‌خواهم این کالای شکستنی را بیمه کنم.
+Is there anything fragile or liquid inside? | آیا چیز شکستنی یا مایعات داخلش هست؟
+Can you put a fragile sticker on it? | می‌توانید برچسب شکستنی رویش بزنید؟
+Do you sell cardboard shipping boxes? | کارتن پستی هم می‌فروشید؟
+I need some bubble wrap and tape. | کمی نایلون حباب‌دار و چسب می‌خواهم.
+Can I borrow a pen to write? | می‌توانم یک خودکار برای نوشتن قرض بگیرم؟
+Where should I write the return address? | آدرس فرستنده را کجا بنویسم؟
+Write the recipient address in the center. | آدرس گیرنده را در وسط بنویسید.
+Please include the correct zip code. | لطفاً کد پستی درست را درج کنید.
+Do I need to fill out a customs form? | باید فرم گمرکی پر کنم؟
+Declare the exact value of the contents. | ارزش دقیق محتویات را اظهار کنید.
+These items are marked as a gift. | این اقلام به‌عنوان هدیه علامت‌گذاری شده‌اند.
+Are batteries allowed in airmail? | باتری در پست هوایی مجاز است؟
+Sorry, perfumes cannot be shipped by air. | ببخشید، عطر با پست هوایی ارسال نمی‌شود.
+I am here to pick up a package. | برای تحویل گرفتن یک بسته اینجا هستم.
+I received a missed delivery slip. | یک برگه عدم حضور دریافت کردم.
+May I see your ID and the slip? | می‌توانم کارت شناسایی و برگه را ببینم؟
+Please sign here to confirm pickup. | لطفاً برای تأیید تحویل اینجا امضا کنید.
+My package hasn't arrived yet. | بسته‌ام هنوز نرسیده است.
+Let me check the tracking status. | بگذارید وضعیت رهگیری را چک کنم.
+It is currently stuck in customs. | الان در گمرک گیر کرده است.
+Your parcel was delivered yesterday morning. | بسته‌تان دیروز صبح تحویل داده شده است.
+I think my package was lost in transit. | فکر می‌کنم بسته‌ام در مسیر گم شده است.
+How do I file a missing mail claim? | چطور برای مرسوله گم‌شده شکایت ثبت کنم؟
+I want to rent a P.O. box. | می‌خواهم یک صندوق پستی اجاره کنم.
+How much is the annual rental fee? | هزینه اجاره سالانه چقدر است؟
+Can I forward my mail temporarily? | می‌توانم نامه‌هایم را موقتاً به آدرس دیگری بفرستم؟
+I am moving to a new apartment. | دارم به یک آپارتمان جدید اسباب‌کشی می‌کنم.
+Please hold my mail for two weeks. | لطفاً نامه‌هایم را دو هفته نگه دارید.
+Do you offer registered mail service? | خدمات پست سفارشی هم دارید؟
+The recipient must sign upon delivery. | گیرنده باید موقع تحویل امضا کند.
+Can I pay for shipping by card? | می‌توانم هزینه پست را با کارت بدهم؟
+How much is the total postage fee? | کل هزینه پستی چقدر می‌شود؟
+Here is your receipt with the barcode. | این رسید شما با بارکد است.
+Do not lose this tracking receipt. | این رسید رهگیری را گم نکنید.
+Where is the drop-off bin for parcels? | باجه تحویل بسته‌ها کجاست؟
+I already printed the shipping label. | برچسب ارسال را از قبل پرینت گرفته‌ام.
+Just leave it on the counter here. | فقط بگذاریدش همین‌جا روی پیشخوان.
+Is the post office open on Saturdays? | اداره پست شنبه‌ها باز است؟
+Last pickup time is at five PM. | آخرین زمان جمع‌آوری ساعت پنج عصر است.
+Could you tape this corner tighter? | می‌توانید این گوشه را محکم‌تر چسب بزنید؟
+This envelope needs extra postage. | این پاکت به تمبر اضافه نیاز دارد.
+It is slightly over the weight limit. | کمی از حد مجاز وزن بیشتر است.
+Let's move some papers to another envelope. | چند تا برگه را به پاکت دیگری منتقل کنیم.
+Do you sell padded mailer envelopes? | پاکت حباب‌دار پستی هم می‌فروشید؟
+I need to send a certified letter. | باید یک نامه گواهی‌شده بفرستم.
+When does the courier pick up mail? | مامور پست کی مرسولات را می‌برد؟
+Can I send cash inside a letter? | می‌توانم داخل نامه پول نقد بگذارم؟
+No, sending cash is strictly prohibited. | نه، ارسال پول نقد اکیداً ممنوع است.
+Could you check if this zip code exists? | می‌توانید چک کنید این کد پستی وجود دارد؟
+Please write clearly in block letters. | لطفاً واضح و با حروف بزرگ بنویسید.
+This parcel smells a little strange. | این بسته کمی بوی عجیبی می‌دهد.
+We need to inspect the box contents. | باید محتویات جعبه را بررسی کنیم.
+I packed it myself at home. | خودم در خانه بسته‌بندی‌اش کردم.
+Please seal the flaps completely. | لطفاً درزها را کاملاً ببندید.
+Would you like to buy delivery insurance? | می‌خواهید بیمه تحویل بخرید؟
+It only costs a few extra dollars. | فقط چند دلار بیشتر می‌شود.
+Yes, better to be safe than sorry. | بله، کار از محکم‌کاری عیب نمی‌کند.
+Can I track it on your website? | می‌توانم آن را در وب‌سایتتان پیگیری کنم؟
+Updates usually appear within twenty-four hours. | به‌روزرسانی‌ها معمولاً ظرف بیست‌وچهار ساعت نمایش داده می‌شود.
+Is there a courier pickup from home? | پیک برای تحویل گرفتن از خانه هم می‌آید؟
+You can schedule that online easily. | می‌توانید آن را به‌راحتی آنلاین هماهنگ کنید.
+I received someone else's letter by mistake. | نامه کس دیگری به اشتباه برایم آمده.
+Write return to sender on it. | رویش بنویسید بازگشت به فرستنده.
+Drop it back into any mailbox. | دوباره داخل هر صندوق پستی بیندازید.
+Do you have postcards of this city? | کارت‌پستال این شهر را دارید؟
+I'm sending this postcard to my mom. | این کارت‌پستال را برای مادرم می‌فرستم.
+Put the airmail sticker right here. | برچسب پست هوایی را درست اینجا بزنید.
+I need to send a heavy suitcase. | باید یک چمدان سنگین ارسال کنم.
+Try a freight shipping company instead. | در عوض یک شرکت باربری را امتحان کنید.
+Thank you for wrapping this nicely. | ممنون که این را خوب بسته‌بندی کردید.
+Wait a moment, I need to sign. | یک لحظه صبر کنید، باید امضا کنم.
+Keep the bottom part of the form. | قسمت پایین فرم را نگه دارید.
+Do you need a plastic sleeve? | کاور پلاستیکی نیاز دارید؟
+No thanks, paper is completely fine. | نه ممنون، کاغذ کاملاً خوب است.
+My return package needs a barcode. | بسته مرجوعی‌ام نیاز به بارکد دارد.
+Let me scan it from your phone. | بگذارید از روی گوشی‌تان اسکن کنم.
+All set, your parcel is registered. | همه‌چیز آماده است، بسته‌تان ثبت شد.
+Have a safe delivery across town. | ارسال خوبی داشته باشید.
+Thanks for the fast postal service. | بابت خدمات سریع پستی ممنون.
+I'll track it tomorrow morning. | فردا صبح پیگیری‌اش می‌کنم.
+Excuse me, where is the tape dispenser? | ببخشید، دستگاه چسب کجاست؟
+You can use the packing station there. | می‌توانید از میز بسته‌بندی آنجا استفاده کنید.
+Let me double-check the country name. | بگذارید نام کشور را دوباره چک کنم.
+Everything is accurate and clear now. | الان همه‌چیز دقیق و واضح است.
+Thank you very much for your help. | خیلی از کمکتان ممنون.
+Have a great rest of the day. | بقیه روز خوبی داشته باشید.
+# تعداد: ۱۰۰
+
+## 32
+I would like to book a haircut. | می‌خواهم برای کوتاهی مو وقت بگیرم.
+Do you accept walk-ins today? | امروز بدون وقت قبلی هم قبول می‌کنید؟
+Please have a seat in the waiting area. | لطفاً در بخش انتظار بنشینید.
+The stylist will be ready shortly. | آرایشگر به‌زودی آماده می‌شود.
+How would you like your hair cut? | می‌خواهید موهایتان چطور کوتاه شود؟
+Just a light trim, please. | فقط کمی نوک‌گیری کنید، لطفاً.
+Keep the length on top longer. | بالای سر را بلندتر نگه دارید.
+Take a little off the sides and back. | اطراف و پشت را کمی کوتاه کنید.
+I want a low fade on the sides. | اطراف را فید کوتاه می‌خواهم.
+Do you want to use clippers or scissors? | با ماشین بزنید یا قیچی؟
+Please use scissors on the top. | لطفاً بالای سر را با قیچی بزنید.
+I have a photo of what I want. | یک عکس از مدلی که می‌خواهم دارم.
+Can you do something similar to this? | می‌توانید شبیه به این بزنید؟
+Would you like your hair washed first? | می‌خواهید اول موهایتان شسته شود؟
+Is the water temperature okay for you? | دمای آب برایتان خوب است؟
+A little warmer, please. | کمی گرم‌تر، لطفاً.
+That feels very relaxing, thank you. | خیلی آرامش‌بخش است، ممنون.
+Do you want a shave or beard trim? | اصلاح صورت یا مرتب کردن ریش هم می‌خواهید؟
+Just trim and shape the beard please. | لطفاً فقط ریش را کوتاه و مرتب کنید.
+Use a number two guard on beard. | برای ریش از شانه شماره دو استفاده کنید.
+Don't shave off the mustache. | سبیل را نزنید.
+Please clean up the neckline with razor. | لطفاً خط گردن را با تیغ تمیز کنید.
+Should I leave the sideburns natural? | خط ریش‌ها را طبیعی بگذارم؟
+Make them slightly shorter and neat. | کمی کوتاه‌تر و مرتبشان کنید.
+Do you want any layers in front? | جلوی موها لایه‌لایه شود؟
+I would like curtain bangs today. | امروز چتری پرده‌ای می‌خواهم.
+Please thin out the ends slightly. | لطفاً نوک موها را کمی کم‌پشت کنید.
+My hair is very thick and wavy. | موهایم خیلی پرپشت و موج‌دار است.
+Are we taking too much off here? | اینجا زیادی کوتاه نمی‌کنیم؟
+Take a look in the mirror behind you. | در آینه پشت سرتان نگاه کنید.
+What do you think of the back? | نظرتان درباره پشت موها چیست؟
+Could you take a bit more off? | می‌توانید کمی دیگر کوتاه کنید؟
+The left side looks slightly uneven. | سمت چپ کمی نامتقارن به نظر می‌رسد.
+Let me fix that right away. | بگذارید همین الان درستش کنم.
+I want to dye my hair today. | امروز می‌خواهم موهایم را رنگ کنم.
+Do you have a color chart? | کاتالوگ رنگ دارید؟
+I am thinking of warm brown highlights. | به فکر هایلایت قهوه‌ای گرم هستم.
+Cover the gray hairs naturally please. | لطفاً موهای سفید را طبیعی بپوشانید.
+How long does the color take? | رنگ کردن چقدر طول می‌کشد؟
+Does this dye contain ammonia? | این رنگ آمونیاک دارد؟
+Please do a quick strand test first. | لطفاً اول یک تست سریع روی یک تکه بزنید.
+I'd like a blowout and styling. | براشینگ و حالت دادن می‌خواهم.
+Should I blow-dry it straight or wavy? | صاف سشوار بکشم یا موج‌دار؟
+Give it some volume at the roots. | به ریشه‌ها کمی حجم بدهید.
+Do you want any wax or gel? | واکس یا ژل مو می‌خواهید؟
+Just a matte clay, not shiny. | فقط کِلِی مات، براق نباشد.
+Skip the hairspray, thank you. | اسپری مو نزنید، ممنون.
+I prefer a natural messy look. | ظاهر طبیعی و کمی شلخته را ترجیح می‌دهم.
+Could you also trim my eyebrows? | می‌توانید ابروهایم را هم مرتب کنید؟
+Should I wax the back of your neck? | پشت گردن را وکس کنم؟
+No thanks, razor is fine. | نه ممنون، تیغ خوب است.
+My scalp feels a little dry lately. | پوست سرم اخیراً کمی خشک شده.
+Try using a sulfate-free shampoo. | سعی کنید از شامپوی بدون سولفات استفاده کنید.
+Do you sell that hair cream here? | آن کرم مو را اینجا می‌فروشید؟
+I'll take one bottle of it please. | یک بطری از آن را می‌برم لطفاً.
+How much is a haircut and beard? | هزینه کوتاهی مو و ریش چقدر است؟
+Do you accept cards or cash only? | کارت قبول می‌کنید یا فقط نقدی؟
+Here is a tip for the great cut. | این انعام بابت کوتاهی عالی است.
+Thank you so much, I love it! | خیلی ممنون، عاشقش شدم!
+It feels so much lighter now. | الان خیلی سبک‌تر حس می‌شود.
+Let's schedule my next trim now. | بیایید الان برای کوتاهی بعدی وقت بگذاریم.
+I usually come every four weeks. | معمولاً هر چهار هفته یک‌بار می‌آیم.
+Can I book with the same barber? | می‌توانم با همان آرایشگر وقت بگیرم؟
+Friday afternoons work best for me. | عصر جمعه‌ها برای من از همه بهتر است.
+Wait, I forgot my jacket on rack. | صبر کن، ژاکتم را روی رخت‌آویز جا گذاشتم.
+Watch out, there is hair on collar. | حواست باشد، روی یقه‌ات مو هست.
+Let me brush that off for you. | بگذارید آن را برایتان بتکانم.
+Have a great weekend, see you soon! | آخر هفته عالی داشته باشید، زود می‌بینمتان!
+Is the parking free behind the shop? | پارکینگ پشت مغازه رایگان است؟
+Yes, feel free to park there. | بله، راحت آنجا پارک کنید.
+Could you lower the chair a bit? | می‌توانید صندلی را کمی پایین بیاورید؟
+Please tilt your head slightly forward. | لطفاً سرتان را کمی به جلو خم کنید.
+Hold still for just a second. | فقط یک ثانیه ثابت بمانید.
+Do you want a hot towel treatment? | حوله گرم روی صورت می‌خواهید؟
+Yes, that sounds really nice today. | بله، امروز خیلی می‌چسبد.
+The towel is just the right heat. | گرمای حوله دقیقاً اندازه است.
+Let me trim around the ears neatly. | بگذارید دور گوش‌ها را مرتب کوتاه کنم.
+Is there any itchiness on your neck? | گردنتان خارش دارد؟
+Put a little dusting powder on it. | کمی پودر بچه رویش بزنید.
+I feel completely refreshed and sharp. | کاملاً سرحال و مرتب شدم.
+You always do such a clean job. | همیشه خیلی تمیز کار می‌کنید.
+Do you offer kids' haircuts too? | کوتاهی موی کودک هم دارید؟
+Yes, we have a booster seat. | بله، صندلی مخصوص کودک داریم.
+I'll bring my son next Saturday. | شنبه بعدی پسرم را می‌آورم.
+Could you write down your appointment card? | می‌توانید روی کارت نوبت بنویسید؟
+I'll text you if I run late. | اگر دیر کردم پیام می‌دهم.
+What time do you close tonight? | امشب ساعت چند می‌بندید؟
+We stay open until eight PM. | تا ساعت هشت شب باز هستیم.
+Thanks for fitting me in today. | ممنون که امروز برایم وقت گذاشتید.
+Have a wonderful rest of the week. | بقیه هفته فوق‌العاده‌ای داشته باشید.
+Goodbye and thank you again. | خداحافظ و دوباره ممنون.
+# تعداد: ۱۰۰
+
+## 33
+I need to get these clothes dry cleaned. | باید این لباس‌ها را خشکشویی بدهم.
+Can you clean this silk dress safely? | می‌توانید این لباس ابریشمی را بی‌خطر تمیز کنید؟
+There is a coffee stain on this shirt. | روی این پیراهن لکه قهوه است.
+Do you think you can remove it? | فکر می‌کنید می‌توانید پاکش کنید؟
+Let me inspect the stain closely first. | بگذارید اول لکه را از نزدیک بررسی کنم.
+Grease stains take a special treatment. | لکه‌های چربی به مواد خاص نیاز دارد.
+We'll do our best without damaging fabric. | تمام سعیمان را می‌کنیم بدون آسیب به پارچه.
+Check the care label inside the jacket. | برچسب شست‌وشوی داخل ژاکت را چک کنید.
+It says dry clean only on tag. | روی برچسب نوشته فقط خشکشویی.
+When will my suit be ready? | کت‌وشلوارم کی آماده می‌شود؟
+Standard service takes two business days. | سرویس عادی دو روز کاری طول می‌کشد.
+Do you offer same-day express cleaning? | خشکشویی فوری یک‌روزه هم دارید؟
+There is an extra charge for rush. | برای کار فوری هزینه اضافه دارد.
+I need this pressed for tomorrow morning. | این باید تا فردا صبح اتو شود.
+Do you charge by the pound or piece? | بر اساس وزن حساب می‌کنید یا تعداد؟
+Put heavy starch on the collar please. | لطفاً به یقه آهار زیاد بزنید.
+I prefer no starch on my shirts. | ترجیح می‌دهم پیراهن‌هایم بدون آهار باشد.
+Fold the shirts or put on hangers? | پیراهن‌ها تا شوند یا روی چوب‌لباسی بروند؟
+Please put the suit on a hanger. | لطفاً کت‌وشلوار را روی چوب‌لباسی بگذارید.
+Can you wash and fold my laundry? | می‌توانید لباس‌هایم را بشویید و تا کنید؟
+Separate whites from dark colors please. | لطفاً سفیدها را از تیره‌ها جدا کنید.
+Wash delicate sweaters in cold water. | پلیورهای حساس را با آب سرد بشویید.
+Air dry these so they don't shrink. | این‌ها را در هوای آزاد خشک کنید تا آب نروند.
+Here is your claim ticket for pickup. | این قبض رسیدتان برای تحویل است.
+I am here to pick up my order. | برای تحویل گرفتن سفارشم اینجا هستم.
+Do you have your pickup slip handy? | برگه تحویل را دم دست دارید؟
+Let me check under your last name. | بگذارید با فامیلی‌تان چک کنم.
+Everything looks spotless and crisp! | همه‌چیز بی‌لکه و تمیز به نظر می‌رسد!
+Wait, a button is missing right here. | صبر کنید، یک دکمه درست اینجا افتاده.
+Can you sew a matching button on? | می‌توانید یک دکمه هم‌رنگ بدوزید؟
+I also need a few alterations done. | به چند تا کار خیاطی و تغییر سایز هم نیاز دارم.
+Could you hem these trousers shorter? | می‌توانید دم‌پای این شلوار را کوتاه‌تر کنید؟
+Let me pin the exact length first. | بگذارید اول قد دقیقش را سنجاق بزنم.
+Try them on with your dress shoes. | با کفش‌های مجلسی‌تان امتحانشان کنید.
+This waist needs to be taken in. | کمر این باید کمی تنگ‌تر شود.
+Can you let out the sleeves slightly? | می‌توانید آستین‌ها را کمی آزادتر کنید؟
+The zipper on my jeans is broken. | زیپ شلوار جینم خراب شده است.
+Can you replace the whole zipper? | می‌توانید کل زیپ را عوض کنید؟
+There is a small tear near seam. | نزدیک درز یک پارگی کوچک است.
+Do you repair leather shoes here too? | اینجا کفش چرمی هم تعمیر می‌کنید؟
+I need new rubber heels on boots. | برای بوت‌هایم پاشنه لاستیکی جدید می‌خواهم.
+Can you re-sole these dress shoes? | می‌توانید کفی این کفش‌ها را عوض کنید؟
+Please polish and waterproof this leather. | لطفاً این چرم را واکس و ضدآب کنید.
+The buckle on my bag broke off. | سگک کیفم کنده شده است.
+How much will the shoe repair cost? | هزینه تعمیر کفش چقدر می‌شود؟
+I lost my watch battery somewhere. | باتری ساعتم جایی افتاده است.
+Do you change watch batteries here? | اینجا باتری ساعت عوض می‌کنید؟
+Yes, it only takes five minutes. | بله، فقط پنج دقیقه طول می‌کشد.
+Can you adjust this metal watch strap? | می‌توانید این بند فلزی ساعت را کوتاه کنید؟
+Take out two links for better fit. | دو تا حلقه بردارید تا بهتر بنشیند.
+I need a spare house key cut. | باید یک کلید یدکی خانه بسازم.
+Do you make duplicate keys quickly? | کلید یدکی سریع می‌سازید؟
+Wait three minutes while I cut it. | سه دقیقه صبر کنید تا بتراشمش.
+Test the key when you get home. | وقتی رسیدید خانه کلید را تست کنید.
+Bring it back if it sticks. | اگر گیر کرد دوباره برگردانیدش.
+My glasses screw came loose today. | پیچ عینکم امروز شل شده است.
+Could you tighten the frame arms? | می‌توانید دسته‌های فریم را سفت کنید؟
+Replace the nose pads if needed. | اگر لازم است پدهای بینی را عوض کنید.
+Do you fix cracked phone screens? | صفحه ترک‌خورده گوشی هم تعمیر می‌کنید؟
+I need a charging port cleaned out. | باید پورت شارژ تمیز شود.
+It's just full of pocket lint. | فقط پر از پرز جیب شده است.
+Can you recover my broken umbrella? | می‌توانید چتر شکسته‌ام را درست کنید؟
+Sorry, the ribs are bent too badly. | ببخشید، میله‌هایش خیلی بد خم شده.
+How much is the total for repairs? | هزینه کل تعمیرات چقدر است؟
+Do I pay now or at pickup? | الان حساب کنم یا موقع تحویل؟
+You can pay when you pick up. | می‌توانید موقع تحویل پرداخت کنید.
+Please send a text when it's ready. | وقتی آماده شد لطفاً پیامک بزنید.
+Here is my mobile phone number. | این شماره موبایل من است.
+Keep the garments inside the plastic cover. | لباس‌ها را داخل کاور پلاستیکی نگه دارید.
+Remove the bag to let fabrics breathe. | کاور را بردارید تا پارچه نفس بکشد.
+Thank you for fixing this so neatly. | ممنون که این را این‌قدر تمیز درست کردید.
+You saved my favorite jacket today! | امروز ژاکت محبوبم را نجات دادید!
+I will definitely come back here. | حتماً دوباره به اینجا می‌آیم.
+Have a nice evening, goodbye. | عصر خوبی داشته باشید، خداحافظ.
+# تعداد: ۱۰۰
